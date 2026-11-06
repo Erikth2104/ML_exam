@@ -1,0 +1,15 @@
+[tasks.setup]
+description = "Install the project's dependencies"
+run = "uv sync"
+
+[tasks.lab]
+description = "Start JupyterLab"
+run = "uv run jupyter lab"
+
+[tasks.execute]
+description = "Run every notebook top to bottom and save the outputs"
+run = 'uv run jupyter nbconvert --NbConvertApp.recursive_glob=True --to notebook --execute --inplace "**/*.ipynb"'
+
+[tasks.clear]
+description = "Clear the outputs from every notebook"
+run = 'uv run jupyter nbconvert --NbConvertApp.recursive_glob=True --clear-output --inplace "**/*.ipynb"'
