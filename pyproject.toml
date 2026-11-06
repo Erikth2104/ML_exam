@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Nick Heggø", email = "nickhe@stud.ntnu.no" },
-    {name = "", email = ""}
+    { name = "Erik Thoreplass", email = "erithor@stud.ntnu.no" },
+    { name = "Nick Heggø", email = "nickhe@stud.ntnu.no" }
 ]
 requires-python = ">=3.15"
 dependencies = []
