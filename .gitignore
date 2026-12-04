@@ -3,3 +3,10 @@ __pycache__/
 .ipynb_checkpoints/
 .idea/
 .ruff_cache/
+data/
+outputs/
+.cache/
+.DS_Store
+
+# Course handout, not ours to redistribute
+IDATG2208-portfolio-projects-2026.pdf

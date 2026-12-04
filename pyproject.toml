@@ -8,9 +8,25 @@ authors = [
     { name = "Nick Heggø", email = "nickhe@stud.ntnu.no" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "detectivesam-inference",
+    "huggingface-hub>=2.5.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "scikit-learn>=1.9.1",
+]
 
 [dependency-groups]
 dev = [
+    "ipywidgets>=8.1.9",
     "jupyterlab>=4.6.6",
 ]
+
+[tool.uv.workspace]
+members = [
+    "vendor/DetectiveSAM",
+]
+
+[tool.uv.sources]
+detectivesam-inference = { workspace = true, editable = true }

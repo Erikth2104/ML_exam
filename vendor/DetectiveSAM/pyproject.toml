@@ -1,0 +1,31 @@
+# Not part of upstream, which ships only a requirements.txt. Added so the vendored
+# package can be installed into the portfolio environment, where editors and type
+# checkers can resolve it. See ../README.md.
+
+[project]
+name = "detectivesam-inference"
+version = "0.0.0"
+description = "Vendored copy of the official DetectiveSAM inference and evaluation code"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+# Upstream's lower bounds, plus pyyaml, which checkpoint.py imports directly. Upstream
+# also caps torch<2.8 and torchvision<0.23, which have no Python 3.15 wheels.
+dependencies = [
+    "hydra-core>=1.3",
+    "numpy>=1.24",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.0",
+    "pyyaml",
+    "sam2",
+    "torch>=2.5.1",
+    "torchvision>=0.20.1",
+    "tqdm>=4.66",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["detectivesam_inference"]
