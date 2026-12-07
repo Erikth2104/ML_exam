@@ -1,0 +1,1025 @@
+group,source_path,detail,name,kind,image_path,mask_path,edit_type,mask_fraction,size_bin,split
+139871,data/cocoglide/source/airplane_139871.png,airplane,airplane_139871,authentic,data/cocoglide/source/airplane_139871.png,,,0.0,,test
+208901,data/cocoglide/source/airplane_208901.png,airplane,airplane_208901,authentic,data/cocoglide/source/airplane_208901.png,,,0.0,,test
+323709,data/cocoglide/source/airplane_323709.png,airplane,airplane_323709,authentic,data/cocoglide/source/airplane_323709.png,,,0.0,,test
+383621,data/cocoglide/source/airplane_383621.png,airplane,airplane_383621,authentic,data/cocoglide/source/airplane_383621.png,,,0.0,,test
+44652,data/cocoglide/source/airplane_44652.png,airplane,airplane_44652,authentic,data/cocoglide/source/airplane_44652.png,,,0.0,,val
+452122,data/cocoglide/source/airplane_452122.png,airplane,airplane_452122,authentic,data/cocoglide/source/airplane_452122.png,,,0.0,,val
+525322,data/cocoglide/source/airplane_525322.png,airplane,airplane_525322,authentic,data/cocoglide/source/airplane_525322.png,,,0.0,,test
+545407,data/cocoglide/source/airplane_545407.png,airplane,airplane_545407,authentic,data/cocoglide/source/airplane_545407.png,,,0.0,,test
+553094,data/cocoglide/source/airplane_553094.png,airplane,airplane_553094,authentic,data/cocoglide/source/airplane_553094.png,,,0.0,,test
+567432,data/cocoglide/source/airplane_567432.png,airplane,airplane_567432,authentic,data/cocoglide/source/airplane_567432.png,,,0.0,,test
+424721,data/cocoglide/source/apple_424721.png,apple,apple_424721,authentic,data/cocoglide/source/apple_424721.png,,,0.0,,test
+562059,data/cocoglide/source/apple_562059.png,apple,apple_562059,authentic,data/cocoglide/source/apple_562059.png,,,0.0,,test
+32610,data/cocoglide/source/backpack_32610.png,backpack,backpack_32610,authentic,data/cocoglide/source/backpack_32610.png,,,0.0,,test
+161820,data/cocoglide/source/banana_161820.png,banana,banana_161820,authentic,data/cocoglide/source/banana_161820.png,,,0.0,,val
+28809,data/cocoglide/source/banana_28809.png,banana,banana_28809,authentic,data/cocoglide/source/banana_28809.png,,,0.0,,test
+312406,data/cocoglide/source/banana_312406.png,banana,banana_312406,authentic,data/cocoglide/source/banana_312406.png,,,0.0,,test
+346707,data/cocoglide/source/banana_346707.png,banana,banana_346707,authentic,data/cocoglide/source/banana_346707.png,,,0.0,,test
+348708,data/cocoglide/source/banana_348708.png,banana,banana_348708,authentic,data/cocoglide/source/banana_348708.png,,,0.0,,test
+407574,data/cocoglide/source/banana_407574.png,banana,banana_407574,authentic,data/cocoglide/source/banana_407574.png,,,0.0,,val
+548506,data/cocoglide/source/banana_548506.png,banana,banana_548506,authentic,data/cocoglide/source/banana_548506.png,,,0.0,,test
+575500,data/cocoglide/source/banana_575500.png,banana,banana_575500,authentic,data/cocoglide/source/banana_575500.png,,,0.0,,test
+581781,data/cocoglide/source/banana_581781.png,banana,banana_581781,authentic,data/cocoglide/source/banana_581781.png,,,0.0,,test
+78959,data/cocoglide/source/banana_78959.png,banana,banana_78959,authentic,data/cocoglide/source/banana_78959.png,,,0.0,,test
+292330,data/cocoglide/source/baseball_bat_292330.png,baseball bat,baseball_bat_292330,authentic,data/cocoglide/source/baseball_bat_292330.png,,,0.0,,test
+57232,data/cocoglide/source/baseball_bat_57232.png,baseball bat,baseball_bat_57232,authentic,data/cocoglide/source/baseball_bat_57232.png,,,0.0,,test
+27932,data/cocoglide/source/baseball_glove_27932.png,baseball glove,baseball_glove_27932,authentic,data/cocoglide/source/baseball_glove_27932.png,,,0.0,,test
+132622,data/cocoglide/source/bear_132622.png,bear,bear_132622,authentic,data/cocoglide/source/bear_132622.png,,,0.0,,test
+194216,data/cocoglide/source/bear_194216.png,bear,bear_194216,authentic,data/cocoglide/source/bear_194216.png,,,0.0,,test
+20247,data/cocoglide/source/bear_20247.png,bear,bear_20247,authentic,data/cocoglide/source/bear_20247.png,,,0.0,,test
+203546,data/cocoglide/source/bear_203546.png,bear,bear_203546,authentic,data/cocoglide/source/bear_203546.png,,,0.0,,test
+285,data/cocoglide/source/bear_285.png,bear,bear_285,authentic,data/cocoglide/source/bear_285.png,,,0.0,,test
+308753,data/cocoglide/source/bear_308753.png,bear,bear_308753,authentic,data/cocoglide/source/bear_308753.png,,,0.0,,test
+318080,data/cocoglide/source/bear_318080.png,bear,bear_318080,authentic,data/cocoglide/source/bear_318080.png,,,0.0,,val
+414261,data/cocoglide/source/bear_414261.png,bear,bear_414261,authentic,data/cocoglide/source/bear_414261.png,,,0.0,,test
+96960,data/cocoglide/source/bear_96960.png,bear,bear_96960,authentic,data/cocoglide/source/bear_96960.png,,,0.0,,test
+366199,data/cocoglide/source/bed_366199.png,bed,bed_366199,authentic,data/cocoglide/source/bed_366199.png,,,0.0,,test
+384651,data/cocoglide/source/bed_384651.png,bed,bed_384651,authentic,data/cocoglide/source/bed_384651.png,,,0.0,,test
+39956,data/cocoglide/source/bed_39956.png,bed,bed_39956,authentic,data/cocoglide/source/bed_39956.png,,,0.0,,test
+435299,data/cocoglide/source/bed_435299.png,bed,bed_435299,authentic,data/cocoglide/source/bed_435299.png,,,0.0,,test
+577182,data/cocoglide/source/bench_577182.png,bench,bench_577182,authentic,data/cocoglide/source/bench_577182.png,,,0.0,,test
+101762,data/cocoglide/source/bicycle_101762.png,bicycle,bicycle_101762,authentic,data/cocoglide/source/bicycle_101762.png,,,0.0,,test
+196843,data/cocoglide/source/bicycle_196843.png,bicycle,bicycle_196843,authentic,data/cocoglide/source/bicycle_196843.png,,,0.0,,test
+224051,data/cocoglide/source/bicycle_224051.png,bicycle,bicycle_224051,authentic,data/cocoglide/source/bicycle_224051.png,,,0.0,,val
+242287,data/cocoglide/source/bicycle_242287.png,bicycle,bicycle_242287,authentic,data/cocoglide/source/bicycle_242287.png,,,0.0,,val
+36844,data/cocoglide/source/bicycle_36844.png,bicycle,bicycle_36844,authentic,data/cocoglide/source/bicycle_36844.png,,,0.0,,test
+426166,data/cocoglide/source/bicycle_426166.png,bicycle,bicycle_426166,authentic,data/cocoglide/source/bicycle_426166.png,,,0.0,,test
+147498,data/cocoglide/source/bird_147498.png,bird,bird_147498,authentic,data/cocoglide/source/bird_147498.png,,,0.0,,test
+186938,data/cocoglide/source/bird_186938.png,bird,bird_186938,authentic,data/cocoglide/source/bird_186938.png,,,0.0,,val
+229997,data/cocoglide/source/bird_229997.png,bird,bird_229997,authentic,data/cocoglide/source/bird_229997.png,,,0.0,,test
+402519,data/cocoglide/source/bird_402519.png,bird,bird_402519,authentic,data/cocoglide/source/bird_402519.png,,,0.0,,test
+404568,data/cocoglide/source/bird_404568.png,bird,bird_404568,authentic,data/cocoglide/source/bird_404568.png,,,0.0,,test
+489046,data/cocoglide/source/bird_489046.png,bird,bird_489046,authentic,data/cocoglide/source/bird_489046.png,,,0.0,,val
+544811,data/cocoglide/source/bird_544811.png,bird,bird_544811,authentic,data/cocoglide/source/bird_544811.png,,,0.0,,test
+572517,data/cocoglide/source/bird_572517.png,bird,bird_572517,authentic,data/cocoglide/source/bird_572517.png,,,0.0,,test
+133233,data/cocoglide/source/boat_133233.png,boat,boat_133233,authentic,data/cocoglide/source/boat_133233.png,,,0.0,,test
+133645,data/cocoglide/source/boat_133645.png,boat,boat_133645,authentic,data/cocoglide/source/boat_133645.png,,,0.0,,val
+156372,data/cocoglide/source/boat_156372.png,boat,boat_156372,authentic,data/cocoglide/source/boat_156372.png,,,0.0,,test
+209972,data/cocoglide/source/boat_209972.png,boat,boat_209972,authentic,data/cocoglide/source/boat_209972.png,,,0.0,,test
+228436,data/cocoglide/source/boat_228436.png,boat,boat_228436,authentic,data/cocoglide/source/boat_228436.png,,,0.0,,test
+267940,data/cocoglide/source/boat_267940.png,boat,boat_267940,authentic,data/cocoglide/source/boat_267940.png,,,0.0,,val
+311518,data/cocoglide/source/boat_311518.png,boat,boat_311518,authentic,data/cocoglide/source/boat_311518.png,,,0.0,,test
+328286,data/cocoglide/source/boat_328286.png,boat,boat_328286,authentic,data/cocoglide/source/boat_328286.png,,,0.0,,val
+451090,data/cocoglide/source/boat_451090.png,boat,boat_451090,authentic,data/cocoglide/source/boat_451090.png,,,0.0,,val
+491725,data/cocoglide/source/boat_491725.png,boat,boat_491725,authentic,data/cocoglide/source/boat_491725.png,,,0.0,,val
+531495,data/cocoglide/source/boat_531495.png,boat,boat_531495,authentic,data/cocoglide/source/boat_531495.png,,,0.0,,test
+543300,data/cocoglide/source/boat_543300.png,boat,boat_543300,authentic,data/cocoglide/source/boat_543300.png,,,0.0,,test
+561335,data/cocoglide/source/boat_561335.png,boat,boat_561335,authentic,data/cocoglide/source/boat_561335.png,,,0.0,,val
+375078,data/cocoglide/source/bottle_375078.png,bottle,bottle_375078,authentic,data/cocoglide/source/bottle_375078.png,,,0.0,,test
+209142,data/cocoglide/source/bowl_209142.png,bowl,bowl_209142,authentic,data/cocoglide/source/bowl_209142.png,,,0.0,,test
+2149,data/cocoglide/source/bowl_2149.png,bowl,bowl_2149,authentic,data/cocoglide/source/bowl_2149.png,,,0.0,,test
+104612,data/cocoglide/source/broccoli_104612.png,broccoli,broccoli_104612,authentic,data/cocoglide/source/broccoli_104612.png,,,0.0,,test
+132116,data/cocoglide/source/broccoli_132116.png,broccoli,broccoli_132116,authentic,data/cocoglide/source/broccoli_132116.png,,,0.0,,test
+231822,data/cocoglide/source/broccoli_231822.png,broccoli,broccoli_231822,authentic,data/cocoglide/source/broccoli_231822.png,,,0.0,,val
+255912,data/cocoglide/source/broccoli_255912.png,broccoli,broccoli_255912,authentic,data/cocoglide/source/broccoli_255912.png,,,0.0,,test
+34205,data/cocoglide/source/broccoli_34205.png,broccoli,broccoli_34205,authentic,data/cocoglide/source/broccoli_34205.png,,,0.0,,test
+3501,data/cocoglide/source/broccoli_3501.png,broccoli,broccoli_3501,authentic,data/cocoglide/source/broccoli_3501.png,,,0.0,,test
+350388,data/cocoglide/source/broccoli_350388.png,broccoli,broccoli_350388,authentic,data/cocoglide/source/broccoli_350388.png,,,0.0,,val
+356498,data/cocoglide/source/broccoli_356498.png,broccoli,broccoli_356498,authentic,data/cocoglide/source/broccoli_356498.png,,,0.0,,test
+3845,data/cocoglide/source/broccoli_3845.png,broccoli,broccoli_3845,authentic,data/cocoglide/source/broccoli_3845.png,,,0.0,,test
+389381,data/cocoglide/source/broccoli_389381.png,broccoli,broccoli_389381,authentic,data/cocoglide/source/broccoli_389381.png,,,0.0,,val
+50331,data/cocoglide/source/broccoli_50331.png,broccoli,broccoli_50331,authentic,data/cocoglide/source/broccoli_50331.png,,,0.0,,test
+516871,data/cocoglide/source/broccoli_516871.png,broccoli,broccoli_516871,authentic,data/cocoglide/source/broccoli_516871.png,,,0.0,,test
+549167,data/cocoglide/source/broccoli_549167.png,broccoli,broccoli_549167,authentic,data/cocoglide/source/broccoli_549167.png,,,0.0,,test
+562197,data/cocoglide/source/broccoli_562197.png,broccoli,broccoli_562197,authentic,data/cocoglide/source/broccoli_562197.png,,,0.0,,val
+579091,data/cocoglide/source/broccoli_579091.png,broccoli,broccoli_579091,authentic,data/cocoglide/source/broccoli_579091.png,,,0.0,,val
+15440,data/cocoglide/source/bus_15440.png,bus,bus_15440,authentic,data/cocoglide/source/bus_15440.png,,,0.0,,val
+15517,data/cocoglide/source/bus_15517.png,bus,bus_15517,authentic,data/cocoglide/source/bus_15517.png,,,0.0,,test
+201934,data/cocoglide/source/bus_201934.png,bus,bus_201934,authentic,data/cocoglide/source/bus_201934.png,,,0.0,,test
+311909,data/cocoglide/source/bus_311909.png,bus,bus_311909,authentic,data/cocoglide/source/bus_311909.png,,,0.0,,test
+405205,data/cocoglide/source/bus_405205.png,bus,bus_405205,authentic,data/cocoglide/source/bus_405205.png,,,0.0,,test
+423519,data/cocoglide/source/bus_423519.png,bus,bus_423519,authentic,data/cocoglide/source/bus_423519.png,,,0.0,,test
+452321,data/cocoglide/source/bus_452321.png,bus,bus_452321,authentic,data/cocoglide/source/bus_452321.png,,,0.0,,val
+95843,data/cocoglide/source/bus_95843.png,bus,bus_95843,authentic,data/cocoglide/source/bus_95843.png,,,0.0,,test
+13597,data/cocoglide/source/cake_13597.png,cake,cake_13597,authentic,data/cocoglide/source/cake_13597.png,,,0.0,,test
+216636,data/cocoglide/source/cake_216636.png,cake,cake_216636,authentic,data/cocoglide/source/cake_216636.png,,,0.0,,test
+344795,data/cocoglide/source/cake_344795.png,cake,cake_344795,authentic,data/cocoglide/source/cake_344795.png,,,0.0,,test
+470121,data/cocoglide/source/cake_470121.png,cake,cake_470121,authentic,data/cocoglide/source/cake_470121.png,,,0.0,,val
+485130,data/cocoglide/source/cake_485130.png,cake,cake_485130,authentic,data/cocoglide/source/cake_485130.png,,,0.0,,val
+493334,data/cocoglide/source/cake_493334.png,cake,cake_493334,authentic,data/cocoglide/source/cake_493334.png,,,0.0,,test
+85195,data/cocoglide/source/cake_85195.png,cake,cake_85195,authentic,data/cocoglide/source/cake_85195.png,,,0.0,,val
+10363,data/cocoglide/source/car_10363.png,car,car_10363,authentic,data/cocoglide/source/car_10363.png,,,0.0,,val
+141597,data/cocoglide/source/car_141597.png,car,car_141597,authentic,data/cocoglide/source/car_141597.png,,,0.0,,test
+172330,data/cocoglide/source/car_172330.png,car,car_172330,authentic,data/cocoglide/source/car_172330.png,,,0.0,,test
+225532,data/cocoglide/source/car_225532.png,car,car_225532,authentic,data/cocoglide/source/car_225532.png,,,0.0,,val
+157390,data/cocoglide/source/carrot_157390.png,carrot,carrot_157390,authentic,data/cocoglide/source/carrot_157390.png,,,0.0,,test
+530052,data/cocoglide/source/carrot_530052.png,carrot,carrot_530052,authentic,data/cocoglide/source/carrot_530052.png,,,0.0,,test
+402473,data/cocoglide/source/cat_402473.png,cat,cat_402473,authentic,data/cocoglide/source/cat_402473.png,,,0.0,,val
+411665,data/cocoglide/source/cat_411665.png,cat,cat_411665,authentic,data/cocoglide/source/cat_411665.png,,,0.0,,test
+416330,data/cocoglide/source/cat_416330.png,cat,cat_416330,authentic,data/cocoglide/source/cat_416330.png,,,0.0,,test
+545826,data/cocoglide/source/cat_545826.png,cat,cat_545826,authentic,data/cocoglide/source/cat_545826.png,,,0.0,,test
+63552,data/cocoglide/source/cat_63552.png,cat,cat_63552,authentic,data/cocoglide/source/cat_63552.png,,,0.0,,test
+180798,data/cocoglide/source/cell_phone_180798.png,cell phone,cell_phone_180798,authentic,data/cocoglide/source/cell_phone_180798.png,,,0.0,,test
+228981,data/cocoglide/source/cell_phone_228981.png,cell phone,cell_phone_228981,authentic,data/cocoglide/source/cell_phone_228981.png,,,0.0,,test
+288391,data/cocoglide/source/cell_phone_288391.png,cell phone,cell_phone_288391,authentic,data/cocoglide/source/cell_phone_288391.png,,,0.0,,test
+446207,data/cocoglide/source/cell_phone_446207.png,cell phone,cell_phone_446207,authentic,data/cocoglide/source/cell_phone_446207.png,,,0.0,,test
+561366,data/cocoglide/source/cell_phone_561366.png,cell phone,cell_phone_561366,authentic,data/cocoglide/source/cell_phone_561366.png,,,0.0,,test
+174231,data/cocoglide/source/chair_174231.png,chair,chair_174231,authentic,data/cocoglide/source/chair_174231.png,,,0.0,,val
+213224,data/cocoglide/source/chair_213224.png,chair,chair_213224,authentic,data/cocoglide/source/chair_213224.png,,,0.0,,test
+274687,data/cocoglide/source/chair_274687.png,chair,chair_274687,authentic,data/cocoglide/source/chair_274687.png,,,0.0,,test
+428280,data/cocoglide/source/chair_428280.png,chair,chair_428280,authentic,data/cocoglide/source/chair_428280.png,,,0.0,,test
+540928,data/cocoglide/source/chair_540928.png,chair,chair_540928,authentic,data/cocoglide/source/chair_540928.png,,,0.0,,test
+111179,data/cocoglide/source/clock_111179.png,clock,clock_111179,authentic,data/cocoglide/source/clock_111179.png,,,0.0,,test
+140929,data/cocoglide/source/clock_140929.png,clock,clock_140929,authentic,data/cocoglide/source/clock_140929.png,,,0.0,,test
+164363,data/cocoglide/source/clock_164363.png,clock,clock_164363,authentic,data/cocoglide/source/clock_164363.png,,,0.0,,test
+267351,data/cocoglide/source/clock_267351.png,clock,clock_267351,authentic,data/cocoglide/source/clock_267351.png,,,0.0,,val
+344614,data/cocoglide/source/clock_344614.png,clock,clock_344614,authentic,data/cocoglide/source/clock_344614.png,,,0.0,,test
+392228,data/cocoglide/source/clock_392228.png,clock,clock_392228,authentic,data/cocoglide/source/clock_392228.png,,,0.0,,val
+418961,data/cocoglide/source/clock_418961.png,clock,clock_418961,authentic,data/cocoglide/source/clock_418961.png,,,0.0,,test
+47769,data/cocoglide/source/couch_47769.png,couch,couch_47769,authentic,data/cocoglide/source/couch_47769.png,,,0.0,,test
+570456,data/cocoglide/source/couch_570456.png,couch,couch_570456,authentic,data/cocoglide/source/couch_570456.png,,,0.0,,test
+133778,data/cocoglide/source/cow_133778.png,cow,cow_133778,authentic,data/cocoglide/source/cow_133778.png,,,0.0,,val
+14888,data/cocoglide/source/cow_14888.png,cow,cow_14888,authentic,data/cocoglide/source/cow_14888.png,,,0.0,,test
+222863,data/cocoglide/source/cow_222863.png,cow,cow_222863,authentic,data/cocoglide/source/cow_222863.png,,,0.0,,test
+233567,data/cocoglide/source/cow_233567.png,cow,cow_233567,authentic,data/cocoglide/source/cow_233567.png,,,0.0,,test
+244411,data/cocoglide/source/cow_244411.png,cow,cow_244411,authentic,data/cocoglide/source/cow_244411.png,,,0.0,,val
+267434,data/cocoglide/source/cow_267434.png,cow,cow_267434,authentic,data/cocoglide/source/cow_267434.png,,,0.0,,test
+314034,data/cocoglide/source/cow_314034.png,cow,cow_314034,authentic,data/cocoglide/source/cow_314034.png,,,0.0,,test
+347664,data/cocoglide/source/cow_347664.png,cow,cow_347664,authentic,data/cocoglide/source/cow_347664.png,,,0.0,,val
+402992,data/cocoglide/source/cow_402992.png,cow,cow_402992,authentic,data/cocoglide/source/cow_402992.png,,,0.0,,test
+416837,data/cocoglide/source/cow_416837.png,cow,cow_416837,authentic,data/cocoglide/source/cow_416837.png,,,0.0,,test
+512648,data/cocoglide/source/cow_512648.png,cow,cow_512648,authentic,data/cocoglide/source/cow_512648.png,,,0.0,,test
+518213,data/cocoglide/source/cow_518213.png,cow,cow_518213,authentic,data/cocoglide/source/cow_518213.png,,,0.0,,val
+100582,data/cocoglide/source/dining_table_100582.png,dining table,dining_table_100582,authentic,data/cocoglide/source/dining_table_100582.png,,,0.0,,test
+114871,data/cocoglide/source/dining_table_114871.png,dining table,dining_table_114871,authentic,data/cocoglide/source/dining_table_114871.png,,,0.0,,test
+182417,data/cocoglide/source/dining_table_182417.png,dining table,dining_table_182417,authentic,data/cocoglide/source/dining_table_182417.png,,,0.0,,test
+340175,data/cocoglide/source/dining_table_340175.png,dining table,dining_table_340175,authentic,data/cocoglide/source/dining_table_340175.png,,,0.0,,val
+261161,data/cocoglide/source/dog_261161.png,dog,dog_261161,authentic,data/cocoglide/source/dog_261161.png,,,0.0,,val
+355905,data/cocoglide/source/dog_355905.png,dog,dog_355905,authentic,data/cocoglide/source/dog_355905.png,,,0.0,,test
+361571,data/cocoglide/source/dog_361571.png,dog,dog_361571,authentic,data/cocoglide/source/dog_361571.png,,,0.0,,test
+392818,data/cocoglide/source/dog_392818.png,dog,dog_392818,authentic,data/cocoglide/source/dog_392818.png,,,0.0,,test
+486479,data/cocoglide/source/dog_486479.png,dog,dog_486479,authentic,data/cocoglide/source/dog_486479.png,,,0.0,,test
+532575,data/cocoglide/source/dog_532575.png,dog,dog_532575,authentic,data/cocoglide/source/dog_532575.png,,,0.0,,test
+546829,data/cocoglide/source/dog_546829.png,dog,dog_546829,authentic,data/cocoglide/source/dog_546829.png,,,0.0,,val
+109798,data/cocoglide/source/donut_109798.png,donut,donut_109798,authentic,data/cocoglide/source/donut_109798.png,,,0.0,,test
+148957,data/cocoglide/source/donut_148957.png,donut,donut_148957,authentic,data/cocoglide/source/donut_148957.png,,,0.0,,test
+192904,data/cocoglide/source/donut_192904.png,donut,donut_192904,authentic,data/cocoglide/source/donut_192904.png,,,0.0,,val
+238866,data/cocoglide/source/donut_238866.png,donut,donut_238866,authentic,data/cocoglide/source/donut_238866.png,,,0.0,,val
+25986,data/cocoglide/source/donut_25986.png,donut,donut_25986,authentic,data/cocoglide/source/donut_25986.png,,,0.0,,val
+310200,data/cocoglide/source/donut_310200.png,donut,donut_310200,authentic,data/cocoglide/source/donut_310200.png,,,0.0,,val
+322211,data/cocoglide/source/donut_322211.png,donut,donut_322211,authentic,data/cocoglide/source/donut_322211.png,,,0.0,,test
+328117,data/cocoglide/source/donut_328117.png,donut,donut_328117,authentic,data/cocoglide/source/donut_328117.png,,,0.0,,test
+349152,data/cocoglide/source/donut_349152.png,donut,donut_349152,authentic,data/cocoglide/source/donut_349152.png,,,0.0,,test
+377814,data/cocoglide/source/donut_377814.png,donut,donut_377814,authentic,data/cocoglide/source/donut_377814.png,,,0.0,,val
+405432,data/cocoglide/source/donut_405432.png,donut,donut_405432,authentic,data/cocoglide/source/donut_405432.png,,,0.0,,test
+451150,data/cocoglide/source/donut_451150.png,donut,donut_451150,authentic,data/cocoglide/source/donut_451150.png,,,0.0,,test
+110638,data/cocoglide/source/elephant_110638.png,elephant,elephant_110638,authentic,data/cocoglide/source/elephant_110638.png,,,0.0,,test
+166563,data/cocoglide/source/elephant_166563.png,elephant,elephant_166563,authentic,data/cocoglide/source/elephant_166563.png,,,0.0,,test
+167128,data/cocoglide/source/elephant_167128.png,elephant,elephant_167128,authentic,data/cocoglide/source/elephant_167128.png,,,0.0,,test
+245915,data/cocoglide/source/elephant_245915.png,elephant,elephant_245915,authentic,data/cocoglide/source/elephant_245915.png,,,0.0,,test
+259625,data/cocoglide/source/elephant_259625.png,elephant,elephant_259625,authentic,data/cocoglide/source/elephant_259625.png,,,0.0,,val
+263860,data/cocoglide/source/elephant_263860.png,elephant,elephant_263860,authentic,data/cocoglide/source/elephant_263860.png,,,0.0,,test
+268375,data/cocoglide/source/elephant_268375.png,elephant,elephant_268375,authentic,data/cocoglide/source/elephant_268375.png,,,0.0,,val
+270402,data/cocoglide/source/elephant_270402.png,elephant,elephant_270402,authentic,data/cocoglide/source/elephant_270402.png,,,0.0,,test
+330790,data/cocoglide/source/elephant_330790.png,elephant,elephant_330790,authentic,data/cocoglide/source/elephant_330790.png,,,0.0,,test
+433374,data/cocoglide/source/elephant_433374.png,elephant,elephant_433374,authentic,data/cocoglide/source/elephant_433374.png,,,0.0,,test
+474170,data/cocoglide/source/elephant_474170.png,elephant,elephant_474170,authentic,data/cocoglide/source/elephant_474170.png,,,0.0,,val
+475779,data/cocoglide/source/elephant_475779.png,elephant,elephant_475779,authentic,data/cocoglide/source/elephant_475779.png,,,0.0,,test
+493284,data/cocoglide/source/elephant_493284.png,elephant,elephant_493284,authentic,data/cocoglide/source/elephant_493284.png,,,0.0,,val
+535156,data/cocoglide/source/elephant_535156.png,elephant,elephant_535156,authentic,data/cocoglide/source/elephant_535156.png,,,0.0,,test
+556765,data/cocoglide/source/elephant_556765.png,elephant,elephant_556765,authentic,data/cocoglide/source/elephant_556765.png,,,0.0,,test
+57027,data/cocoglide/source/elephant_57027.png,elephant,elephant_57027,authentic,data/cocoglide/source/elephant_57027.png,,,0.0,,test
+83113,data/cocoglide/source/elephant_83113.png,elephant,elephant_83113,authentic,data/cocoglide/source/elephant_83113.png,,,0.0,,val
+138550,data/cocoglide/source/fire_hydrant_138550.png,fire hydrant,fire_hydrant_138550,authentic,data/cocoglide/source/fire_hydrant_138550.png,,,0.0,,test
+171050,data/cocoglide/source/fire_hydrant_171050.png,fire hydrant,fire_hydrant_171050,authentic,data/cocoglide/source/fire_hydrant_171050.png,,,0.0,,test
+244019,data/cocoglide/source/fire_hydrant_244019.png,fire hydrant,fire_hydrant_244019,authentic,data/cocoglide/source/fire_hydrant_244019.png,,,0.0,,val
+255718,data/cocoglide/source/fire_hydrant_255718.png,fire hydrant,fire_hydrant_255718,authentic,data/cocoglide/source/fire_hydrant_255718.png,,,0.0,,test
+26926,data/cocoglide/source/fire_hydrant_26926.png,fire hydrant,fire_hydrant_26926,authentic,data/cocoglide/source/fire_hydrant_26926.png,,,0.0,,test
+293071,data/cocoglide/source/fire_hydrant_293071.png,fire hydrant,fire_hydrant_293071,authentic,data/cocoglide/source/fire_hydrant_293071.png,,,0.0,,val
+293474,data/cocoglide/source/fire_hydrant_293474.png,fire hydrant,fire_hydrant_293474,authentic,data/cocoglide/source/fire_hydrant_293474.png,,,0.0,,val
+338191,data/cocoglide/source/fire_hydrant_338191.png,fire hydrant,fire_hydrant_338191,authentic,data/cocoglide/source/fire_hydrant_338191.png,,,0.0,,test
+377575,data/cocoglide/source/fire_hydrant_377575.png,fire hydrant,fire_hydrant_377575,authentic,data/cocoglide/source/fire_hydrant_377575.png,,,0.0,,test
+384616,data/cocoglide/source/fire_hydrant_384616.png,fire hydrant,fire_hydrant_384616,authentic,data/cocoglide/source/fire_hydrant_384616.png,,,0.0,,val
+390301,data/cocoglide/source/fire_hydrant_390301.png,fire hydrant,fire_hydrant_390301,authentic,data/cocoglide/source/fire_hydrant_390301.png,,,0.0,,test
+499768,data/cocoglide/source/fire_hydrant_499768.png,fire hydrant,fire_hydrant_499768,authentic,data/cocoglide/source/fire_hydrant_499768.png,,,0.0,,test
+580757,data/cocoglide/source/fire_hydrant_580757.png,fire hydrant,fire_hydrant_580757,authentic,data/cocoglide/source/fire_hydrant_580757.png,,,0.0,,test
+79034,data/cocoglide/source/fire_hydrant_79034.png,fire hydrant,fire_hydrant_79034,authentic,data/cocoglide/source/fire_hydrant_79034.png,,,0.0,,test
+105014,data/cocoglide/source/fork_105014.png,fork,fork_105014,authentic,data/cocoglide/source/fork_105014.png,,,0.0,,test
+210030,data/cocoglide/source/fork_210030.png,fork,fork_210030,authentic,data/cocoglide/source/fork_210030.png,,,0.0,,test
+485972,data/cocoglide/source/fork_485972.png,fork,fork_485972,authentic,data/cocoglide/source/fork_485972.png,,,0.0,,test
+559707,data/cocoglide/source/fork_559707.png,fork,fork_559707,authentic,data/cocoglide/source/fork_559707.png,,,0.0,,test
+75393,data/cocoglide/source/fork_75393.png,fork,fork_75393,authentic,data/cocoglide/source/fork_75393.png,,,0.0,,val
+8277,data/cocoglide/source/fork_8277.png,fork,fork_8277,authentic,data/cocoglide/source/fork_8277.png,,,0.0,,val
+139883,data/cocoglide/source/frisbee_139883.png,frisbee,frisbee_139883,authentic,data/cocoglide/source/frisbee_139883.png,,,0.0,,val
+221693,data/cocoglide/source/frisbee_221693.png,frisbee,frisbee_221693,authentic,data/cocoglide/source/frisbee_221693.png,,,0.0,,test
+134689,data/cocoglide/source/giraffe_134689.png,giraffe,giraffe_134689,authentic,data/cocoglide/source/giraffe_134689.png,,,0.0,,test
+17031,data/cocoglide/source/giraffe_17031.png,giraffe,giraffe_17031,authentic,data/cocoglide/source/giraffe_17031.png,,,0.0,,test
+211069,data/cocoglide/source/giraffe_211069.png,giraffe,giraffe_211069,authentic,data/cocoglide/source/giraffe_211069.png,,,0.0,,val
+217614,data/cocoglide/source/giraffe_217614.png,giraffe,giraffe_217614,authentic,data/cocoglide/source/giraffe_217614.png,,,0.0,,test
+284296,data/cocoglide/source/giraffe_284296.png,giraffe,giraffe_284296,authentic,data/cocoglide/source/giraffe_284296.png,,,0.0,,test
+285788,data/cocoglide/source/giraffe_285788.png,giraffe,giraffe_285788,authentic,data/cocoglide/source/giraffe_285788.png,,,0.0,,test
+286849,data/cocoglide/source/giraffe_286849.png,giraffe,giraffe_286849,authentic,data/cocoglide/source/giraffe_286849.png,,,0.0,,val
+288882,data/cocoglide/source/giraffe_288882.png,giraffe,giraffe_288882,authentic,data/cocoglide/source/giraffe_288882.png,,,0.0,,test
+296969,data/cocoglide/source/giraffe_296969.png,giraffe,giraffe_296969,authentic,data/cocoglide/source/giraffe_296969.png,,,0.0,,test
+393282,data/cocoglide/source/giraffe_393282.png,giraffe,giraffe_393282,authentic,data/cocoglide/source/giraffe_393282.png,,,0.0,,test
+417876,data/cocoglide/source/giraffe_417876.png,giraffe,giraffe_417876,authentic,data/cocoglide/source/giraffe_417876.png,,,0.0,,val
+420472,data/cocoglide/source/giraffe_420472.png,giraffe,giraffe_420472,authentic,data/cocoglide/source/giraffe_420472.png,,,0.0,,val
+460379,data/cocoglide/source/giraffe_460379.png,giraffe,giraffe_460379,authentic,data/cocoglide/source/giraffe_460379.png,,,0.0,,val
+480842,data/cocoglide/source/giraffe_480842.png,giraffe,giraffe_480842,authentic,data/cocoglide/source/giraffe_480842.png,,,0.0,,test
+486046,data/cocoglide/source/giraffe_486046.png,giraffe,giraffe_486046,authentic,data/cocoglide/source/giraffe_486046.png,,,0.0,,test
+23023,data/cocoglide/source/handbag_23023.png,handbag,handbag_23023,authentic,data/cocoglide/source/handbag_23023.png,,,0.0,,val
+17178,data/cocoglide/source/horse_17178.png,horse,horse_17178,authentic,data/cocoglide/source/horse_17178.png,,,0.0,,test
+226883,data/cocoglide/source/horse_226883.png,horse,horse_226883,authentic,data/cocoglide/source/horse_226883.png,,,0.0,,test
+269932,data/cocoglide/source/horse_269932.png,horse,horse_269932,authentic,data/cocoglide/source/horse_269932.png,,,0.0,,test
+335450,data/cocoglide/source/horse_335450.png,horse,horse_335450,authentic,data/cocoglide/source/horse_335450.png,,,0.0,,test
+380203,data/cocoglide/source/horse_380203.png,horse,horse_380203,authentic,data/cocoglide/source/horse_380203.png,,,0.0,,test
+382088,data/cocoglide/source/horse_382088.png,horse,horse_382088,authentic,data/cocoglide/source/horse_382088.png,,,0.0,,test
+384513,data/cocoglide/source/horse_384513.png,horse,horse_384513,authentic,data/cocoglide/source/horse_384513.png,,,0.0,,test
+49269,data/cocoglide/source/horse_49269.png,horse,horse_49269,authentic,data/cocoglide/source/horse_49269.png,,,0.0,,val
+508639,data/cocoglide/source/horse_508639.png,horse,horse_508639,authentic,data/cocoglide/source/horse_508639.png,,,0.0,,test
+51309,data/cocoglide/source/horse_51309.png,horse,horse_51309,authentic,data/cocoglide/source/horse_51309.png,,,0.0,,test
+529105,data/cocoglide/source/horse_529105.png,horse,horse_529105,authentic,data/cocoglide/source/horse_529105.png,,,0.0,,val
+88265,data/cocoglide/source/horse_88265.png,horse,horse_88265,authentic,data/cocoglide/source/horse_88265.png,,,0.0,,val
+226130,data/cocoglide/source/hot_dog_226130.png,hot dog,hot_dog_226130,authentic,data/cocoglide/source/hot_dog_226130.png,,,0.0,,test
+251119,data/cocoglide/source/hot_dog_251119.png,hot dog,hot_dog_251119,authentic,data/cocoglide/source/hot_dog_251119.png,,,0.0,,test
+283113,data/cocoglide/source/hot_dog_283113.png,hot dog,hot_dog_283113,authentic,data/cocoglide/source/hot_dog_283113.png,,,0.0,,test
+293858,data/cocoglide/source/hot_dog_293858.png,hot dog,hot_dog_293858,authentic,data/cocoglide/source/hot_dog_293858.png,,,0.0,,val
+29675,data/cocoglide/source/hot_dog_29675.png,hot dog,hot_dog_29675,authentic,data/cocoglide/source/hot_dog_29675.png,,,0.0,,test
+319617,data/cocoglide/source/hot_dog_319617.png,hot dog,hot_dog_319617,authentic,data/cocoglide/source/hot_dog_319617.png,,,0.0,,val
+393014,data/cocoglide/source/hot_dog_393014.png,hot dog,hot_dog_393014,authentic,data/cocoglide/source/hot_dog_393014.png,,,0.0,,test
+438226,data/cocoglide/source/hot_dog_438226.png,hot dog,hot_dog_438226,authentic,data/cocoglide/source/hot_dog_438226.png,,,0.0,,test
+452084,data/cocoglide/source/hot_dog_452084.png,hot dog,hot_dog_452084,authentic,data/cocoglide/source/hot_dog_452084.png,,,0.0,,val
+1675,data/cocoglide/source/keyboard_1675.png,keyboard,keyboard_1675,authentic,data/cocoglide/source/keyboard_1675.png,,,0.0,,val
+416256,data/cocoglide/source/keyboard_416256.png,keyboard,keyboard_416256,authentic,data/cocoglide/source/keyboard_416256.png,,,0.0,,val
+450439,data/cocoglide/source/kite_450439.png,kite,kite_450439,authentic,data/cocoglide/source/kite_450439.png,,,0.0,,test
+85665,data/cocoglide/source/kite_85665.png,kite,kite_85665,authentic,data/cocoglide/source/kite_85665.png,,,0.0,,test
+85911,data/cocoglide/source/kite_85911.png,kite,kite_85911,authentic,data/cocoglide/source/kite_85911.png,,,0.0,,test
+143998,data/cocoglide/source/knife_143998.png,knife,knife_143998,authentic,data/cocoglide/source/knife_143998.png,,,0.0,,val
+153632,data/cocoglide/source/knife_153632.png,knife,knife_153632,authentic,data/cocoglide/source/knife_153632.png,,,0.0,,test
+189451,data/cocoglide/source/knife_189451.png,knife,knife_189451,authentic,data/cocoglide/source/knife_189451.png,,,0.0,,val
+2592,data/cocoglide/source/knife_2592.png,knife,knife_2592,authentic,data/cocoglide/source/knife_2592.png,,,0.0,,test
+277051,data/cocoglide/source/knife_277051.png,knife,knife_277051,authentic,data/cocoglide/source/knife_277051.png,,,0.0,,test
+11813,data/cocoglide/source/laptop_11813.png,laptop,laptop_11813,authentic,data/cocoglide/source/laptop_11813.png,,,0.0,,test
+222299,data/cocoglide/source/laptop_222299.png,laptop,laptop_222299,authentic,data/cocoglide/source/laptop_222299.png,,,0.0,,test
+343076,data/cocoglide/source/laptop_343076.png,laptop,laptop_343076,authentic,data/cocoglide/source/laptop_343076.png,,,0.0,,test
+433192,data/cocoglide/source/laptop_433192.png,laptop,laptop_433192,authentic,data/cocoglide/source/laptop_433192.png,,,0.0,,val
+60449,data/cocoglide/source/laptop_60449.png,laptop,laptop_60449,authentic,data/cocoglide/source/laptop_60449.png,,,0.0,,test
+80949,data/cocoglide/source/laptop_80949.png,laptop,laptop_80949,authentic,data/cocoglide/source/laptop_80949.png,,,0.0,,val
+127182,data/cocoglide/source/microwave_127182.png,microwave,microwave_127182,authentic,data/cocoglide/source/microwave_127182.png,,,0.0,,test
+269866,data/cocoglide/source/microwave_269866.png,microwave,microwave_269866,authentic,data/cocoglide/source/microwave_269866.png,,,0.0,,test
+313130,data/cocoglide/source/microwave_313130.png,microwave,microwave_313130,authentic,data/cocoglide/source/microwave_313130.png,,,0.0,,test
+365766,data/cocoglide/source/microwave_365766.png,microwave,microwave_365766,authentic,data/cocoglide/source/microwave_365766.png,,,0.0,,test
+426253,data/cocoglide/source/microwave_426253.png,microwave,microwave_426253,authentic,data/cocoglide/source/microwave_426253.png,,,0.0,,val
+571313,data/cocoglide/source/microwave_571313.png,microwave,microwave_571313,authentic,data/cocoglide/source/microwave_571313.png,,,0.0,,test
+577584,data/cocoglide/source/microwave_577584.png,microwave,microwave_577584,authentic,data/cocoglide/source/microwave_577584.png,,,0.0,,test
+153217,data/cocoglide/source/motorcycle_153217.png,motorcycle,motorcycle_153217,authentic,data/cocoglide/source/motorcycle_153217.png,,,0.0,,val
+276284,data/cocoglide/source/motorcycle_276284.png,motorcycle,motorcycle_276284,authentic,data/cocoglide/source/motorcycle_276284.png,,,0.0,,test
+279887,data/cocoglide/source/motorcycle_279887.png,motorcycle,motorcycle_279887,authentic,data/cocoglide/source/motorcycle_279887.png,,,0.0,,val
+408830,data/cocoglide/source/motorcycle_408830.png,motorcycle,motorcycle_408830,authentic,data/cocoglide/source/motorcycle_408830.png,,,0.0,,test
+410878,data/cocoglide/source/motorcycle_410878.png,motorcycle,motorcycle_410878,authentic,data/cocoglide/source/motorcycle_410878.png,,,0.0,,test
+456394,data/cocoglide/source/motorcycle_456394.png,motorcycle,motorcycle_456394,authentic,data/cocoglide/source/motorcycle_456394.png,,,0.0,,test
+48924,data/cocoglide/source/motorcycle_48924.png,motorcycle,motorcycle_48924,authentic,data/cocoglide/source/motorcycle_48924.png,,,0.0,,val
+524108,data/cocoglide/source/motorcycle_524108.png,motorcycle,motorcycle_524108,authentic,data/cocoglide/source/motorcycle_524108.png,,,0.0,,val
+572956,data/cocoglide/source/motorcycle_572956.png,motorcycle,motorcycle_572956,authentic,data/cocoglide/source/motorcycle_572956.png,,,0.0,,val
+70774,data/cocoglide/source/motorcycle_70774.png,motorcycle,motorcycle_70774,authentic,data/cocoglide/source/motorcycle_70774.png,,,0.0,,test
+15497,data/cocoglide/source/mouse_15497.png,mouse,mouse_15497,authentic,data/cocoglide/source/mouse_15497.png,,,0.0,,test
+248314,data/cocoglide/source/mouse_248314.png,mouse,mouse_248314,authentic,data/cocoglide/source/mouse_248314.png,,,0.0,,test
+409630,data/cocoglide/source/mouse_409630.png,mouse,mouse_409630,authentic,data/cocoglide/source/mouse_409630.png,,,0.0,,val
+68765,data/cocoglide/source/mouse_68765.png,mouse,mouse_68765,authentic,data/cocoglide/source/mouse_68765.png,,,0.0,,val
+104669,data/cocoglide/source/orange_104669.png,orange,orange_104669,authentic,data/cocoglide/source/orange_104669.png,,,0.0,,val
+128598,data/cocoglide/source/orange_128598.png,orange,orange_128598,authentic,data/cocoglide/source/orange_128598.png,,,0.0,,test
+136772,data/cocoglide/source/orange_136772.png,orange,orange_136772,authentic,data/cocoglide/source/orange_136772.png,,,0.0,,val
+148707,data/cocoglide/source/orange_148707.png,orange,orange_148707,authentic,data/cocoglide/source/orange_148707.png,,,0.0,,test
+189078,data/cocoglide/source/orange_189078.png,orange,orange_189078,authentic,data/cocoglide/source/orange_189078.png,,,0.0,,test
+231527,data/cocoglide/source/orange_231527.png,orange,orange_231527,authentic,data/cocoglide/source/orange_231527.png,,,0.0,,test
+248980,data/cocoglide/source/orange_248980.png,orange,orange_248980,authentic,data/cocoglide/source/orange_248980.png,,,0.0,,val
+318114,data/cocoglide/source/orange_318114.png,orange,orange_318114,authentic,data/cocoglide/source/orange_318114.png,,,0.0,,val
+369370,data/cocoglide/source/orange_369370.png,orange,orange_369370,authentic,data/cocoglide/source/orange_369370.png,,,0.0,,test
+386210,data/cocoglide/source/orange_386210.png,orange,orange_386210,authentic,data/cocoglide/source/orange_386210.png,,,0.0,,test
+406570,data/cocoglide/source/orange_406570.png,orange,orange_406570,authentic,data/cocoglide/source/orange_406570.png,,,0.0,,val
+50896,data/cocoglide/source/orange_50896.png,orange,orange_50896,authentic,data/cocoglide/source/orange_50896.png,,,0.0,,test
+509131,data/cocoglide/source/orange_509131.png,orange,orange_509131,authentic,data/cocoglide/source/orange_509131.png,,,0.0,,test
+567898,data/cocoglide/source/orange_567898.png,orange,orange_567898,authentic,data/cocoglide/source/orange_567898.png,,,0.0,,test
+138856,data/cocoglide/source/oven_138856.png,oven,oven_138856,authentic,data/cocoglide/source/oven_138856.png,,,0.0,,val
+283717,data/cocoglide/source/oven_283717.png,oven,oven_283717,authentic,data/cocoglide/source/oven_283717.png,,,0.0,,test
+393838,data/cocoglide/source/oven_393838.png,oven,oven_393838,authentic,data/cocoglide/source/oven_393838.png,,,0.0,,test
+455267,data/cocoglide/source/oven_455267.png,oven,oven_455267,authentic,data/cocoglide/source/oven_455267.png,,,0.0,,val
+328683,data/cocoglide/source/parking_meter_328683.png,parking meter,parking_meter_328683,authentic,data/cocoglide/source/parking_meter_328683.png,,,0.0,,test
+333956,data/cocoglide/source/parking_meter_333956.png,parking meter,parking_meter_333956,authentic,data/cocoglide/source/parking_meter_333956.png,,,0.0,,test
+36861,data/cocoglide/source/parking_meter_36861.png,parking meter,parking_meter_36861,authentic,data/cocoglide/source/parking_meter_36861.png,,,0.0,,val
+369751,data/cocoglide/source/parking_meter_369751.png,parking meter,parking_meter_369751,authentic,data/cocoglide/source/parking_meter_369751.png,,,0.0,,test
+430871,data/cocoglide/source/parking_meter_430871.png,parking meter,parking_meter_430871,authentic,data/cocoglide/source/parking_meter_430871.png,,,0.0,,test
+458702,data/cocoglide/source/parking_meter_458702.png,parking meter,parking_meter_458702,authentic,data/cocoglide/source/parking_meter_458702.png,,,0.0,,test
+51961,data/cocoglide/source/parking_meter_51961.png,parking meter,parking_meter_51961,authentic,data/cocoglide/source/parking_meter_51961.png,,,0.0,,test
+53994,data/cocoglide/source/parking_meter_53994.png,parking meter,parking_meter_53994,authentic,data/cocoglide/source/parking_meter_53994.png,,,0.0,,test
+542625,data/cocoglide/source/parking_meter_542625.png,parking meter,parking_meter_542625,authentic,data/cocoglide/source/parking_meter_542625.png,,,0.0,,test
+64495,data/cocoglide/source/parking_meter_64495.png,parking meter,parking_meter_64495,authentic,data/cocoglide/source/parking_meter_64495.png,,,0.0,,test
+194746,data/cocoglide/source/pizza_194746.png,pizza,pizza_194746,authentic,data/cocoglide/source/pizza_194746.png,,,0.0,,val
+232489,data/cocoglide/source/pizza_232489.png,pizza,pizza_232489,authentic,data/cocoglide/source/pizza_232489.png,,,0.0,,test
+24144,data/cocoglide/source/pizza_24144.png,pizza,pizza_24144,authentic,data/cocoglide/source/pizza_24144.png,,,0.0,,test
+337498,data/cocoglide/source/pizza_337498.png,pizza,pizza_337498,authentic,data/cocoglide/source/pizza_337498.png,,,0.0,,test
+351331,data/cocoglide/source/pizza_351331.png,pizza,pizza_351331,authentic,data/cocoglide/source/pizza_351331.png,,,0.0,,test
+369757,data/cocoglide/source/pizza_369757.png,pizza,pizza_369757,authentic,data/cocoglide/source/pizza_369757.png,,,0.0,,test
+402433,data/cocoglide/source/pizza_402433.png,pizza,pizza_402433,authentic,data/cocoglide/source/pizza_402433.png,,,0.0,,test
+43581,data/cocoglide/source/pizza_43581.png,pizza,pizza_43581,authentic,data/cocoglide/source/pizza_43581.png,,,0.0,,test
+451693,data/cocoglide/source/pizza_451693.png,pizza,pizza_451693,authentic,data/cocoglide/source/pizza_451693.png,,,0.0,,val
+476787,data/cocoglide/source/pizza_476787.png,pizza,pizza_476787,authentic,data/cocoglide/source/pizza_476787.png,,,0.0,,test
+520871,data/cocoglide/source/pizza_520871.png,pizza,pizza_520871,authentic,data/cocoglide/source/pizza_520871.png,,,0.0,,test
+532129,data/cocoglide/source/pizza_532129.png,pizza,pizza_532129,authentic,data/cocoglide/source/pizza_532129.png,,,0.0,,test
+279145,data/cocoglide/source/potted_plant_279145.png,potted plant,potted_plant_279145,authentic,data/cocoglide/source/potted_plant_279145.png,,,0.0,,test
+372260,data/cocoglide/source/potted_plant_372260.png,potted plant,potted_plant_372260,authentic,data/cocoglide/source/potted_plant_372260.png,,,0.0,,val
+415238,data/cocoglide/source/potted_plant_415238.png,potted plant,potted_plant_415238,authentic,data/cocoglide/source/potted_plant_415238.png,,,0.0,,val
+156278,data/cocoglide/source/refrigerator_156278.png,refrigerator,refrigerator_156278,authentic,data/cocoglide/source/refrigerator_156278.png,,,0.0,,test
+168593,data/cocoglide/source/refrigerator_168593.png,refrigerator,refrigerator_168593,authentic,data/cocoglide/source/refrigerator_168593.png,,,0.0,,test
+194724,data/cocoglide/source/refrigerator_194724.png,refrigerator,refrigerator_194724,authentic,data/cocoglide/source/refrigerator_194724.png,,,0.0,,test
+243344,data/cocoglide/source/refrigerator_243344.png,refrigerator,refrigerator_243344,authentic,data/cocoglide/source/refrigerator_243344.png,,,0.0,,test
+435880,data/cocoglide/source/refrigerator_435880.png,refrigerator,refrigerator_435880,authentic,data/cocoglide/source/refrigerator_435880.png,,,0.0,,val
+446522,data/cocoglide/source/refrigerator_446522.png,refrigerator,refrigerator_446522,authentic,data/cocoglide/source/refrigerator_446522.png,,,0.0,,val
+488075,data/cocoglide/source/refrigerator_488075.png,refrigerator,refrigerator_488075,authentic,data/cocoglide/source/refrigerator_488075.png,,,0.0,,test
+537672,data/cocoglide/source/refrigerator_537672.png,refrigerator,refrigerator_537672,authentic,data/cocoglide/source/refrigerator_537672.png,,,0.0,,test
+73326,data/cocoglide/source/refrigerator_73326.png,refrigerator,refrigerator_73326,authentic,data/cocoglide/source/refrigerator_73326.png,,,0.0,,val
+430286,data/cocoglide/source/remote_430286.png,remote,remote_430286,authentic,data/cocoglide/source/remote_430286.png,,,0.0,,val
+99428,data/cocoglide/source/remote_99428.png,remote,remote_99428,authentic,data/cocoglide/source/remote_99428.png,,,0.0,,test
+120853,data/cocoglide/source/sandwich_120853.png,sandwich,sandwich_120853,authentic,data/cocoglide/source/sandwich_120853.png,,,0.0,,val
+170595,data/cocoglide/source/sandwich_170595.png,sandwich,sandwich_170595,authentic,data/cocoglide/source/sandwich_170595.png,,,0.0,,val
+173091,data/cocoglide/source/sandwich_173091.png,sandwich,sandwich_173091,authentic,data/cocoglide/source/sandwich_173091.png,,,0.0,,test
+183965,data/cocoglide/source/sandwich_183965.png,sandwich,sandwich_183965,authentic,data/cocoglide/source/sandwich_183965.png,,,0.0,,test
+191580,data/cocoglide/source/sandwich_191580.png,sandwich,sandwich_191580,authentic,data/cocoglide/source/sandwich_191580.png,,,0.0,,val
+287959,data/cocoglide/source/sandwich_287959.png,sandwich,sandwich_287959,authentic,data/cocoglide/source/sandwich_287959.png,,,0.0,,test
+293044,data/cocoglide/source/sandwich_293044.png,sandwich,sandwich_293044,authentic,data/cocoglide/source/sandwich_293044.png,,,0.0,,val
+322574,data/cocoglide/source/sandwich_322574.png,sandwich,sandwich_322574,authentic,data/cocoglide/source/sandwich_322574.png,,,0.0,,test
+369771,data/cocoglide/source/sandwich_369771.png,sandwich,sandwich_369771,authentic,data/cocoglide/source/sandwich_369771.png,,,0.0,,val
+434297,data/cocoglide/source/sandwich_434297.png,sandwich,sandwich_434297,authentic,data/cocoglide/source/sandwich_434297.png,,,0.0,,val
+91779,data/cocoglide/source/sandwich_91779.png,sandwich,sandwich_91779,authentic,data/cocoglide/source/sandwich_91779.png,,,0.0,,test
+324715,data/cocoglide/source/scissors_324715.png,scissors,scissors_324715,authentic,data/cocoglide/source/scissors_324715.png,,,0.0,,val
+348012,data/cocoglide/source/scissors_348012.png,scissors,scissors_348012,authentic,data/cocoglide/source/scissors_348012.png,,,0.0,,val
+357501,data/cocoglide/source/scissors_357501.png,scissors,scissors_357501,authentic,data/cocoglide/source/scissors_357501.png,,,0.0,,val
+546826,data/cocoglide/source/scissors_546826.png,scissors,scissors_546826,authentic,data/cocoglide/source/scissors_546826.png,,,0.0,,test
+550322,data/cocoglide/source/scissors_550322.png,scissors,scissors_550322,authentic,data/cocoglide/source/scissors_550322.png,,,0.0,,val
+154947,data/cocoglide/source/sheep_154947.png,sheep,sheep_154947,authentic,data/cocoglide/source/sheep_154947.png,,,0.0,,val
+198960,data/cocoglide/source/sheep_198960.png,sheep,sheep_198960,authentic,data/cocoglide/source/sheep_198960.png,,,0.0,,test
+225184,data/cocoglide/source/sheep_225184.png,sheep,sheep_225184,authentic,data/cocoglide/source/sheep_225184.png,,,0.0,,test
+22589,data/cocoglide/source/sheep_22589.png,sheep,sheep_22589,authentic,data/cocoglide/source/sheep_22589.png,,,0.0,,test
+269196,data/cocoglide/source/sheep_269196.png,sheep,sheep_269196,authentic,data/cocoglide/source/sheep_269196.png,,,0.0,,test
+290592,data/cocoglide/source/sheep_290592.png,sheep,sheep_290592,authentic,data/cocoglide/source/sheep_290592.png,,,0.0,,test
+295231,data/cocoglide/source/sheep_295231.png,sheep,sheep_295231,authentic,data/cocoglide/source/sheep_295231.png,,,0.0,,test
+340272,data/cocoglide/source/sheep_340272.png,sheep,sheep_340272,authentic,data/cocoglide/source/sheep_340272.png,,,0.0,,test
+364322,data/cocoglide/source/sheep_364322.png,sheep,sheep_364322,authentic,data/cocoglide/source/sheep_364322.png,,,0.0,,test
+44699,data/cocoglide/source/sheep_44699.png,sheep,sheep_44699,authentic,data/cocoglide/source/sheep_44699.png,,,0.0,,test
+528524,data/cocoglide/source/sheep_528524.png,sheep,sheep_528524,authentic,data/cocoglide/source/sheep_528524.png,,,0.0,,test
+552612,data/cocoglide/source/sheep_552612.png,sheep,sheep_552612,authentic,data/cocoglide/source/sheep_552612.png,,,0.0,,test
+223789,data/cocoglide/source/sink_223789.png,sink,sink_223789,authentic,data/cocoglide/source/sink_223789.png,,,0.0,,test
+30213,data/cocoglide/source/sink_30213.png,sink,sink_30213,authentic,data/cocoglide/source/sink_30213.png,,,0.0,,test
+47121,data/cocoglide/source/sink_47121.png,sink,sink_47121,authentic,data/cocoglide/source/sink_47121.png,,,0.0,,test
+300842,data/cocoglide/source/skateboard_300842.png,skateboard,skateboard_300842,authentic,data/cocoglide/source/skateboard_300842.png,,,0.0,,test
+544052,data/cocoglide/source/skateboard_544052.png,skateboard,skateboard_544052,authentic,data/cocoglide/source/skateboard_544052.png,,,0.0,,test
+304817,data/cocoglide/source/snowboard_304817.png,snowboard,snowboard_304817,authentic,data/cocoglide/source/snowboard_304817.png,,,0.0,,val
+116362,data/cocoglide/source/spoon_116362.png,spoon,spoon_116362,authentic,data/cocoglide/source/spoon_116362.png,,,0.0,,test
+129113,data/cocoglide/source/spoon_129113.png,spoon,spoon_129113,authentic,data/cocoglide/source/spoon_129113.png,,,0.0,,test
+335427,data/cocoglide/source/spoon_335427.png,spoon,spoon_335427,authentic,data/cocoglide/source/spoon_335427.png,,,0.0,,test
+465430,data/cocoglide/source/spoon_465430.png,spoon,spoon_465430,authentic,data/cocoglide/source/spoon_465430.png,,,0.0,,test
+91654,data/cocoglide/source/spoon_91654.png,spoon,spoon_91654,authentic,data/cocoglide/source/spoon_91654.png,,,0.0,,val
+104198,data/cocoglide/source/stop_sign_104198.png,stop sign,stop_sign_104198,authentic,data/cocoglide/source/stop_sign_104198.png,,,0.0,,test
+126592,data/cocoglide/source/stop_sign_126592.png,stop sign,stop_sign_126592,authentic,data/cocoglide/source/stop_sign_126592.png,,,0.0,,test
+172856,data/cocoglide/source/stop_sign_172856.png,stop sign,stop_sign_172856,authentic,data/cocoglide/source/stop_sign_172856.png,,,0.0,,val
+196754,data/cocoglide/source/stop_sign_196754.png,stop sign,stop_sign_196754,authentic,data/cocoglide/source/stop_sign_196754.png,,,0.0,,val
+214200,data/cocoglide/source/stop_sign_214200.png,stop sign,stop_sign_214200,authentic,data/cocoglide/source/stop_sign_214200.png,,,0.0,,val
+222094,data/cocoglide/source/stop_sign_222094.png,stop sign,stop_sign_222094,authentic,data/cocoglide/source/stop_sign_222094.png,,,0.0,,val
+252332,data/cocoglide/source/stop_sign_252332.png,stop sign,stop_sign_252332,authentic,data/cocoglide/source/stop_sign_252332.png,,,0.0,,test
+283038,data/cocoglide/source/stop_sign_283038.png,stop sign,stop_sign_283038,authentic,data/cocoglide/source/stop_sign_283038.png,,,0.0,,test
+579893,data/cocoglide/source/stop_sign_579893.png,stop sign,stop_sign_579893,authentic,data/cocoglide/source/stop_sign_579893.png,,,0.0,,test
+79408,data/cocoglide/source/stop_sign_79408.png,stop sign,stop_sign_79408,authentic,data/cocoglide/source/stop_sign_79408.png,,,0.0,,test
+95899,data/cocoglide/source/stop_sign_95899.png,stop sign,stop_sign_95899,authentic,data/cocoglide/source/stop_sign_95899.png,,,0.0,,test
+125952,data/cocoglide/source/suitcase_125952.png,suitcase,suitcase_125952,authentic,data/cocoglide/source/suitcase_125952.png,,,0.0,,val
+180296,data/cocoglide/source/suitcase_180296.png,suitcase,suitcase_180296,authentic,data/cocoglide/source/suitcase_180296.png,,,0.0,,test
+294855,data/cocoglide/source/suitcase_294855.png,suitcase,suitcase_294855,authentic,data/cocoglide/source/suitcase_294855.png,,,0.0,,val
+304545,data/cocoglide/source/suitcase_304545.png,suitcase,suitcase_304545,authentic,data/cocoglide/source/suitcase_304545.png,,,0.0,,val
+359855,data/cocoglide/source/suitcase_359855.png,suitcase,suitcase_359855,authentic,data/cocoglide/source/suitcase_359855.png,,,0.0,,val
+370478,data/cocoglide/source/suitcase_370478.png,suitcase,suitcase_370478,authentic,data/cocoglide/source/suitcase_370478.png,,,0.0,,test
+389315,data/cocoglide/source/suitcase_389315.png,suitcase,suitcase_389315,authentic,data/cocoglide/source/suitcase_389315.png,,,0.0,,val
+432468,data/cocoglide/source/suitcase_432468.png,suitcase,suitcase_432468,authentic,data/cocoglide/source/suitcase_432468.png,,,0.0,,val
+443303,data/cocoglide/source/suitcase_443303.png,suitcase,suitcase_443303,authentic,data/cocoglide/source/suitcase_443303.png,,,0.0,,test
+453860,data/cocoglide/source/suitcase_453860.png,suitcase,suitcase_453860,authentic,data/cocoglide/source/suitcase_453860.png,,,0.0,,test
+475678,data/cocoglide/source/suitcase_475678.png,suitcase,suitcase_475678,authentic,data/cocoglide/source/suitcase_475678.png,,,0.0,,val
+485424,data/cocoglide/source/suitcase_485424.png,suitcase,suitcase_485424,authentic,data/cocoglide/source/suitcase_485424.png,,,0.0,,val
+534664,data/cocoglide/source/suitcase_534664.png,suitcase,suitcase_534664,authentic,data/cocoglide/source/suitcase_534664.png,,,0.0,,test
+81061,data/cocoglide/source/suitcase_81061.png,suitcase,suitcase_81061,authentic,data/cocoglide/source/suitcase_81061.png,,,0.0,,test
+84650,data/cocoglide/source/suitcase_84650.png,suitcase,suitcase_84650,authentic,data/cocoglide/source/suitcase_84650.png,,,0.0,,val
+107554,data/cocoglide/source/surfboard_107554.png,surfboard,surfboard_107554,authentic,data/cocoglide/source/surfboard_107554.png,,,0.0,,test
+164115,data/cocoglide/source/surfboard_164115.png,surfboard,surfboard_164115,authentic,data/cocoglide/source/surfboard_164115.png,,,0.0,,test
+355677,data/cocoglide/source/surfboard_355677.png,surfboard,surfboard_355677,authentic,data/cocoglide/source/surfboard_355677.png,,,0.0,,test
+377882,data/cocoglide/source/surfboard_377882.png,surfboard,surfboard_377882,authentic,data/cocoglide/source/surfboard_377882.png,,,0.0,,val
+92177,data/cocoglide/source/surfboard_92177.png,surfboard,surfboard_92177,authentic,data/cocoglide/source/surfboard_92177.png,,,0.0,,test
+125062,data/cocoglide/source/teddy_bear_125062.png,teddy bear,teddy_bear_125062,authentic,data/cocoglide/source/teddy_bear_125062.png,,,0.0,,val
+199681,data/cocoglide/source/teddy_bear_199681.png,teddy bear,teddy_bear_199681,authentic,data/cocoglide/source/teddy_bear_199681.png,,,0.0,,val
+219283,data/cocoglide/source/teddy_bear_219283.png,teddy bear,teddy_bear_219283,authentic,data/cocoglide/source/teddy_bear_219283.png,,,0.0,,test
+220310,data/cocoglide/source/teddy_bear_220310.png,teddy bear,teddy_bear_220310,authentic,data/cocoglide/source/teddy_bear_220310.png,,,0.0,,test
+35963,data/cocoglide/source/teddy_bear_35963.png,teddy bear,teddy_bear_35963,authentic,data/cocoglide/source/teddy_bear_35963.png,,,0.0,,test
+370900,data/cocoglide/source/teddy_bear_370900.png,teddy bear,teddy_bear_370900,authentic,data/cocoglide/source/teddy_bear_370900.png,,,0.0,,test
+409268,data/cocoglide/source/teddy_bear_409268.png,teddy bear,teddy_bear_409268,authentic,data/cocoglide/source/teddy_bear_409268.png,,,0.0,,test
+478393,data/cocoglide/source/teddy_bear_478393.png,teddy bear,teddy_bear_478393,authentic,data/cocoglide/source/teddy_bear_478393.png,,,0.0,,test
+50844,data/cocoglide/source/teddy_bear_50844.png,teddy bear,teddy_bear_50844,authentic,data/cocoglide/source/teddy_bear_50844.png,,,0.0,,val
+534601,data/cocoglide/source/teddy_bear_534601.png,teddy bear,teddy_bear_534601,authentic,data/cocoglide/source/teddy_bear_534601.png,,,0.0,,test
+537802,data/cocoglide/source/teddy_bear_537802.png,teddy bear,teddy_bear_537802,authentic,data/cocoglide/source/teddy_bear_537802.png,,,0.0,,test
+563758,data/cocoglide/source/teddy_bear_563758.png,teddy bear,teddy_bear_563758,authentic,data/cocoglide/source/teddy_bear_563758.png,,,0.0,,test
+80413,data/cocoglide/source/teddy_bear_80413.png,teddy bear,teddy_bear_80413,authentic,data/cocoglide/source/teddy_bear_80413.png,,,0.0,,test
+131938,data/cocoglide/source/tie_131938.png,tie,tie_131938,authentic,data/cocoglide/source/tie_131938.png,,,0.0,,val
+189436,data/cocoglide/source/tie_189436.png,tie,tie_189436,authentic,data/cocoglide/source/tie_189436.png,,,0.0,,test
+471869,data/cocoglide/source/tie_471869.png,tie,tie_471869,authentic,data/cocoglide/source/tie_471869.png,,,0.0,,test
+505573,data/cocoglide/source/tie_505573.png,tie,tie_505573,authentic,data/cocoglide/source/tie_505573.png,,,0.0,,test
+232348,data/cocoglide/source/toaster_232348.png,toaster,toaster_232348,authentic,data/cocoglide/source/toaster_232348.png,,,0.0,,val
+66841,data/cocoglide/source/toaster_66841.png,toaster,toaster_66841,authentic,data/cocoglide/source/toaster_66841.png,,,0.0,,test
+138819,data/cocoglide/source/toilet_138819.png,toilet,toilet_138819,authentic,data/cocoglide/source/toilet_138819.png,,,0.0,,val
+147518,data/cocoglide/source/toilet_147518.png,toilet,toilet_147518,authentic,data/cocoglide/source/toilet_147518.png,,,0.0,,test
+245764,data/cocoglide/source/toilet_245764.png,toilet,toilet_245764,authentic,data/cocoglide/source/toilet_245764.png,,,0.0,,test
+272416,data/cocoglide/source/toilet_272416.png,toilet,toilet_272416,authentic,data/cocoglide/source/toilet_272416.png,,,0.0,,test
+32285,data/cocoglide/source/toilet_32285.png,toilet,toilet_32285,authentic,data/cocoglide/source/toilet_32285.png,,,0.0,,test
+331352,data/cocoglide/source/toilet_331352.png,toilet,toilet_331352,authentic,data/cocoglide/source/toilet_331352.png,,,0.0,,test
+348216,data/cocoglide/source/toilet_348216.png,toilet,toilet_348216,authentic,data/cocoglide/source/toilet_348216.png,,,0.0,,val
+394328,data/cocoglide/source/toilet_394328.png,toilet,toilet_394328,authentic,data/cocoglide/source/toilet_394328.png,,,0.0,,val
+423971,data/cocoglide/source/toilet_423971.png,toilet,toilet_423971,authentic,data/cocoglide/source/toilet_423971.png,,,0.0,,test
+431140,data/cocoglide/source/toilet_431140.png,toilet,toilet_431140,authentic,data/cocoglide/source/toilet_431140.png,,,0.0,,val
+59920,data/cocoglide/source/toilet_59920.png,toilet,toilet_59920,authentic,data/cocoglide/source/toilet_59920.png,,,0.0,,test
+61471,data/cocoglide/source/toilet_61471.png,toilet,toilet_61471,authentic,data/cocoglide/source/toilet_61471.png,,,0.0,,test
+85576,data/cocoglide/source/toilet_85576.png,toilet,toilet_85576,authentic,data/cocoglide/source/toilet_85576.png,,,0.0,,val
+160666,data/cocoglide/source/toothbrush_160666.png,toothbrush,toothbrush_160666,authentic,data/cocoglide/source/toothbrush_160666.png,,,0.0,,test
+241319,data/cocoglide/source/toothbrush_241319.png,toothbrush,toothbrush_241319,authentic,data/cocoglide/source/toothbrush_241319.png,,,0.0,,test
+365385,data/cocoglide/source/toothbrush_365385.png,toothbrush,toothbrush_365385,authentic,data/cocoglide/source/toothbrush_365385.png,,,0.0,,test
+521405,data/cocoglide/source/toothbrush_521405.png,toothbrush,toothbrush_521405,authentic,data/cocoglide/source/toothbrush_521405.png,,,0.0,,val
+269942,data/cocoglide/source/traffic_light_269942.png,traffic light,traffic_light_269942,authentic,data/cocoglide/source/traffic_light_269942.png,,,0.0,,test
+284762,data/cocoglide/source/traffic_light_284762.png,traffic light,traffic_light_284762,authentic,data/cocoglide/source/traffic_light_284762.png,,,0.0,,test
+526392,data/cocoglide/source/traffic_light_526392.png,traffic light,traffic_light_526392,authentic,data/cocoglide/source/traffic_light_526392.png,,,0.0,,test
+571943,data/cocoglide/source/traffic_light_571943.png,traffic light,traffic_light_571943,authentic,data/cocoglide/source/traffic_light_571943.png,,,0.0,,test
+88218,data/cocoglide/source/traffic_light_88218.png,traffic light,traffic_light_88218,authentic,data/cocoglide/source/traffic_light_88218.png,,,0.0,,test
+129135,data/cocoglide/source/train_129135.png,train,train_129135,authentic,data/cocoglide/source/train_129135.png,,,0.0,,test
+134722,data/cocoglide/source/train_134722.png,train,train_134722,authentic,data/cocoglide/source/train_134722.png,,,0.0,,test
+184400,data/cocoglide/source/train_184400.png,train,train_184400,authentic,data/cocoglide/source/train_184400.png,,,0.0,,val
+210502,data/cocoglide/source/train_210502.png,train,train_210502,authentic,data/cocoglide/source/train_210502.png,,,0.0,,test
+221213,data/cocoglide/source/train_221213.png,train,train_221213,authentic,data/cocoglide/source/train_221213.png,,,0.0,,test
+232538,data/cocoglide/source/train_232538.png,train,train_232538,authentic,data/cocoglide/source/train_232538.png,,,0.0,,test
+338986,data/cocoglide/source/train_338986.png,train,train_338986,authentic,data/cocoglide/source/train_338986.png,,,0.0,,test
+364587,data/cocoglide/source/train_364587.png,train,train_364587,authentic,data/cocoglide/source/train_364587.png,,,0.0,,test
+416269,data/cocoglide/source/train_416269.png,train,train_416269,authentic,data/cocoglide/source/train_416269.png,,,0.0,,test
+478286,data/cocoglide/source/train_478286.png,train,train_478286,authentic,data/cocoglide/source/train_478286.png,,,0.0,,val
+508482,data/cocoglide/source/train_508482.png,train,train_508482,authentic,data/cocoglide/source/train_508482.png,,,0.0,,val
+534639,data/cocoglide/source/train_534639.png,train,train_534639,authentic,data/cocoglide/source/train_534639.png,,,0.0,,test
+66135,data/cocoglide/source/train_66135.png,train,train_66135,authentic,data/cocoglide/source/train_66135.png,,,0.0,,test
+196759,data/cocoglide/source/truck_196759.png,truck,truck_196759,authentic,data/cocoglide/source/truck_196759.png,,,0.0,,test
+272049,data/cocoglide/source/truck_272049.png,truck,truck_272049,authentic,data/cocoglide/source/truck_272049.png,,,0.0,,test
+314914,data/cocoglide/source/truck_314914.png,truck,truck_314914,authentic,data/cocoglide/source/truck_314914.png,,,0.0,,val
+474164,data/cocoglide/source/truck_474164.png,truck,truck_474164,authentic,data/cocoglide/source/truck_474164.png,,,0.0,,test
+498286,data/cocoglide/source/truck_498286.png,truck,truck_498286,authentic,data/cocoglide/source/truck_498286.png,,,0.0,,test
+523782,data/cocoglide/source/truck_523782.png,truck,truck_523782,authentic,data/cocoglide/source/truck_523782.png,,,0.0,,val
+76417,data/cocoglide/source/truck_76417.png,truck,truck_76417,authentic,data/cocoglide/source/truck_76417.png,,,0.0,,test
+131131,data/cocoglide/source/tv_131131.png,tv,tv_131131,authentic,data/cocoglide/source/tv_131131.png,,,0.0,,test
+246308,data/cocoglide/source/tv_246308.png,tv,tv_246308,authentic,data/cocoglide/source/tv_246308.png,,,0.0,,test
+357941,data/cocoglide/source/tv_357941.png,tv,tv_357941,authentic,data/cocoglide/source/tv_357941.png,,,0.0,,test
+366141,data/cocoglide/source/tv_366141.png,tv,tv_366141,authentic,data/cocoglide/source/tv_366141.png,,,0.0,,test
+368684,data/cocoglide/source/tv_368684.png,tv,tv_368684,authentic,data/cocoglide/source/tv_368684.png,,,0.0,,val
+387098,data/cocoglide/source/tv_387098.png,tv,tv_387098,authentic,data/cocoglide/source/tv_387098.png,,,0.0,,test
+453722,data/cocoglide/source/tv_453722.png,tv,tv_453722,authentic,data/cocoglide/source/tv_453722.png,,,0.0,,val
+555009,data/cocoglide/source/tv_555009.png,tv,tv_555009,authentic,data/cocoglide/source/tv_555009.png,,,0.0,,val
+56344,data/cocoglide/source/tv_56344.png,tv,tv_56344,authentic,data/cocoglide/source/tv_56344.png,,,0.0,,test
+66635,data/cocoglide/source/tv_66635.png,tv,tv_66635,authentic,data/cocoglide/source/tv_66635.png,,,0.0,,test
+72813,data/cocoglide/source/tv_72813.png,tv,tv_72813,authentic,data/cocoglide/source/tv_72813.png,,,0.0,,val
+77396,data/cocoglide/source/tv_77396.png,tv,tv_77396,authentic,data/cocoglide/source/tv_77396.png,,,0.0,,test
+98839,data/cocoglide/source/tv_98839.png,tv,tv_98839,authentic,data/cocoglide/source/tv_98839.png,,,0.0,,val
+121506,data/cocoglide/source/umbrella_121506.png,umbrella,umbrella_121506,authentic,data/cocoglide/source/umbrella_121506.png,,,0.0,,test
+146363,data/cocoglide/source/umbrella_146363.png,umbrella,umbrella_146363,authentic,data/cocoglide/source/umbrella_146363.png,,,0.0,,test
+203580,data/cocoglide/source/umbrella_203580.png,umbrella,umbrella_203580,authentic,data/cocoglide/source/umbrella_203580.png,,,0.0,,val
+222991,data/cocoglide/source/umbrella_222991.png,umbrella,umbrella_222991,authentic,data/cocoglide/source/umbrella_222991.png,,,0.0,,test
+231088,data/cocoglide/source/umbrella_231088.png,umbrella,umbrella_231088,authentic,data/cocoglide/source/umbrella_231088.png,,,0.0,,test
+233033,data/cocoglide/source/umbrella_233033.png,umbrella,umbrella_233033,authentic,data/cocoglide/source/umbrella_233033.png,,,0.0,,test
+341058,data/cocoglide/source/umbrella_341058.png,umbrella,umbrella_341058,authentic,data/cocoglide/source/umbrella_341058.png,,,0.0,,test
+416991,data/cocoglide/source/umbrella_416991.png,umbrella,umbrella_416991,authentic,data/cocoglide/source/umbrella_416991.png,,,0.0,,val
+458663,data/cocoglide/source/umbrella_458663.png,umbrella,umbrella_458663,authentic,data/cocoglide/source/umbrella_458663.png,,,0.0,,test
+526103,data/cocoglide/source/umbrella_526103.png,umbrella,umbrella_526103,authentic,data/cocoglide/source/umbrella_526103.png,,,0.0,,val
+528980,data/cocoglide/source/umbrella_528980.png,umbrella,umbrella_528980,authentic,data/cocoglide/source/umbrella_528980.png,,,0.0,,test
+540280,data/cocoglide/source/umbrella_540280.png,umbrella,umbrella_540280,authentic,data/cocoglide/source/umbrella_540280.png,,,0.0,,test
+159282,data/cocoglide/source/vase_159282.png,vase,vase_159282,authentic,data/cocoglide/source/vase_159282.png,,,0.0,,test
+176232,data/cocoglide/source/vase_176232.png,vase,vase_176232,authentic,data/cocoglide/source/vase_176232.png,,,0.0,,test
+51326,data/cocoglide/source/vase_51326.png,vase,vase_51326,authentic,data/cocoglide/source/vase_51326.png,,,0.0,,test
+521282,data/cocoglide/source/vase_521282.png,vase,vase_521282,authentic,data/cocoglide/source/vase_521282.png,,,0.0,,test
+530457,data/cocoglide/source/vase_530457.png,vase,vase_530457,authentic,data/cocoglide/source/vase_530457.png,,,0.0,,test
+69795,data/cocoglide/source/vase_69795.png,vase,vase_69795,authentic,data/cocoglide/source/vase_69795.png,,,0.0,,test
+95786,data/cocoglide/source/vase_95786.png,vase,vase_95786,authentic,data/cocoglide/source/vase_95786.png,,,0.0,,test
+146489,data/cocoglide/source/wine_glass_146489.png,wine glass,wine_glass_146489,authentic,data/cocoglide/source/wine_glass_146489.png,,,0.0,,test
+304984,data/cocoglide/source/wine_glass_304984.png,wine glass,wine_glass_304984,authentic,data/cocoglide/source/wine_glass_304984.png,,,0.0,,test
+416885,data/cocoglide/source/wine_glass_416885.png,wine glass,wine_glass_416885,authentic,data/cocoglide/source/wine_glass_416885.png,,,0.0,,test
+533206,data/cocoglide/source/wine_glass_533206.png,wine glass,wine_glass_533206,authentic,data/cocoglide/source/wine_glass_533206.png,,,0.0,,test
+567825,data/cocoglide/source/wine_glass_567825.png,wine glass,wine_glass_567825,authentic,data/cocoglide/source/wine_glass_567825.png,,,0.0,,val
+110211,data/cocoglide/source/zebra_110211.png,zebra,zebra_110211,authentic,data/cocoglide/source/zebra_110211.png,,,0.0,,test
+122969,data/cocoglide/source/zebra_122969.png,zebra,zebra_122969,authentic,data/cocoglide/source/zebra_122969.png,,,0.0,,test
+129054,data/cocoglide/source/zebra_129054.png,zebra,zebra_129054,authentic,data/cocoglide/source/zebra_129054.png,,,0.0,,test
+185409,data/cocoglide/source/zebra_185409.png,zebra,zebra_185409,authentic,data/cocoglide/source/zebra_185409.png,,,0.0,,val
+20059,data/cocoglide/source/zebra_20059.png,zebra,zebra_20059,authentic,data/cocoglide/source/zebra_20059.png,,,0.0,,val
+25139,data/cocoglide/source/zebra_25139.png,zebra,zebra_25139,authentic,data/cocoglide/source/zebra_25139.png,,,0.0,,val
+290833,data/cocoglide/source/zebra_290833.png,zebra,zebra_290833,authentic,data/cocoglide/source/zebra_290833.png,,,0.0,,test
+291861,data/cocoglide/source/zebra_291861.png,zebra,zebra_291861,authentic,data/cocoglide/source/zebra_291861.png,,,0.0,,val
+31269,data/cocoglide/source/zebra_31269.png,zebra,zebra_31269,authentic,data/cocoglide/source/zebra_31269.png,,,0.0,,test
+317024,data/cocoglide/source/zebra_317024.png,zebra,zebra_317024,authentic,data/cocoglide/source/zebra_317024.png,,,0.0,,val
+320632,data/cocoglide/source/zebra_320632.png,zebra,zebra_320632,authentic,data/cocoglide/source/zebra_320632.png,,,0.0,,test
+504439,data/cocoglide/source/zebra_504439.png,zebra,zebra_504439,authentic,data/cocoglide/source/zebra_504439.png,,,0.0,,test
+139871,data/cocoglide/source/airplane_139871.png,airplane,airplane_139871,edited,data/cocoglide/target/airplane_139871.png,data/cocoglide/mask/airplane_139871.png,vehicle,0.2480621337890625,medium,test
+208901,data/cocoglide/source/airplane_208901.png,airplane,airplane_208901,edited,data/cocoglide/target/airplane_208901.png,data/cocoglide/mask/airplane_208901.png,vehicle,0.038909912109375,small,test
+323709,data/cocoglide/source/airplane_323709.png,airplane,airplane_323709,edited,data/cocoglide/target/airplane_323709.png,data/cocoglide/mask/airplane_323709.png,vehicle,0.1616058349609375,medium,test
+383621,data/cocoglide/source/airplane_383621.png,airplane,airplane_383621,edited,data/cocoglide/target/airplane_383621.png,data/cocoglide/mask/airplane_383621.png,vehicle,0.0770263671875,medium,test
+44652,data/cocoglide/source/airplane_44652.png,airplane,airplane_44652,edited,data/cocoglide/target/airplane_44652.png,data/cocoglide/mask/airplane_44652.png,vehicle,0.0417938232421875,small,val
+452122,data/cocoglide/source/airplane_452122.png,airplane,airplane_452122,edited,data/cocoglide/target/airplane_452122.png,data/cocoglide/mask/airplane_452122.png,vehicle,0.1358642578125,medium,val
+525322,data/cocoglide/source/airplane_525322.png,airplane,airplane_525322,edited,data/cocoglide/target/airplane_525322.png,data/cocoglide/mask/airplane_525322.png,vehicle,0.113250732421875,medium,test
+545407,data/cocoglide/source/airplane_545407.png,airplane,airplane_545407,edited,data/cocoglide/target/airplane_545407.png,data/cocoglide/mask/airplane_545407.png,vehicle,0.048736572265625,small,test
+553094,data/cocoglide/source/airplane_553094.png,airplane,airplane_553094,edited,data/cocoglide/target/airplane_553094.png,data/cocoglide/mask/airplane_553094.png,vehicle,0.1666717529296875,medium,test
+567432,data/cocoglide/source/airplane_567432.png,airplane,airplane_567432,edited,data/cocoglide/target/airplane_567432.png,data/cocoglide/mask/airplane_567432.png,vehicle,0.051971435546875,medium,test
+424721,data/cocoglide/source/apple_424721.png,apple,apple_424721,edited,data/cocoglide/target/apple_424721.png,data/cocoglide/mask/apple_424721.png,food,0.0655517578125,medium,test
+562059,data/cocoglide/source/apple_562059.png,apple,apple_562059,edited,data/cocoglide/target/apple_562059.png,data/cocoglide/mask/apple_562059.png,food,0.1450042724609375,medium,test
+32610,data/cocoglide/source/backpack_32610.png,backpack,backpack_32610,edited,data/cocoglide/target/backpack_32610.png,data/cocoglide/mask/backpack_32610.png,accessory,0.23590087890625,medium,test
+161820,data/cocoglide/source/banana_161820.png,banana,banana_161820,edited,data/cocoglide/target/banana_161820.png,data/cocoglide/mask/banana_161820.png,food,0.7010040283203125,large,val
+28809,data/cocoglide/source/banana_28809.png,banana,banana_28809,edited,data/cocoglide/target/banana_28809.png,data/cocoglide/mask/banana_28809.png,food,0.40374755859375,large,test
+312406,data/cocoglide/source/banana_312406.png,banana,banana_312406,edited,data/cocoglide/target/banana_312406.png,data/cocoglide/mask/banana_312406.png,food,0.0864105224609375,medium,test
+346707,data/cocoglide/source/banana_346707.png,banana,banana_346707,edited,data/cocoglide/target/banana_346707.png,data/cocoglide/mask/banana_346707.png,food,0.2114105224609375,medium,test
+348708,data/cocoglide/source/banana_348708.png,banana,banana_348708,edited,data/cocoglide/target/banana_348708.png,data/cocoglide/mask/banana_348708.png,food,0.2392425537109375,medium,test
+407574,data/cocoglide/source/banana_407574.png,banana,banana_407574,edited,data/cocoglide/target/banana_407574.png,data/cocoglide/mask/banana_407574.png,food,0.3850250244140625,large,val
+548506,data/cocoglide/source/banana_548506.png,banana,banana_548506,edited,data/cocoglide/target/banana_548506.png,data/cocoglide/mask/banana_548506.png,food,0.2992401123046875,large,test
+575500,data/cocoglide/source/banana_575500.png,banana,banana_575500,edited,data/cocoglide/target/banana_575500.png,data/cocoglide/mask/banana_575500.png,food,0.1118011474609375,medium,test
+581781,data/cocoglide/source/banana_581781.png,banana,banana_581781,edited,data/cocoglide/target/banana_581781.png,data/cocoglide/mask/banana_581781.png,food,0.428802490234375,large,test
+78959,data/cocoglide/source/banana_78959.png,banana,banana_78959,edited,data/cocoglide/target/banana_78959.png,data/cocoglide/mask/banana_78959.png,food,0.071746826171875,medium,test
+292330,data/cocoglide/source/baseball_bat_292330.png,baseball bat,baseball_bat_292330,edited,data/cocoglide/target/baseball_bat_292330.png,data/cocoglide/mask/baseball_bat_292330.png,sports,0.01971435546875,small,test
+57232,data/cocoglide/source/baseball_bat_57232.png,baseball bat,baseball_bat_57232,edited,data/cocoglide/target/baseball_bat_57232.png,data/cocoglide/mask/baseball_bat_57232.png,sports,0.3008880615234375,large,test
+27932,data/cocoglide/source/baseball_glove_27932.png,baseball glove,baseball_glove_27932,edited,data/cocoglide/target/baseball_glove_27932.png,data/cocoglide/mask/baseball_glove_27932.png,sports,0.142669677734375,medium,test
+132622,data/cocoglide/source/bear_132622.png,bear,bear_132622,edited,data/cocoglide/target/bear_132622.png,data/cocoglide/mask/bear_132622.png,animal,0.753997802734375,large,test
+194216,data/cocoglide/source/bear_194216.png,bear,bear_194216,edited,data/cocoglide/target/bear_194216.png,data/cocoglide/mask/bear_194216.png,animal,0.027496337890625,small,test
+20247,data/cocoglide/source/bear_20247.png,bear,bear_20247,edited,data/cocoglide/target/bear_20247.png,data/cocoglide/mask/bear_20247.png,animal,0.1683197021484375,medium,test
+203546,data/cocoglide/source/bear_203546.png,bear,bear_203546,edited,data/cocoglide/target/bear_203546.png,data/cocoglide/mask/bear_203546.png,animal,0.2733306884765625,large,test
+285,data/cocoglide/source/bear_285.png,bear,bear_285,edited,data/cocoglide/target/bear_285.png,data/cocoglide/mask/bear_285.png,animal,0.782501220703125,large,test
+308753,data/cocoglide/source/bear_308753.png,bear,bear_308753,edited,data/cocoglide/target/bear_308753.png,data/cocoglide/mask/bear_308753.png,animal,0.0216522216796875,small,test
+318080,data/cocoglide/source/bear_318080.png,bear,bear_318080,edited,data/cocoglide/target/bear_318080.png,data/cocoglide/mask/bear_318080.png,animal,0.339996337890625,large,val
+414261,data/cocoglide/source/bear_414261.png,bear,bear_414261,edited,data/cocoglide/target/bear_414261.png,data/cocoglide/mask/bear_414261.png,animal,0.4145050048828125,large,test
+96960,data/cocoglide/source/bear_96960.png,bear,bear_96960,edited,data/cocoglide/target/bear_96960.png,data/cocoglide/mask/bear_96960.png,animal,0.2719879150390625,large,test
+366199,data/cocoglide/source/bed_366199.png,bed,bed_366199,edited,data/cocoglide/target/bed_366199.png,data/cocoglide/mask/bed_366199.png,furniture,0.3952789306640625,large,test
+384651,data/cocoglide/source/bed_384651.png,bed,bed_384651,edited,data/cocoglide/target/bed_384651.png,data/cocoglide/mask/bed_384651.png,furniture,0.15850830078125,medium,test
+39956,data/cocoglide/source/bed_39956.png,bed,bed_39956,edited,data/cocoglide/target/bed_39956.png,data/cocoglide/mask/bed_39956.png,furniture,0.1275482177734375,medium,test
+435299,data/cocoglide/source/bed_435299.png,bed,bed_435299,edited,data/cocoglide/target/bed_435299.png,data/cocoglide/mask/bed_435299.png,furniture,0.4197998046875,large,test
+577182,data/cocoglide/source/bench_577182.png,bench,bench_577182,edited,data/cocoglide/target/bench_577182.png,data/cocoglide/mask/bench_577182.png,outdoor,0.4858856201171875,large,test
+101762,data/cocoglide/source/bicycle_101762.png,bicycle,bicycle_101762,edited,data/cocoglide/target/bicycle_101762.png,data/cocoglide/mask/bicycle_101762.png,vehicle,0.5362091064453125,large,test
+196843,data/cocoglide/source/bicycle_196843.png,bicycle,bicycle_196843,edited,data/cocoglide/target/bicycle_196843.png,data/cocoglide/mask/bicycle_196843.png,vehicle,0.0490875244140625,small,test
+224051,data/cocoglide/source/bicycle_224051.png,bicycle,bicycle_224051,edited,data/cocoglide/target/bicycle_224051.png,data/cocoglide/mask/bicycle_224051.png,vehicle,0.1402587890625,medium,val
+242287,data/cocoglide/source/bicycle_242287.png,bicycle,bicycle_242287,edited,data/cocoglide/target/bicycle_242287.png,data/cocoglide/mask/bicycle_242287.png,vehicle,0.146636962890625,medium,val
+36844,data/cocoglide/source/bicycle_36844.png,bicycle,bicycle_36844,edited,data/cocoglide/target/bicycle_36844.png,data/cocoglide/mask/bicycle_36844.png,vehicle,0.03472900390625,small,test
+426166,data/cocoglide/source/bicycle_426166.png,bicycle,bicycle_426166,edited,data/cocoglide/target/bicycle_426166.png,data/cocoglide/mask/bicycle_426166.png,vehicle,0.057220458984375,medium,test
+147498,data/cocoglide/source/bird_147498.png,bird,bird_147498,edited,data/cocoglide/target/bird_147498.png,data/cocoglide/mask/bird_147498.png,animal,0.350250244140625,large,test
+186938,data/cocoglide/source/bird_186938.png,bird,bird_186938,edited,data/cocoglide/target/bird_186938.png,data/cocoglide/mask/bird_186938.png,animal,0.2540130615234375,large,val
+229997,data/cocoglide/source/bird_229997.png,bird,bird_229997,edited,data/cocoglide/target/bird_229997.png,data/cocoglide/mask/bird_229997.png,animal,0.095062255859375,medium,test
+402519,data/cocoglide/source/bird_402519.png,bird,bird_402519,edited,data/cocoglide/target/bird_402519.png,data/cocoglide/mask/bird_402519.png,animal,0.06256103515625,medium,test
+404568,data/cocoglide/source/bird_404568.png,bird,bird_404568,edited,data/cocoglide/target/bird_404568.png,data/cocoglide/mask/bird_404568.png,animal,0.1264190673828125,medium,test
+489046,data/cocoglide/source/bird_489046.png,bird,bird_489046,edited,data/cocoglide/target/bird_489046.png,data/cocoglide/mask/bird_489046.png,animal,0.0316925048828125,small,val
+544811,data/cocoglide/source/bird_544811.png,bird,bird_544811,edited,data/cocoglide/target/bird_544811.png,data/cocoglide/mask/bird_544811.png,animal,0.0252685546875,small,test
+572517,data/cocoglide/source/bird_572517.png,bird,bird_572517,edited,data/cocoglide/target/bird_572517.png,data/cocoglide/mask/bird_572517.png,animal,0.133758544921875,medium,test
+133233,data/cocoglide/source/boat_133233.png,boat,boat_133233,edited,data/cocoglide/target/boat_133233.png,data/cocoglide/mask/boat_133233.png,vehicle,0.121734619140625,medium,test
+133645,data/cocoglide/source/boat_133645.png,boat,boat_133645,edited,data/cocoglide/target/boat_133645.png,data/cocoglide/mask/boat_133645.png,vehicle,0.075439453125,medium,val
+156372,data/cocoglide/source/boat_156372.png,boat,boat_156372,edited,data/cocoglide/target/boat_156372.png,data/cocoglide/mask/boat_156372.png,vehicle,0.348907470703125,large,test
+209972,data/cocoglide/source/boat_209972.png,boat,boat_209972,edited,data/cocoglide/target/boat_209972.png,data/cocoglide/mask/boat_209972.png,vehicle,0.0451812744140625,small,test
+228436,data/cocoglide/source/boat_228436.png,boat,boat_228436,edited,data/cocoglide/target/boat_228436.png,data/cocoglide/mask/boat_228436.png,vehicle,0.1096649169921875,medium,test
+267940,data/cocoglide/source/boat_267940.png,boat,boat_267940,edited,data/cocoglide/target/boat_267940.png,data/cocoglide/mask/boat_267940.png,vehicle,0.07879638671875,medium,val
+311518,data/cocoglide/source/boat_311518.png,boat,boat_311518,edited,data/cocoglide/target/boat_311518.png,data/cocoglide/mask/boat_311518.png,vehicle,0.072998046875,medium,test
+328286,data/cocoglide/source/boat_328286.png,boat,boat_328286,edited,data/cocoglide/target/boat_328286.png,data/cocoglide/mask/boat_328286.png,vehicle,0.111175537109375,medium,val
+451090,data/cocoglide/source/boat_451090.png,boat,boat_451090,edited,data/cocoglide/target/boat_451090.png,data/cocoglide/mask/boat_451090.png,vehicle,0.1385955810546875,medium,val
+491725,data/cocoglide/source/boat_491725.png,boat,boat_491725,edited,data/cocoglide/target/boat_491725.png,data/cocoglide/mask/boat_491725.png,vehicle,0.089447021484375,medium,val
+531495,data/cocoglide/source/boat_531495.png,boat,boat_531495,edited,data/cocoglide/target/boat_531495.png,data/cocoglide/mask/boat_531495.png,vehicle,0.0327606201171875,small,test
+543300,data/cocoglide/source/boat_543300.png,boat,boat_543300,edited,data/cocoglide/target/boat_543300.png,data/cocoglide/mask/boat_543300.png,vehicle,0.2389678955078125,medium,test
+561335,data/cocoglide/source/boat_561335.png,boat,boat_561335,edited,data/cocoglide/target/boat_561335.png,data/cocoglide/mask/boat_561335.png,vehicle,0.1535797119140625,medium,val
+375078,data/cocoglide/source/bottle_375078.png,bottle,bottle_375078,edited,data/cocoglide/target/bottle_375078.png,data/cocoglide/mask/bottle_375078.png,kitchen,0.068450927734375,medium,test
+209142,data/cocoglide/source/bowl_209142.png,bowl,bowl_209142,edited,data/cocoglide/target/bowl_209142.png,data/cocoglide/mask/bowl_209142.png,kitchen,0.9976959228515625,large,test
+2149,data/cocoglide/source/bowl_2149.png,bowl,bowl_2149,edited,data/cocoglide/target/bowl_2149.png,data/cocoglide/mask/bowl_2149.png,kitchen,0.7581329345703125,large,test
+104612,data/cocoglide/source/broccoli_104612.png,broccoli,broccoli_104612,edited,data/cocoglide/target/broccoli_104612.png,data/cocoglide/mask/broccoli_104612.png,food,0.3118438720703125,large,test
+132116,data/cocoglide/source/broccoli_132116.png,broccoli,broccoli_132116,edited,data/cocoglide/target/broccoli_132116.png,data/cocoglide/mask/broccoli_132116.png,food,0.1824188232421875,medium,test
+231822,data/cocoglide/source/broccoli_231822.png,broccoli,broccoli_231822,edited,data/cocoglide/target/broccoli_231822.png,data/cocoglide/mask/broccoli_231822.png,food,0.0271453857421875,small,val
+255912,data/cocoglide/source/broccoli_255912.png,broccoli,broccoli_255912,edited,data/cocoglide/target/broccoli_255912.png,data/cocoglide/mask/broccoli_255912.png,food,0.060394287109375,medium,test
+34205,data/cocoglide/source/broccoli_34205.png,broccoli,broccoli_34205,edited,data/cocoglide/target/broccoli_34205.png,data/cocoglide/mask/broccoli_34205.png,food,0.0984039306640625,medium,test
+3501,data/cocoglide/source/broccoli_3501.png,broccoli,broccoli_3501,edited,data/cocoglide/target/broccoli_3501.png,data/cocoglide/mask/broccoli_3501.png,food,0.083099365234375,medium,test
+350388,data/cocoglide/source/broccoli_350388.png,broccoli,broccoli_350388,edited,data/cocoglide/target/broccoli_350388.png,data/cocoglide/mask/broccoli_350388.png,food,0.1222076416015625,medium,val
+356498,data/cocoglide/source/broccoli_356498.png,broccoli,broccoli_356498,edited,data/cocoglide/target/broccoli_356498.png,data/cocoglide/mask/broccoli_356498.png,food,0.1207122802734375,medium,test
+3845,data/cocoglide/source/broccoli_3845.png,broccoli,broccoli_3845,edited,data/cocoglide/target/broccoli_3845.png,data/cocoglide/mask/broccoli_3845.png,food,0.0415191650390625,small,test
+389381,data/cocoglide/source/broccoli_389381.png,broccoli,broccoli_389381,edited,data/cocoglide/target/broccoli_389381.png,data/cocoglide/mask/broccoli_389381.png,food,0.032135009765625,small,val
+50331,data/cocoglide/source/broccoli_50331.png,broccoli,broccoli_50331,edited,data/cocoglide/target/broccoli_50331.png,data/cocoglide/mask/broccoli_50331.png,food,0.062042236328125,medium,test
+516871,data/cocoglide/source/broccoli_516871.png,broccoli,broccoli_516871,edited,data/cocoglide/target/broccoli_516871.png,data/cocoglide/mask/broccoli_516871.png,food,0.1183319091796875,medium,test
+549167,data/cocoglide/source/broccoli_549167.png,broccoli,broccoli_549167,edited,data/cocoglide/target/broccoli_549167.png,data/cocoglide/mask/broccoli_549167.png,food,0.085205078125,medium,test
+562197,data/cocoglide/source/broccoli_562197.png,broccoli,broccoli_562197,edited,data/cocoglide/target/broccoli_562197.png,data/cocoglide/mask/broccoli_562197.png,food,0.1644744873046875,medium,val
+579091,data/cocoglide/source/broccoli_579091.png,broccoli,broccoli_579091,edited,data/cocoglide/target/broccoli_579091.png,data/cocoglide/mask/broccoli_579091.png,food,0.3601226806640625,large,val
+15440,data/cocoglide/source/bus_15440.png,bus,bus_15440,edited,data/cocoglide/target/bus_15440.png,data/cocoglide/mask/bus_15440.png,vehicle,0.0370635986328125,small,val
+15517,data/cocoglide/source/bus_15517.png,bus,bus_15517,edited,data/cocoglide/target/bus_15517.png,data/cocoglide/mask/bus_15517.png,vehicle,0.1201171875,medium,test
+201934,data/cocoglide/source/bus_201934.png,bus,bus_201934,edited,data/cocoglide/target/bus_201934.png,data/cocoglide/mask/bus_201934.png,vehicle,0.2817840576171875,large,test
+311909,data/cocoglide/source/bus_311909.png,bus,bus_311909,edited,data/cocoglide/target/bus_311909.png,data/cocoglide/mask/bus_311909.png,vehicle,0.62982177734375,large,test
+405205,data/cocoglide/source/bus_405205.png,bus,bus_405205,edited,data/cocoglide/target/bus_405205.png,data/cocoglide/mask/bus_405205.png,vehicle,0.6847991943359375,large,test
+423519,data/cocoglide/source/bus_423519.png,bus,bus_423519,edited,data/cocoglide/target/bus_423519.png,data/cocoglide/mask/bus_423519.png,vehicle,0.48895263671875,large,test
+452321,data/cocoglide/source/bus_452321.png,bus,bus_452321,edited,data/cocoglide/target/bus_452321.png,data/cocoglide/mask/bus_452321.png,vehicle,0.279571533203125,large,val
+95843,data/cocoglide/source/bus_95843.png,bus,bus_95843,edited,data/cocoglide/target/bus_95843.png,data/cocoglide/mask/bus_95843.png,vehicle,0.5792999267578125,large,test
+13597,data/cocoglide/source/cake_13597.png,cake,cake_13597,edited,data/cocoglide/target/cake_13597.png,data/cocoglide/mask/cake_13597.png,food,0.4433441162109375,large,test
+216636,data/cocoglide/source/cake_216636.png,cake,cake_216636,edited,data/cocoglide/target/cake_216636.png,data/cocoglide/mask/cake_216636.png,food,0.4864044189453125,large,test
+344795,data/cocoglide/source/cake_344795.png,cake,cake_344795,edited,data/cocoglide/target/cake_344795.png,data/cocoglide/mask/cake_344795.png,food,0.138458251953125,medium,test
+470121,data/cocoglide/source/cake_470121.png,cake,cake_470121,edited,data/cocoglide/target/cake_470121.png,data/cocoglide/mask/cake_470121.png,food,0.1677398681640625,medium,val
+485130,data/cocoglide/source/cake_485130.png,cake,cake_485130,edited,data/cocoglide/target/cake_485130.png,data/cocoglide/mask/cake_485130.png,food,0.671539306640625,large,val
+493334,data/cocoglide/source/cake_493334.png,cake,cake_493334,edited,data/cocoglide/target/cake_493334.png,data/cocoglide/mask/cake_493334.png,food,0.815277099609375,large,test
+85195,data/cocoglide/source/cake_85195.png,cake,cake_85195,edited,data/cocoglide/target/cake_85195.png,data/cocoglide/mask/cake_85195.png,food,0.1216278076171875,medium,val
+10363,data/cocoglide/source/car_10363.png,car,car_10363,edited,data/cocoglide/target/car_10363.png,data/cocoglide/mask/car_10363.png,vehicle,0.53631591796875,large,val
+141597,data/cocoglide/source/car_141597.png,car,car_141597,edited,data/cocoglide/target/car_141597.png,data/cocoglide/mask/car_141597.png,vehicle,0.07196044921875,medium,test
+172330,data/cocoglide/source/car_172330.png,car,car_172330,edited,data/cocoglide/target/car_172330.png,data/cocoglide/mask/car_172330.png,vehicle,0.5646209716796875,large,test
+225532,data/cocoglide/source/car_225532.png,car,car_225532,edited,data/cocoglide/target/car_225532.png,data/cocoglide/mask/car_225532.png,vehicle,0.046417236328125,small,val
+157390,data/cocoglide/source/carrot_157390.png,carrot,carrot_157390,edited,data/cocoglide/target/carrot_157390.png,data/cocoglide/mask/carrot_157390.png,food,0.354766845703125,large,test
+530052,data/cocoglide/source/carrot_530052.png,carrot,carrot_530052,edited,data/cocoglide/target/carrot_530052.png,data/cocoglide/mask/carrot_530052.png,food,0.4921417236328125,large,test
+402473,data/cocoglide/source/cat_402473.png,cat,cat_402473,edited,data/cocoglide/target/cat_402473.png,data/cocoglide/mask/cat_402473.png,animal,0.4375457763671875,large,val
+411665,data/cocoglide/source/cat_411665.png,cat,cat_411665,edited,data/cocoglide/target/cat_411665.png,data/cocoglide/mask/cat_411665.png,animal,0.447662353515625,large,test
+416330,data/cocoglide/source/cat_416330.png,cat,cat_416330,edited,data/cocoglide/target/cat_416330.png,data/cocoglide/mask/cat_416330.png,animal,0.5850677490234375,large,test
+545826,data/cocoglide/source/cat_545826.png,cat,cat_545826,edited,data/cocoglide/target/cat_545826.png,data/cocoglide/mask/cat_545826.png,animal,0.404144287109375,large,test
+63552,data/cocoglide/source/cat_63552.png,cat,cat_63552,edited,data/cocoglide/target/cat_63552.png,data/cocoglide/mask/cat_63552.png,animal,0.51495361328125,large,test
+180798,data/cocoglide/source/cell_phone_180798.png,cell phone,cell_phone_180798,edited,data/cocoglide/target/cell_phone_180798.png,data/cocoglide/mask/cell_phone_180798.png,electronic,0.1815185546875,medium,test
+228981,data/cocoglide/source/cell_phone_228981.png,cell phone,cell_phone_228981,edited,data/cocoglide/target/cell_phone_228981.png,data/cocoglide/mask/cell_phone_228981.png,electronic,0.2143707275390625,medium,test
+288391,data/cocoglide/source/cell_phone_288391.png,cell phone,cell_phone_288391,edited,data/cocoglide/target/cell_phone_288391.png,data/cocoglide/mask/cell_phone_288391.png,electronic,0.178314208984375,medium,test
+446207,data/cocoglide/source/cell_phone_446207.png,cell phone,cell_phone_446207,edited,data/cocoglide/target/cell_phone_446207.png,data/cocoglide/mask/cell_phone_446207.png,electronic,0.2832794189453125,large,test
+561366,data/cocoglide/source/cell_phone_561366.png,cell phone,cell_phone_561366,edited,data/cocoglide/target/cell_phone_561366.png,data/cocoglide/mask/cell_phone_561366.png,electronic,0.0790252685546875,medium,test
+174231,data/cocoglide/source/chair_174231.png,chair,chair_174231,edited,data/cocoglide/target/chair_174231.png,data/cocoglide/mask/chair_174231.png,furniture,0.1291351318359375,medium,val
+213224,data/cocoglide/source/chair_213224.png,chair,chair_213224,edited,data/cocoglide/target/chair_213224.png,data/cocoglide/mask/chair_213224.png,furniture,0.0367279052734375,small,test
+274687,data/cocoglide/source/chair_274687.png,chair,chair_274687,edited,data/cocoglide/target/chair_274687.png,data/cocoglide/mask/chair_274687.png,furniture,0.075897216796875,medium,test
+428280,data/cocoglide/source/chair_428280.png,chair,chair_428280,edited,data/cocoglide/target/chair_428280.png,data/cocoglide/mask/chair_428280.png,furniture,0.1447601318359375,medium,test
+540928,data/cocoglide/source/chair_540928.png,chair,chair_540928,edited,data/cocoglide/target/chair_540928.png,data/cocoglide/mask/chair_540928.png,furniture,0.68048095703125,large,test
+111179,data/cocoglide/source/clock_111179.png,clock,clock_111179,edited,data/cocoglide/target/clock_111179.png,data/cocoglide/mask/clock_111179.png,indoor,0.021331787109375,small,test
+140929,data/cocoglide/source/clock_140929.png,clock,clock_140929,edited,data/cocoglide/target/clock_140929.png,data/cocoglide/mask/clock_140929.png,indoor,0.406219482421875,large,test
+164363,data/cocoglide/source/clock_164363.png,clock,clock_164363,edited,data/cocoglide/target/clock_164363.png,data/cocoglide/mask/clock_164363.png,indoor,0.56353759765625,large,test
+267351,data/cocoglide/source/clock_267351.png,clock,clock_267351,edited,data/cocoglide/target/clock_267351.png,data/cocoglide/mask/clock_267351.png,indoor,0.0363006591796875,small,val
+344614,data/cocoglide/source/clock_344614.png,clock,clock_344614,edited,data/cocoglide/target/clock_344614.png,data/cocoglide/mask/clock_344614.png,indoor,0.0641937255859375,medium,test
+392228,data/cocoglide/source/clock_392228.png,clock,clock_392228,edited,data/cocoglide/target/clock_392228.png,data/cocoglide/mask/clock_392228.png,indoor,0.0425567626953125,small,val
+418961,data/cocoglide/source/clock_418961.png,clock,clock_418961,edited,data/cocoglide/target/clock_418961.png,data/cocoglide/mask/clock_418961.png,indoor,0.0839691162109375,medium,test
+47769,data/cocoglide/source/couch_47769.png,couch,couch_47769,edited,data/cocoglide/target/couch_47769.png,data/cocoglide/mask/couch_47769.png,furniture,0.0770416259765625,medium,test
+570456,data/cocoglide/source/couch_570456.png,couch,couch_570456,edited,data/cocoglide/target/couch_570456.png,data/cocoglide/mask/couch_570456.png,furniture,0.0443878173828125,small,test
+133778,data/cocoglide/source/cow_133778.png,cow,cow_133778,edited,data/cocoglide/target/cow_133778.png,data/cocoglide/mask/cow_133778.png,animal,0.458709716796875,large,val
+14888,data/cocoglide/source/cow_14888.png,cow,cow_14888,edited,data/cocoglide/target/cow_14888.png,data/cocoglide/mask/cow_14888.png,animal,0.446533203125,large,test
+222863,data/cocoglide/source/cow_222863.png,cow,cow_222863,edited,data/cocoglide/target/cow_222863.png,data/cocoglide/mask/cow_222863.png,animal,0.3697052001953125,large,test
+233567,data/cocoglide/source/cow_233567.png,cow,cow_233567,edited,data/cocoglide/target/cow_233567.png,data/cocoglide/mask/cow_233567.png,animal,0.1497344970703125,medium,test
+244411,data/cocoglide/source/cow_244411.png,cow,cow_244411,edited,data/cocoglide/target/cow_244411.png,data/cocoglide/mask/cow_244411.png,animal,0.1516571044921875,medium,val
+267434,data/cocoglide/source/cow_267434.png,cow,cow_267434,edited,data/cocoglide/target/cow_267434.png,data/cocoglide/mask/cow_267434.png,animal,0.2431640625,medium,test
+314034,data/cocoglide/source/cow_314034.png,cow,cow_314034,edited,data/cocoglide/target/cow_314034.png,data/cocoglide/mask/cow_314034.png,animal,0.0889892578125,medium,test
+347664,data/cocoglide/source/cow_347664.png,cow,cow_347664,edited,data/cocoglide/target/cow_347664.png,data/cocoglide/mask/cow_347664.png,animal,0.0201568603515625,small,val
+402992,data/cocoglide/source/cow_402992.png,cow,cow_402992,edited,data/cocoglide/target/cow_402992.png,data/cocoglide/mask/cow_402992.png,animal,0.4740142822265625,large,test
+416837,data/cocoglide/source/cow_416837.png,cow,cow_416837,edited,data/cocoglide/target/cow_416837.png,data/cocoglide/mask/cow_416837.png,animal,0.0257568359375,small,test
+512648,data/cocoglide/source/cow_512648.png,cow,cow_512648,edited,data/cocoglide/target/cow_512648.png,data/cocoglide/mask/cow_512648.png,animal,0.050750732421875,medium,test
+518213,data/cocoglide/source/cow_518213.png,cow,cow_518213,edited,data/cocoglide/target/cow_518213.png,data/cocoglide/mask/cow_518213.png,animal,0.264739990234375,large,val
+100582,data/cocoglide/source/dining_table_100582.png,dining table,dining_table_100582,edited,data/cocoglide/target/dining_table_100582.png,data/cocoglide/mask/dining_table_100582.png,furniture,0.968658447265625,large,test
+114871,data/cocoglide/source/dining_table_114871.png,dining table,dining_table_114871,edited,data/cocoglide/target/dining_table_114871.png,data/cocoglide/mask/dining_table_114871.png,furniture,0.97320556640625,large,test
+182417,data/cocoglide/source/dining_table_182417.png,dining table,dining_table_182417,edited,data/cocoglide/target/dining_table_182417.png,data/cocoglide/mask/dining_table_182417.png,furniture,0.7547454833984375,large,test
+340175,data/cocoglide/source/dining_table_340175.png,dining table,dining_table_340175,edited,data/cocoglide/target/dining_table_340175.png,data/cocoglide/mask/dining_table_340175.png,furniture,0.0356292724609375,small,val
+261161,data/cocoglide/source/dog_261161.png,dog,dog_261161,edited,data/cocoglide/target/dog_261161.png,data/cocoglide/mask/dog_261161.png,animal,0.30096435546875,large,val
+355905,data/cocoglide/source/dog_355905.png,dog,dog_355905,edited,data/cocoglide/target/dog_355905.png,data/cocoglide/mask/dog_355905.png,animal,0.2515869140625,large,test
+361571,data/cocoglide/source/dog_361571.png,dog,dog_361571,edited,data/cocoglide/target/dog_361571.png,data/cocoglide/mask/dog_361571.png,animal,0.5113983154296875,large,test
+392818,data/cocoglide/source/dog_392818.png,dog,dog_392818,edited,data/cocoglide/target/dog_392818.png,data/cocoglide/mask/dog_392818.png,animal,0.6927337646484375,large,test
+486479,data/cocoglide/source/dog_486479.png,dog,dog_486479,edited,data/cocoglide/target/dog_486479.png,data/cocoglide/mask/dog_486479.png,animal,0.1606597900390625,medium,test
+532575,data/cocoglide/source/dog_532575.png,dog,dog_532575,edited,data/cocoglide/target/dog_532575.png,data/cocoglide/mask/dog_532575.png,animal,0.3724517822265625,large,test
+546829,data/cocoglide/source/dog_546829.png,dog,dog_546829,edited,data/cocoglide/target/dog_546829.png,data/cocoglide/mask/dog_546829.png,animal,0.0482177734375,small,val
+109798,data/cocoglide/source/donut_109798.png,donut,donut_109798,edited,data/cocoglide/target/donut_109798.png,data/cocoglide/mask/donut_109798.png,food,0.4960174560546875,large,test
+148957,data/cocoglide/source/donut_148957.png,donut,donut_148957,edited,data/cocoglide/target/donut_148957.png,data/cocoglide/mask/donut_148957.png,food,0.651519775390625,large,test
+192904,data/cocoglide/source/donut_192904.png,donut,donut_192904,edited,data/cocoglide/target/donut_192904.png,data/cocoglide/mask/donut_192904.png,food,0.0356292724609375,small,val
+238866,data/cocoglide/source/donut_238866.png,donut,donut_238866,edited,data/cocoglide/target/donut_238866.png,data/cocoglide/mask/donut_238866.png,food,0.3382415771484375,large,val
+25986,data/cocoglide/source/donut_25986.png,donut,donut_25986,edited,data/cocoglide/target/donut_25986.png,data/cocoglide/mask/donut_25986.png,food,0.0275726318359375,small,val
+310200,data/cocoglide/source/donut_310200.png,donut,donut_310200,edited,data/cocoglide/target/donut_310200.png,data/cocoglide/mask/donut_310200.png,food,0.41302490234375,large,val
+322211,data/cocoglide/source/donut_322211.png,donut,donut_322211,edited,data/cocoglide/target/donut_322211.png,data/cocoglide/mask/donut_322211.png,food,0.5859527587890625,large,test
+328117,data/cocoglide/source/donut_328117.png,donut,donut_328117,edited,data/cocoglide/target/donut_328117.png,data/cocoglide/mask/donut_328117.png,food,0.2056884765625,medium,test
+349152,data/cocoglide/source/donut_349152.png,donut,donut_349152,edited,data/cocoglide/target/donut_349152.png,data/cocoglide/mask/donut_349152.png,food,0.2087554931640625,medium,test
+377814,data/cocoglide/source/donut_377814.png,donut,donut_377814,edited,data/cocoglide/target/donut_377814.png,data/cocoglide/mask/donut_377814.png,food,0.7826690673828125,large,val
+405432,data/cocoglide/source/donut_405432.png,donut,donut_405432,edited,data/cocoglide/target/donut_405432.png,data/cocoglide/mask/donut_405432.png,food,0.084716796875,medium,test
+451150,data/cocoglide/source/donut_451150.png,donut,donut_451150,edited,data/cocoglide/target/donut_451150.png,data/cocoglide/mask/donut_451150.png,food,0.720245361328125,large,test
+110638,data/cocoglide/source/elephant_110638.png,elephant,elephant_110638,edited,data/cocoglide/target/elephant_110638.png,data/cocoglide/mask/elephant_110638.png,animal,0.6104583740234375,large,test
+166563,data/cocoglide/source/elephant_166563.png,elephant,elephant_166563,edited,data/cocoglide/target/elephant_166563.png,data/cocoglide/mask/elephant_166563.png,animal,0.2946014404296875,large,test
+167128,data/cocoglide/source/elephant_167128.png,elephant,elephant_167128,edited,data/cocoglide/target/elephant_167128.png,data/cocoglide/mask/elephant_167128.png,animal,0.7029876708984375,large,test
+245915,data/cocoglide/source/elephant_245915.png,elephant,elephant_245915,edited,data/cocoglide/target/elephant_245915.png,data/cocoglide/mask/elephant_245915.png,animal,0.169036865234375,medium,test
+259625,data/cocoglide/source/elephant_259625.png,elephant,elephant_259625,edited,data/cocoglide/target/elephant_259625.png,data/cocoglide/mask/elephant_259625.png,animal,0.1005096435546875,medium,val
+263860,data/cocoglide/source/elephant_263860.png,elephant,elephant_263860,edited,data/cocoglide/target/elephant_263860.png,data/cocoglide/mask/elephant_263860.png,animal,0.533416748046875,large,test
+268375,data/cocoglide/source/elephant_268375.png,elephant,elephant_268375,edited,data/cocoglide/target/elephant_268375.png,data/cocoglide/mask/elephant_268375.png,animal,0.3695831298828125,large,val
+270402,data/cocoglide/source/elephant_270402.png,elephant,elephant_270402,edited,data/cocoglide/target/elephant_270402.png,data/cocoglide/mask/elephant_270402.png,animal,0.2859039306640625,large,test
+330790,data/cocoglide/source/elephant_330790.png,elephant,elephant_330790,edited,data/cocoglide/target/elephant_330790.png,data/cocoglide/mask/elephant_330790.png,animal,0.50445556640625,large,test
+433374,data/cocoglide/source/elephant_433374.png,elephant,elephant_433374,edited,data/cocoglide/target/elephant_433374.png,data/cocoglide/mask/elephant_433374.png,animal,0.1573944091796875,medium,test
+474170,data/cocoglide/source/elephant_474170.png,elephant,elephant_474170,edited,data/cocoglide/target/elephant_474170.png,data/cocoglide/mask/elephant_474170.png,animal,0.0378570556640625,small,val
+475779,data/cocoglide/source/elephant_475779.png,elephant,elephant_475779,edited,data/cocoglide/target/elephant_475779.png,data/cocoglide/mask/elephant_475779.png,animal,0.3861236572265625,large,test
+493284,data/cocoglide/source/elephant_493284.png,elephant,elephant_493284,edited,data/cocoglide/target/elephant_493284.png,data/cocoglide/mask/elephant_493284.png,animal,0.7253265380859375,large,val
+535156,data/cocoglide/source/elephant_535156.png,elephant,elephant_535156,edited,data/cocoglide/target/elephant_535156.png,data/cocoglide/mask/elephant_535156.png,animal,0.4033966064453125,large,test
+556765,data/cocoglide/source/elephant_556765.png,elephant,elephant_556765,edited,data/cocoglide/target/elephant_556765.png,data/cocoglide/mask/elephant_556765.png,animal,0.2925872802734375,large,test
+57027,data/cocoglide/source/elephant_57027.png,elephant,elephant_57027,edited,data/cocoglide/target/elephant_57027.png,data/cocoglide/mask/elephant_57027.png,animal,0.744903564453125,large,test
+83113,data/cocoglide/source/elephant_83113.png,elephant,elephant_83113,edited,data/cocoglide/target/elephant_83113.png,data/cocoglide/mask/elephant_83113.png,animal,0.0921630859375,medium,val
+138550,data/cocoglide/source/fire_hydrant_138550.png,fire hydrant,fire_hydrant_138550,edited,data/cocoglide/target/fire_hydrant_138550.png,data/cocoglide/mask/fire_hydrant_138550.png,outdoor,0.077484130859375,medium,test
+171050,data/cocoglide/source/fire_hydrant_171050.png,fire hydrant,fire_hydrant_171050,edited,data/cocoglide/target/fire_hydrant_171050.png,data/cocoglide/mask/fire_hydrant_171050.png,outdoor,0.2128448486328125,medium,test
+244019,data/cocoglide/source/fire_hydrant_244019.png,fire hydrant,fire_hydrant_244019,edited,data/cocoglide/target/fire_hydrant_244019.png,data/cocoglide/mask/fire_hydrant_244019.png,outdoor,0.0680694580078125,medium,val
+255718,data/cocoglide/source/fire_hydrant_255718.png,fire hydrant,fire_hydrant_255718,edited,data/cocoglide/target/fire_hydrant_255718.png,data/cocoglide/mask/fire_hydrant_255718.png,outdoor,0.41265869140625,large,test
+26926,data/cocoglide/source/fire_hydrant_26926.png,fire hydrant,fire_hydrant_26926,edited,data/cocoglide/target/fire_hydrant_26926.png,data/cocoglide/mask/fire_hydrant_26926.png,outdoor,0.388671875,large,test
+293071,data/cocoglide/source/fire_hydrant_293071.png,fire hydrant,fire_hydrant_293071,edited,data/cocoglide/target/fire_hydrant_293071.png,data/cocoglide/mask/fire_hydrant_293071.png,outdoor,0.07476806640625,medium,val
+293474,data/cocoglide/source/fire_hydrant_293474.png,fire hydrant,fire_hydrant_293474,edited,data/cocoglide/target/fire_hydrant_293474.png,data/cocoglide/mask/fire_hydrant_293474.png,outdoor,0.0478363037109375,small,val
+338191,data/cocoglide/source/fire_hydrant_338191.png,fire hydrant,fire_hydrant_338191,edited,data/cocoglide/target/fire_hydrant_338191.png,data/cocoglide/mask/fire_hydrant_338191.png,outdoor,0.29400634765625,large,test
+377575,data/cocoglide/source/fire_hydrant_377575.png,fire hydrant,fire_hydrant_377575,edited,data/cocoglide/target/fire_hydrant_377575.png,data/cocoglide/mask/fire_hydrant_377575.png,outdoor,0.077728271484375,medium,test
+384616,data/cocoglide/source/fire_hydrant_384616.png,fire hydrant,fire_hydrant_384616,edited,data/cocoglide/target/fire_hydrant_384616.png,data/cocoglide/mask/fire_hydrant_384616.png,outdoor,0.0608367919921875,medium,val
+390301,data/cocoglide/source/fire_hydrant_390301.png,fire hydrant,fire_hydrant_390301,edited,data/cocoglide/target/fire_hydrant_390301.png,data/cocoglide/mask/fire_hydrant_390301.png,outdoor,0.083953857421875,medium,test
+499768,data/cocoglide/source/fire_hydrant_499768.png,fire hydrant,fire_hydrant_499768,edited,data/cocoglide/target/fire_hydrant_499768.png,data/cocoglide/mask/fire_hydrant_499768.png,outdoor,0.070037841796875,medium,test
+580757,data/cocoglide/source/fire_hydrant_580757.png,fire hydrant,fire_hydrant_580757,edited,data/cocoglide/target/fire_hydrant_580757.png,data/cocoglide/mask/fire_hydrant_580757.png,outdoor,0.2023468017578125,medium,test
+79034,data/cocoglide/source/fire_hydrant_79034.png,fire hydrant,fire_hydrant_79034,edited,data/cocoglide/target/fire_hydrant_79034.png,data/cocoglide/mask/fire_hydrant_79034.png,outdoor,0.0787811279296875,medium,test
+105014,data/cocoglide/source/fork_105014.png,fork,fork_105014,edited,data/cocoglide/target/fork_105014.png,data/cocoglide/mask/fork_105014.png,kitchen,0.0250701904296875,small,test
+210030,data/cocoglide/source/fork_210030.png,fork,fork_210030,edited,data/cocoglide/target/fork_210030.png,data/cocoglide/mask/fork_210030.png,kitchen,0.033416748046875,small,test
+485972,data/cocoglide/source/fork_485972.png,fork,fork_485972,edited,data/cocoglide/target/fork_485972.png,data/cocoglide/mask/fork_485972.png,kitchen,0.024932861328125,small,test
+559707,data/cocoglide/source/fork_559707.png,fork,fork_559707,edited,data/cocoglide/target/fork_559707.png,data/cocoglide/mask/fork_559707.png,kitchen,0.030548095703125,small,test
+75393,data/cocoglide/source/fork_75393.png,fork,fork_75393,edited,data/cocoglide/target/fork_75393.png,data/cocoglide/mask/fork_75393.png,kitchen,0.14288330078125,medium,val
+8277,data/cocoglide/source/fork_8277.png,fork,fork_8277,edited,data/cocoglide/target/fork_8277.png,data/cocoglide/mask/fork_8277.png,kitchen,0.030426025390625,small,val
+139883,data/cocoglide/source/frisbee_139883.png,frisbee,frisbee_139883,edited,data/cocoglide/target/frisbee_139883.png,data/cocoglide/mask/frisbee_139883.png,sports,0.0670318603515625,medium,val
+221693,data/cocoglide/source/frisbee_221693.png,frisbee,frisbee_221693,edited,data/cocoglide/target/frisbee_221693.png,data/cocoglide/mask/frisbee_221693.png,sports,0.040130615234375,small,test
+134689,data/cocoglide/source/giraffe_134689.png,giraffe,giraffe_134689,edited,data/cocoglide/target/giraffe_134689.png,data/cocoglide/mask/giraffe_134689.png,animal,0.2391357421875,medium,test
+17031,data/cocoglide/source/giraffe_17031.png,giraffe,giraffe_17031,edited,data/cocoglide/target/giraffe_17031.png,data/cocoglide/mask/giraffe_17031.png,animal,0.27642822265625,large,test
+211069,data/cocoglide/source/giraffe_211069.png,giraffe,giraffe_211069,edited,data/cocoglide/target/giraffe_211069.png,data/cocoglide/mask/giraffe_211069.png,animal,0.060821533203125,medium,val
+217614,data/cocoglide/source/giraffe_217614.png,giraffe,giraffe_217614,edited,data/cocoglide/target/giraffe_217614.png,data/cocoglide/mask/giraffe_217614.png,animal,0.025238037109375,small,test
+284296,data/cocoglide/source/giraffe_284296.png,giraffe,giraffe_284296,edited,data/cocoglide/target/giraffe_284296.png,data/cocoglide/mask/giraffe_284296.png,animal,0.093994140625,medium,test
+285788,data/cocoglide/source/giraffe_285788.png,giraffe,giraffe_285788,edited,data/cocoglide/target/giraffe_285788.png,data/cocoglide/mask/giraffe_285788.png,animal,0.0272979736328125,small,test
+286849,data/cocoglide/source/giraffe_286849.png,giraffe,giraffe_286849,edited,data/cocoglide/target/giraffe_286849.png,data/cocoglide/mask/giraffe_286849.png,animal,0.2487945556640625,medium,val
+288882,data/cocoglide/source/giraffe_288882.png,giraffe,giraffe_288882,edited,data/cocoglide/target/giraffe_288882.png,data/cocoglide/mask/giraffe_288882.png,animal,0.503662109375,large,test
+296969,data/cocoglide/source/giraffe_296969.png,giraffe,giraffe_296969,edited,data/cocoglide/target/giraffe_296969.png,data/cocoglide/mask/giraffe_296969.png,animal,0.2248382568359375,medium,test
+393282,data/cocoglide/source/giraffe_393282.png,giraffe,giraffe_393282,edited,data/cocoglide/target/giraffe_393282.png,data/cocoglide/mask/giraffe_393282.png,animal,0.0420379638671875,small,test
+417876,data/cocoglide/source/giraffe_417876.png,giraffe,giraffe_417876,edited,data/cocoglide/target/giraffe_417876.png,data/cocoglide/mask/giraffe_417876.png,animal,0.0714263916015625,medium,val
+420472,data/cocoglide/source/giraffe_420472.png,giraffe,giraffe_420472,edited,data/cocoglide/target/giraffe_420472.png,data/cocoglide/mask/giraffe_420472.png,animal,0.1793365478515625,medium,val
+460379,data/cocoglide/source/giraffe_460379.png,giraffe,giraffe_460379,edited,data/cocoglide/target/giraffe_460379.png,data/cocoglide/mask/giraffe_460379.png,animal,0.0697174072265625,medium,val
+480842,data/cocoglide/source/giraffe_480842.png,giraffe,giraffe_480842,edited,data/cocoglide/target/giraffe_480842.png,data/cocoglide/mask/giraffe_480842.png,animal,0.1500396728515625,medium,test
+486046,data/cocoglide/source/giraffe_486046.png,giraffe,giraffe_486046,edited,data/cocoglide/target/giraffe_486046.png,data/cocoglide/mask/giraffe_486046.png,animal,0.3555450439453125,large,test
+23023,data/cocoglide/source/handbag_23023.png,handbag,handbag_23023,edited,data/cocoglide/target/handbag_23023.png,data/cocoglide/mask/handbag_23023.png,accessory,0.0627593994140625,medium,val
+17178,data/cocoglide/source/horse_17178.png,horse,horse_17178,edited,data/cocoglide/target/horse_17178.png,data/cocoglide/mask/horse_17178.png,animal,0.04193115234375,small,test
+226883,data/cocoglide/source/horse_226883.png,horse,horse_226883,edited,data/cocoglide/target/horse_226883.png,data/cocoglide/mask/horse_226883.png,animal,0.024444580078125,small,test
+269932,data/cocoglide/source/horse_269932.png,horse,horse_269932,edited,data/cocoglide/target/horse_269932.png,data/cocoglide/mask/horse_269932.png,animal,0.0710296630859375,medium,test
+335450,data/cocoglide/source/horse_335450.png,horse,horse_335450,edited,data/cocoglide/target/horse_335450.png,data/cocoglide/mask/horse_335450.png,animal,0.280853271484375,large,test
+380203,data/cocoglide/source/horse_380203.png,horse,horse_380203,edited,data/cocoglide/target/horse_380203.png,data/cocoglide/mask/horse_380203.png,animal,0.370208740234375,large,test
+382088,data/cocoglide/source/horse_382088.png,horse,horse_382088,edited,data/cocoglide/target/horse_382088.png,data/cocoglide/mask/horse_382088.png,animal,0.327972412109375,large,test
+384513,data/cocoglide/source/horse_384513.png,horse,horse_384513,edited,data/cocoglide/target/horse_384513.png,data/cocoglide/mask/horse_384513.png,animal,0.0323944091796875,small,test
+49269,data/cocoglide/source/horse_49269.png,horse,horse_49269,edited,data/cocoglide/target/horse_49269.png,data/cocoglide/mask/horse_49269.png,animal,0.33380126953125,large,val
+508639,data/cocoglide/source/horse_508639.png,horse,horse_508639,edited,data/cocoglide/target/horse_508639.png,data/cocoglide/mask/horse_508639.png,animal,0.0732421875,medium,test
+51309,data/cocoglide/source/horse_51309.png,horse,horse_51309,edited,data/cocoglide/target/horse_51309.png,data/cocoglide/mask/horse_51309.png,animal,0.360748291015625,large,test
+529105,data/cocoglide/source/horse_529105.png,horse,horse_529105,edited,data/cocoglide/target/horse_529105.png,data/cocoglide/mask/horse_529105.png,animal,0.1312103271484375,medium,val
+88265,data/cocoglide/source/horse_88265.png,horse,horse_88265,edited,data/cocoglide/target/horse_88265.png,data/cocoglide/mask/horse_88265.png,animal,0.060211181640625,medium,val
+226130,data/cocoglide/source/hot_dog_226130.png,hot dog,hot_dog_226130,edited,data/cocoglide/target/hot_dog_226130.png,data/cocoglide/mask/hot_dog_226130.png,food,0.657073974609375,large,test
+251119,data/cocoglide/source/hot_dog_251119.png,hot dog,hot_dog_251119,edited,data/cocoglide/target/hot_dog_251119.png,data/cocoglide/mask/hot_dog_251119.png,food,0.3182830810546875,large,test
+283113,data/cocoglide/source/hot_dog_283113.png,hot dog,hot_dog_283113,edited,data/cocoglide/target/hot_dog_283113.png,data/cocoglide/mask/hot_dog_283113.png,food,0.5370025634765625,large,test
+293858,data/cocoglide/source/hot_dog_293858.png,hot dog,hot_dog_293858,edited,data/cocoglide/target/hot_dog_293858.png,data/cocoglide/mask/hot_dog_293858.png,food,0.255859375,large,val
+29675,data/cocoglide/source/hot_dog_29675.png,hot dog,hot_dog_29675,edited,data/cocoglide/target/hot_dog_29675.png,data/cocoglide/mask/hot_dog_29675.png,food,0.5254364013671875,large,test
+319617,data/cocoglide/source/hot_dog_319617.png,hot dog,hot_dog_319617,edited,data/cocoglide/target/hot_dog_319617.png,data/cocoglide/mask/hot_dog_319617.png,food,0.1580657958984375,medium,val
+393014,data/cocoglide/source/hot_dog_393014.png,hot dog,hot_dog_393014,edited,data/cocoglide/target/hot_dog_393014.png,data/cocoglide/mask/hot_dog_393014.png,food,0.141632080078125,medium,test
+438226,data/cocoglide/source/hot_dog_438226.png,hot dog,hot_dog_438226,edited,data/cocoglide/target/hot_dog_438226.png,data/cocoglide/mask/hot_dog_438226.png,food,0.2555084228515625,large,test
+452084,data/cocoglide/source/hot_dog_452084.png,hot dog,hot_dog_452084,edited,data/cocoglide/target/hot_dog_452084.png,data/cocoglide/mask/hot_dog_452084.png,food,0.0265655517578125,small,val
+1675,data/cocoglide/source/keyboard_1675.png,keyboard,keyboard_1675,edited,data/cocoglide/target/keyboard_1675.png,data/cocoglide/mask/keyboard_1675.png,electronic,0.185211181640625,medium,val
+416256,data/cocoglide/source/keyboard_416256.png,keyboard,keyboard_416256,edited,data/cocoglide/target/keyboard_416256.png,data/cocoglide/mask/keyboard_416256.png,electronic,0.1235198974609375,medium,val
+450439,data/cocoglide/source/kite_450439.png,kite,kite_450439,edited,data/cocoglide/target/kite_450439.png,data/cocoglide/mask/kite_450439.png,sports,0.1636810302734375,medium,test
+85665,data/cocoglide/source/kite_85665.png,kite,kite_85665,edited,data/cocoglide/target/kite_85665.png,data/cocoglide/mask/kite_85665.png,sports,0.0569000244140625,medium,test
+85911,data/cocoglide/source/kite_85911.png,kite,kite_85911,edited,data/cocoglide/target/kite_85911.png,data/cocoglide/mask/kite_85911.png,sports,0.1094818115234375,medium,test
+143998,data/cocoglide/source/knife_143998.png,knife,knife_143998,edited,data/cocoglide/target/knife_143998.png,data/cocoglide/mask/knife_143998.png,kitchen,0.061920166015625,medium,val
+153632,data/cocoglide/source/knife_153632.png,knife,knife_153632,edited,data/cocoglide/target/knife_153632.png,data/cocoglide/mask/knife_153632.png,kitchen,0.0293426513671875,small,test
+189451,data/cocoglide/source/knife_189451.png,knife,knife_189451,edited,data/cocoglide/target/knife_189451.png,data/cocoglide/mask/knife_189451.png,kitchen,0.0377044677734375,small,val
+2592,data/cocoglide/source/knife_2592.png,knife,knife_2592,edited,data/cocoglide/target/knife_2592.png,data/cocoglide/mask/knife_2592.png,kitchen,0.106048583984375,medium,test
+277051,data/cocoglide/source/knife_277051.png,knife,knife_277051,edited,data/cocoglide/target/knife_277051.png,data/cocoglide/mask/knife_277051.png,kitchen,0.0575103759765625,medium,test
+11813,data/cocoglide/source/laptop_11813.png,laptop,laptop_11813,edited,data/cocoglide/target/laptop_11813.png,data/cocoglide/mask/laptop_11813.png,electronic,0.0223236083984375,small,test
+222299,data/cocoglide/source/laptop_222299.png,laptop,laptop_222299,edited,data/cocoglide/target/laptop_222299.png,data/cocoglide/mask/laptop_222299.png,electronic,0.0484619140625,small,test
+343076,data/cocoglide/source/laptop_343076.png,laptop,laptop_343076,edited,data/cocoglide/target/laptop_343076.png,data/cocoglide/mask/laptop_343076.png,electronic,0.12286376953125,medium,test
+433192,data/cocoglide/source/laptop_433192.png,laptop,laptop_433192,edited,data/cocoglide/target/laptop_433192.png,data/cocoglide/mask/laptop_433192.png,electronic,0.0433349609375,small,val
+60449,data/cocoglide/source/laptop_60449.png,laptop,laptop_60449,edited,data/cocoglide/target/laptop_60449.png,data/cocoglide/mask/laptop_60449.png,electronic,0.0684814453125,medium,test
+80949,data/cocoglide/source/laptop_80949.png,laptop,laptop_80949,edited,data/cocoglide/target/laptop_80949.png,data/cocoglide/mask/laptop_80949.png,electronic,0.5489654541015625,large,val
+127182,data/cocoglide/source/microwave_127182.png,microwave,microwave_127182,edited,data/cocoglide/target/microwave_127182.png,data/cocoglide/mask/microwave_127182.png,appliance,0.045654296875,small,test
+269866,data/cocoglide/source/microwave_269866.png,microwave,microwave_269866,edited,data/cocoglide/target/microwave_269866.png,data/cocoglide/mask/microwave_269866.png,appliance,0.611114501953125,large,test
+313130,data/cocoglide/source/microwave_313130.png,microwave,microwave_313130,edited,data/cocoglide/target/microwave_313130.png,data/cocoglide/mask/microwave_313130.png,appliance,0.0483856201171875,small,test
+365766,data/cocoglide/source/microwave_365766.png,microwave,microwave_365766,edited,data/cocoglide/target/microwave_365766.png,data/cocoglide/mask/microwave_365766.png,appliance,0.031463623046875,small,test
+426253,data/cocoglide/source/microwave_426253.png,microwave,microwave_426253,edited,data/cocoglide/target/microwave_426253.png,data/cocoglide/mask/microwave_426253.png,appliance,0.6841888427734375,large,val
+571313,data/cocoglide/source/microwave_571313.png,microwave,microwave_571313,edited,data/cocoglide/target/microwave_571313.png,data/cocoglide/mask/microwave_571313.png,appliance,0.0430145263671875,small,test
+577584,data/cocoglide/source/microwave_577584.png,microwave,microwave_577584,edited,data/cocoglide/target/microwave_577584.png,data/cocoglide/mask/microwave_577584.png,appliance,0.1909027099609375,medium,test
+153217,data/cocoglide/source/motorcycle_153217.png,motorcycle,motorcycle_153217,edited,data/cocoglide/target/motorcycle_153217.png,data/cocoglide/mask/motorcycle_153217.png,vehicle,0.5120697021484375,large,val
+276284,data/cocoglide/source/motorcycle_276284.png,motorcycle,motorcycle_276284,edited,data/cocoglide/target/motorcycle_276284.png,data/cocoglide/mask/motorcycle_276284.png,vehicle,0.161651611328125,medium,test
+279887,data/cocoglide/source/motorcycle_279887.png,motorcycle,motorcycle_279887,edited,data/cocoglide/target/motorcycle_279887.png,data/cocoglide/mask/motorcycle_279887.png,vehicle,0.424896240234375,large,val
+408830,data/cocoglide/source/motorcycle_408830.png,motorcycle,motorcycle_408830,edited,data/cocoglide/target/motorcycle_408830.png,data/cocoglide/mask/motorcycle_408830.png,vehicle,0.6897430419921875,large,test
+410878,data/cocoglide/source/motorcycle_410878.png,motorcycle,motorcycle_410878,edited,data/cocoglide/target/motorcycle_410878.png,data/cocoglide/mask/motorcycle_410878.png,vehicle,0.3369293212890625,large,test
+456394,data/cocoglide/source/motorcycle_456394.png,motorcycle,motorcycle_456394,edited,data/cocoglide/target/motorcycle_456394.png,data/cocoglide/mask/motorcycle_456394.png,vehicle,0.363006591796875,large,test
+48924,data/cocoglide/source/motorcycle_48924.png,motorcycle,motorcycle_48924,edited,data/cocoglide/target/motorcycle_48924.png,data/cocoglide/mask/motorcycle_48924.png,vehicle,0.1325225830078125,medium,val
+524108,data/cocoglide/source/motorcycle_524108.png,motorcycle,motorcycle_524108,edited,data/cocoglide/target/motorcycle_524108.png,data/cocoglide/mask/motorcycle_524108.png,vehicle,0.9075775146484375,large,val
+572956,data/cocoglide/source/motorcycle_572956.png,motorcycle,motorcycle_572956,edited,data/cocoglide/target/motorcycle_572956.png,data/cocoglide/mask/motorcycle_572956.png,vehicle,0.78289794921875,large,val
+70774,data/cocoglide/source/motorcycle_70774.png,motorcycle,motorcycle_70774,edited,data/cocoglide/target/motorcycle_70774.png,data/cocoglide/mask/motorcycle_70774.png,vehicle,0.2282867431640625,medium,test
+15497,data/cocoglide/source/mouse_15497.png,mouse,mouse_15497,edited,data/cocoglide/target/mouse_15497.png,data/cocoglide/mask/mouse_15497.png,electronic,0.035888671875,small,test
+248314,data/cocoglide/source/mouse_248314.png,mouse,mouse_248314,edited,data/cocoglide/target/mouse_248314.png,data/cocoglide/mask/mouse_248314.png,electronic,0.0261993408203125,small,test
+409630,data/cocoglide/source/mouse_409630.png,mouse,mouse_409630,edited,data/cocoglide/target/mouse_409630.png,data/cocoglide/mask/mouse_409630.png,electronic,0.0401458740234375,small,val
+68765,data/cocoglide/source/mouse_68765.png,mouse,mouse_68765,edited,data/cocoglide/target/mouse_68765.png,data/cocoglide/mask/mouse_68765.png,electronic,0.03326416015625,small,val
+104669,data/cocoglide/source/orange_104669.png,orange,orange_104669,edited,data/cocoglide/target/orange_104669.png,data/cocoglide/mask/orange_104669.png,food,0.0206146240234375,small,val
+128598,data/cocoglide/source/orange_128598.png,orange,orange_128598,edited,data/cocoglide/target/orange_128598.png,data/cocoglide/mask/orange_128598.png,food,0.554168701171875,large,test
+136772,data/cocoglide/source/orange_136772.png,orange,orange_136772,edited,data/cocoglide/target/orange_136772.png,data/cocoglide/mask/orange_136772.png,food,0.2093963623046875,medium,val
+148707,data/cocoglide/source/orange_148707.png,orange,orange_148707,edited,data/cocoglide/target/orange_148707.png,data/cocoglide/mask/orange_148707.png,food,0.027374267578125,small,test
+189078,data/cocoglide/source/orange_189078.png,orange,orange_189078,edited,data/cocoglide/target/orange_189078.png,data/cocoglide/mask/orange_189078.png,food,0.163177490234375,medium,test
+231527,data/cocoglide/source/orange_231527.png,orange,orange_231527,edited,data/cocoglide/target/orange_231527.png,data/cocoglide/mask/orange_231527.png,food,0.2646636962890625,large,test
+248980,data/cocoglide/source/orange_248980.png,orange,orange_248980,edited,data/cocoglide/target/orange_248980.png,data/cocoglide/mask/orange_248980.png,food,0.03936767578125,small,val
+318114,data/cocoglide/source/orange_318114.png,orange,orange_318114,edited,data/cocoglide/target/orange_318114.png,data/cocoglide/mask/orange_318114.png,food,0.03912353515625,small,val
+369370,data/cocoglide/source/orange_369370.png,orange,orange_369370,edited,data/cocoglide/target/orange_369370.png,data/cocoglide/mask/orange_369370.png,food,0.04901123046875,small,test
+386210,data/cocoglide/source/orange_386210.png,orange,orange_386210,edited,data/cocoglide/target/orange_386210.png,data/cocoglide/mask/orange_386210.png,food,0.0765228271484375,medium,test
+406570,data/cocoglide/source/orange_406570.png,orange,orange_406570,edited,data/cocoglide/target/orange_406570.png,data/cocoglide/mask/orange_406570.png,food,0.09002685546875,medium,val
+50896,data/cocoglide/source/orange_50896.png,orange,orange_50896,edited,data/cocoglide/target/orange_50896.png,data/cocoglide/mask/orange_50896.png,food,0.3543701171875,large,test
+509131,data/cocoglide/source/orange_509131.png,orange,orange_509131,edited,data/cocoglide/target/orange_509131.png,data/cocoglide/mask/orange_509131.png,food,0.0714263916015625,medium,test
+567898,data/cocoglide/source/orange_567898.png,orange,orange_567898,edited,data/cocoglide/target/orange_567898.png,data/cocoglide/mask/orange_567898.png,food,0.076446533203125,medium,test
+138856,data/cocoglide/source/oven_138856.png,oven,oven_138856,edited,data/cocoglide/target/oven_138856.png,data/cocoglide/mask/oven_138856.png,appliance,0.7905426025390625,large,val
+283717,data/cocoglide/source/oven_283717.png,oven,oven_283717,edited,data/cocoglide/target/oven_283717.png,data/cocoglide/mask/oven_283717.png,appliance,0.3256072998046875,large,test
+393838,data/cocoglide/source/oven_393838.png,oven,oven_393838,edited,data/cocoglide/target/oven_393838.png,data/cocoglide/mask/oven_393838.png,appliance,0.9758148193359375,large,test
+455267,data/cocoglide/source/oven_455267.png,oven,oven_455267,edited,data/cocoglide/target/oven_455267.png,data/cocoglide/mask/oven_455267.png,appliance,0.8119049072265625,large,val
+328683,data/cocoglide/source/parking_meter_328683.png,parking meter,parking_meter_328683,edited,data/cocoglide/target/parking_meter_328683.png,data/cocoglide/mask/parking_meter_328683.png,outdoor,0.0684051513671875,medium,test
+333956,data/cocoglide/source/parking_meter_333956.png,parking meter,parking_meter_333956,edited,data/cocoglide/target/parking_meter_333956.png,data/cocoglide/mask/parking_meter_333956.png,outdoor,0.291290283203125,large,test
+36861,data/cocoglide/source/parking_meter_36861.png,parking meter,parking_meter_36861,edited,data/cocoglide/target/parking_meter_36861.png,data/cocoglide/mask/parking_meter_36861.png,outdoor,0.06787109375,medium,val
+369751,data/cocoglide/source/parking_meter_369751.png,parking meter,parking_meter_369751,edited,data/cocoglide/target/parking_meter_369751.png,data/cocoglide/mask/parking_meter_369751.png,outdoor,0.09979248046875,medium,test
+430871,data/cocoglide/source/parking_meter_430871.png,parking meter,parking_meter_430871,edited,data/cocoglide/target/parking_meter_430871.png,data/cocoglide/mask/parking_meter_430871.png,outdoor,0.1206512451171875,medium,test
+458702,data/cocoglide/source/parking_meter_458702.png,parking meter,parking_meter_458702,edited,data/cocoglide/target/parking_meter_458702.png,data/cocoglide/mask/parking_meter_458702.png,outdoor,0.06243896484375,medium,test
+51961,data/cocoglide/source/parking_meter_51961.png,parking meter,parking_meter_51961,edited,data/cocoglide/target/parking_meter_51961.png,data/cocoglide/mask/parking_meter_51961.png,outdoor,0.045989990234375,small,test
+53994,data/cocoglide/source/parking_meter_53994.png,parking meter,parking_meter_53994,edited,data/cocoglide/target/parking_meter_53994.png,data/cocoglide/mask/parking_meter_53994.png,outdoor,0.26458740234375,large,test
+542625,data/cocoglide/source/parking_meter_542625.png,parking meter,parking_meter_542625,edited,data/cocoglide/target/parking_meter_542625.png,data/cocoglide/mask/parking_meter_542625.png,outdoor,0.03533935546875,small,test
+64495,data/cocoglide/source/parking_meter_64495.png,parking meter,parking_meter_64495,edited,data/cocoglide/target/parking_meter_64495.png,data/cocoglide/mask/parking_meter_64495.png,outdoor,0.1045074462890625,medium,test
+194746,data/cocoglide/source/pizza_194746.png,pizza,pizza_194746,edited,data/cocoglide/target/pizza_194746.png,data/cocoglide/mask/pizza_194746.png,food,0.045745849609375,small,val
+232489,data/cocoglide/source/pizza_232489.png,pizza,pizza_232489,edited,data/cocoglide/target/pizza_232489.png,data/cocoglide/mask/pizza_232489.png,food,0.483184814453125,large,test
+24144,data/cocoglide/source/pizza_24144.png,pizza,pizza_24144,edited,data/cocoglide/target/pizza_24144.png,data/cocoglide/mask/pizza_24144.png,food,0.716278076171875,large,test
+337498,data/cocoglide/source/pizza_337498.png,pizza,pizza_337498,edited,data/cocoglide/target/pizza_337498.png,data/cocoglide/mask/pizza_337498.png,food,0.462890625,large,test
+351331,data/cocoglide/source/pizza_351331.png,pizza,pizza_351331,edited,data/cocoglide/target/pizza_351331.png,data/cocoglide/mask/pizza_351331.png,food,0.585662841796875,large,test
+369757,data/cocoglide/source/pizza_369757.png,pizza,pizza_369757,edited,data/cocoglide/target/pizza_369757.png,data/cocoglide/mask/pizza_369757.png,food,0.1403656005859375,medium,test
+402433,data/cocoglide/source/pizza_402433.png,pizza,pizza_402433,edited,data/cocoglide/target/pizza_402433.png,data/cocoglide/mask/pizza_402433.png,food,0.17095947265625,medium,test
+43581,data/cocoglide/source/pizza_43581.png,pizza,pizza_43581,edited,data/cocoglide/target/pizza_43581.png,data/cocoglide/mask/pizza_43581.png,food,0.2973785400390625,large,test
+451693,data/cocoglide/source/pizza_451693.png,pizza,pizza_451693,edited,data/cocoglide/target/pizza_451693.png,data/cocoglide/mask/pizza_451693.png,food,0.5169830322265625,large,val
+476787,data/cocoglide/source/pizza_476787.png,pizza,pizza_476787,edited,data/cocoglide/target/pizza_476787.png,data/cocoglide/mask/pizza_476787.png,food,0.1316375732421875,medium,test
+520871,data/cocoglide/source/pizza_520871.png,pizza,pizza_520871,edited,data/cocoglide/target/pizza_520871.png,data/cocoglide/mask/pizza_520871.png,food,0.43194580078125,large,test
+532129,data/cocoglide/source/pizza_532129.png,pizza,pizza_532129,edited,data/cocoglide/target/pizza_532129.png,data/cocoglide/mask/pizza_532129.png,food,0.7282867431640625,large,test
+279145,data/cocoglide/source/potted_plant_279145.png,potted plant,potted_plant_279145,edited,data/cocoglide/target/potted_plant_279145.png,data/cocoglide/mask/potted_plant_279145.png,furniture,0.292694091796875,large,test
+372260,data/cocoglide/source/potted_plant_372260.png,potted plant,potted_plant_372260,edited,data/cocoglide/target/potted_plant_372260.png,data/cocoglide/mask/potted_plant_372260.png,furniture,0.09149169921875,medium,val
+415238,data/cocoglide/source/potted_plant_415238.png,potted plant,potted_plant_415238,edited,data/cocoglide/target/potted_plant_415238.png,data/cocoglide/mask/potted_plant_415238.png,furniture,0.1488494873046875,medium,val
+156278,data/cocoglide/source/refrigerator_156278.png,refrigerator,refrigerator_156278,edited,data/cocoglide/target/refrigerator_156278.png,data/cocoglide/mask/refrigerator_156278.png,appliance,0.0393218994140625,small,test
+168593,data/cocoglide/source/refrigerator_168593.png,refrigerator,refrigerator_168593,edited,data/cocoglide/target/refrigerator_168593.png,data/cocoglide/mask/refrigerator_168593.png,appliance,0.453765869140625,large,test
+194724,data/cocoglide/source/refrigerator_194724.png,refrigerator,refrigerator_194724,edited,data/cocoglide/target/refrigerator_194724.png,data/cocoglide/mask/refrigerator_194724.png,appliance,0.146575927734375,medium,test
+243344,data/cocoglide/source/refrigerator_243344.png,refrigerator,refrigerator_243344,edited,data/cocoglide/target/refrigerator_243344.png,data/cocoglide/mask/refrigerator_243344.png,appliance,0.32171630859375,large,test
+435880,data/cocoglide/source/refrigerator_435880.png,refrigerator,refrigerator_435880,edited,data/cocoglide/target/refrigerator_435880.png,data/cocoglide/mask/refrigerator_435880.png,appliance,0.176788330078125,medium,val
+446522,data/cocoglide/source/refrigerator_446522.png,refrigerator,refrigerator_446522,edited,data/cocoglide/target/refrigerator_446522.png,data/cocoglide/mask/refrigerator_446522.png,appliance,0.22509765625,medium,val
+488075,data/cocoglide/source/refrigerator_488075.png,refrigerator,refrigerator_488075,edited,data/cocoglide/target/refrigerator_488075.png,data/cocoglide/mask/refrigerator_488075.png,appliance,0.02105712890625,small,test
+537672,data/cocoglide/source/refrigerator_537672.png,refrigerator,refrigerator_537672,edited,data/cocoglide/target/refrigerator_537672.png,data/cocoglide/mask/refrigerator_537672.png,appliance,0.67462158203125,large,test
+73326,data/cocoglide/source/refrigerator_73326.png,refrigerator,refrigerator_73326,edited,data/cocoglide/target/refrigerator_73326.png,data/cocoglide/mask/refrigerator_73326.png,appliance,0.8406829833984375,large,val
+430286,data/cocoglide/source/remote_430286.png,remote,remote_430286,edited,data/cocoglide/target/remote_430286.png,data/cocoglide/mask/remote_430286.png,electronic,0.127838134765625,medium,val
+99428,data/cocoglide/source/remote_99428.png,remote,remote_99428,edited,data/cocoglide/target/remote_99428.png,data/cocoglide/mask/remote_99428.png,electronic,0.289398193359375,large,test
+120853,data/cocoglide/source/sandwich_120853.png,sandwich,sandwich_120853,edited,data/cocoglide/target/sandwich_120853.png,data/cocoglide/mask/sandwich_120853.png,food,0.4477996826171875,large,val
+170595,data/cocoglide/source/sandwich_170595.png,sandwich,sandwich_170595,edited,data/cocoglide/target/sandwich_170595.png,data/cocoglide/mask/sandwich_170595.png,food,0.120086669921875,medium,val
+173091,data/cocoglide/source/sandwich_173091.png,sandwich,sandwich_173091,edited,data/cocoglide/target/sandwich_173091.png,data/cocoglide/mask/sandwich_173091.png,food,0.139678955078125,medium,test
+183965,data/cocoglide/source/sandwich_183965.png,sandwich,sandwich_183965,edited,data/cocoglide/target/sandwich_183965.png,data/cocoglide/mask/sandwich_183965.png,food,0.054046630859375,medium,test
+191580,data/cocoglide/source/sandwich_191580.png,sandwich,sandwich_191580,edited,data/cocoglide/target/sandwich_191580.png,data/cocoglide/mask/sandwich_191580.png,food,0.078643798828125,medium,val
+287959,data/cocoglide/source/sandwich_287959.png,sandwich,sandwich_287959,edited,data/cocoglide/target/sandwich_287959.png,data/cocoglide/mask/sandwich_287959.png,food,0.5243682861328125,large,test
+293044,data/cocoglide/source/sandwich_293044.png,sandwich,sandwich_293044,edited,data/cocoglide/target/sandwich_293044.png,data/cocoglide/mask/sandwich_293044.png,food,0.3031158447265625,large,val
+322574,data/cocoglide/source/sandwich_322574.png,sandwich,sandwich_322574,edited,data/cocoglide/target/sandwich_322574.png,data/cocoglide/mask/sandwich_322574.png,food,0.0907135009765625,medium,test
+369771,data/cocoglide/source/sandwich_369771.png,sandwich,sandwich_369771,edited,data/cocoglide/target/sandwich_369771.png,data/cocoglide/mask/sandwich_369771.png,food,0.0764007568359375,medium,val
+434297,data/cocoglide/source/sandwich_434297.png,sandwich,sandwich_434297,edited,data/cocoglide/target/sandwich_434297.png,data/cocoglide/mask/sandwich_434297.png,food,0.2484588623046875,medium,val
+91779,data/cocoglide/source/sandwich_91779.png,sandwich,sandwich_91779,edited,data/cocoglide/target/sandwich_91779.png,data/cocoglide/mask/sandwich_91779.png,food,0.201690673828125,medium,test
+324715,data/cocoglide/source/scissors_324715.png,scissors,scissors_324715,edited,data/cocoglide/target/scissors_324715.png,data/cocoglide/mask/scissors_324715.png,indoor,0.0294189453125,small,val
+348012,data/cocoglide/source/scissors_348012.png,scissors,scissors_348012,edited,data/cocoglide/target/scissors_348012.png,data/cocoglide/mask/scissors_348012.png,indoor,0.261199951171875,large,val
+357501,data/cocoglide/source/scissors_357501.png,scissors,scissors_357501,edited,data/cocoglide/target/scissors_357501.png,data/cocoglide/mask/scissors_357501.png,indoor,0.2124481201171875,medium,val
+546826,data/cocoglide/source/scissors_546826.png,scissors,scissors_546826,edited,data/cocoglide/target/scissors_546826.png,data/cocoglide/mask/scissors_546826.png,indoor,0.142578125,medium,test
+550322,data/cocoglide/source/scissors_550322.png,scissors,scissors_550322,edited,data/cocoglide/target/scissors_550322.png,data/cocoglide/mask/scissors_550322.png,indoor,0.10986328125,medium,val
+154947,data/cocoglide/source/sheep_154947.png,sheep,sheep_154947,edited,data/cocoglide/target/sheep_154947.png,data/cocoglide/mask/sheep_154947.png,animal,0.0363616943359375,small,val
+198960,data/cocoglide/source/sheep_198960.png,sheep,sheep_198960,edited,data/cocoglide/target/sheep_198960.png,data/cocoglide/mask/sheep_198960.png,animal,0.2182769775390625,medium,test
+225184,data/cocoglide/source/sheep_225184.png,sheep,sheep_225184,edited,data/cocoglide/target/sheep_225184.png,data/cocoglide/mask/sheep_225184.png,animal,0.0290069580078125,small,test
+22589,data/cocoglide/source/sheep_22589.png,sheep,sheep_22589,edited,data/cocoglide/target/sheep_22589.png,data/cocoglide/mask/sheep_22589.png,animal,0.3739776611328125,large,test
+269196,data/cocoglide/source/sheep_269196.png,sheep,sheep_269196,edited,data/cocoglide/target/sheep_269196.png,data/cocoglide/mask/sheep_269196.png,animal,0.5381011962890625,large,test
+290592,data/cocoglide/source/sheep_290592.png,sheep,sheep_290592,edited,data/cocoglide/target/sheep_290592.png,data/cocoglide/mask/sheep_290592.png,animal,0.370574951171875,large,test
+295231,data/cocoglide/source/sheep_295231.png,sheep,sheep_295231,edited,data/cocoglide/target/sheep_295231.png,data/cocoglide/mask/sheep_295231.png,animal,0.69451904296875,large,test
+340272,data/cocoglide/source/sheep_340272.png,sheep,sheep_340272,edited,data/cocoglide/target/sheep_340272.png,data/cocoglide/mask/sheep_340272.png,animal,0.0501556396484375,medium,test
+364322,data/cocoglide/source/sheep_364322.png,sheep,sheep_364322,edited,data/cocoglide/target/sheep_364322.png,data/cocoglide/mask/sheep_364322.png,animal,0.7768707275390625,large,test
+44699,data/cocoglide/source/sheep_44699.png,sheep,sheep_44699,edited,data/cocoglide/target/sheep_44699.png,data/cocoglide/mask/sheep_44699.png,animal,0.071380615234375,medium,test
+528524,data/cocoglide/source/sheep_528524.png,sheep,sheep_528524,edited,data/cocoglide/target/sheep_528524.png,data/cocoglide/mask/sheep_528524.png,animal,0.0858306884765625,medium,test
+552612,data/cocoglide/source/sheep_552612.png,sheep,sheep_552612,edited,data/cocoglide/target/sheep_552612.png,data/cocoglide/mask/sheep_552612.png,animal,0.0591888427734375,medium,test
+223789,data/cocoglide/source/sink_223789.png,sink,sink_223789,edited,data/cocoglide/target/sink_223789.png,data/cocoglide/mask/sink_223789.png,appliance,0.2938079833984375,large,test
+30213,data/cocoglide/source/sink_30213.png,sink,sink_30213,edited,data/cocoglide/target/sink_30213.png,data/cocoglide/mask/sink_30213.png,appliance,0.021514892578125,small,test
+47121,data/cocoglide/source/sink_47121.png,sink,sink_47121,edited,data/cocoglide/target/sink_47121.png,data/cocoglide/mask/sink_47121.png,appliance,0.387298583984375,large,test
+300842,data/cocoglide/source/skateboard_300842.png,skateboard,skateboard_300842,edited,data/cocoglide/target/skateboard_300842.png,data/cocoglide/mask/skateboard_300842.png,sports,0.175872802734375,medium,test
+544052,data/cocoglide/source/skateboard_544052.png,skateboard,skateboard_544052,edited,data/cocoglide/target/skateboard_544052.png,data/cocoglide/mask/skateboard_544052.png,sports,0.06744384765625,medium,test
+304817,data/cocoglide/source/snowboard_304817.png,snowboard,snowboard_304817,edited,data/cocoglide/target/snowboard_304817.png,data/cocoglide/mask/snowboard_304817.png,sports,0.1692352294921875,medium,val
+116362,data/cocoglide/source/spoon_116362.png,spoon,spoon_116362,edited,data/cocoglide/target/spoon_116362.png,data/cocoglide/mask/spoon_116362.png,kitchen,0.0773162841796875,medium,test
+129113,data/cocoglide/source/spoon_129113.png,spoon,spoon_129113,edited,data/cocoglide/target/spoon_129113.png,data/cocoglide/mask/spoon_129113.png,kitchen,0.126556396484375,medium,test
+335427,data/cocoglide/source/spoon_335427.png,spoon,spoon_335427,edited,data/cocoglide/target/spoon_335427.png,data/cocoglide/mask/spoon_335427.png,kitchen,0.02294921875,small,test
+465430,data/cocoglide/source/spoon_465430.png,spoon,spoon_465430,edited,data/cocoglide/target/spoon_465430.png,data/cocoglide/mask/spoon_465430.png,kitchen,0.03631591796875,small,test
+91654,data/cocoglide/source/spoon_91654.png,spoon,spoon_91654,edited,data/cocoglide/target/spoon_91654.png,data/cocoglide/mask/spoon_91654.png,kitchen,0.0650634765625,medium,val
+104198,data/cocoglide/source/stop_sign_104198.png,stop sign,stop_sign_104198,edited,data/cocoglide/target/stop_sign_104198.png,data/cocoglide/mask/stop_sign_104198.png,outdoor,0.1800689697265625,medium,test
+126592,data/cocoglide/source/stop_sign_126592.png,stop sign,stop_sign_126592,edited,data/cocoglide/target/stop_sign_126592.png,data/cocoglide/mask/stop_sign_126592.png,outdoor,0.0796661376953125,medium,test
+172856,data/cocoglide/source/stop_sign_172856.png,stop sign,stop_sign_172856,edited,data/cocoglide/target/stop_sign_172856.png,data/cocoglide/mask/stop_sign_172856.png,outdoor,0.0929107666015625,medium,val
+196754,data/cocoglide/source/stop_sign_196754.png,stop sign,stop_sign_196754,edited,data/cocoglide/target/stop_sign_196754.png,data/cocoglide/mask/stop_sign_196754.png,outdoor,0.0394287109375,small,val
+214200,data/cocoglide/source/stop_sign_214200.png,stop sign,stop_sign_214200,edited,data/cocoglide/target/stop_sign_214200.png,data/cocoglide/mask/stop_sign_214200.png,outdoor,0.2461700439453125,medium,val
+222094,data/cocoglide/source/stop_sign_222094.png,stop sign,stop_sign_222094,edited,data/cocoglide/target/stop_sign_222094.png,data/cocoglide/mask/stop_sign_222094.png,outdoor,0.021087646484375,small,val
+252332,data/cocoglide/source/stop_sign_252332.png,stop sign,stop_sign_252332,edited,data/cocoglide/target/stop_sign_252332.png,data/cocoglide/mask/stop_sign_252332.png,outdoor,0.7101898193359375,large,test
+283038,data/cocoglide/source/stop_sign_283038.png,stop sign,stop_sign_283038,edited,data/cocoglide/target/stop_sign_283038.png,data/cocoglide/mask/stop_sign_283038.png,outdoor,0.550048828125,large,test
+579893,data/cocoglide/source/stop_sign_579893.png,stop sign,stop_sign_579893,edited,data/cocoglide/target/stop_sign_579893.png,data/cocoglide/mask/stop_sign_579893.png,outdoor,0.07708740234375,medium,test
+79408,data/cocoglide/source/stop_sign_79408.png,stop sign,stop_sign_79408,edited,data/cocoglide/target/stop_sign_79408.png,data/cocoglide/mask/stop_sign_79408.png,outdoor,0.5657958984375,large,test
+95899,data/cocoglide/source/stop_sign_95899.png,stop sign,stop_sign_95899,edited,data/cocoglide/target/stop_sign_95899.png,data/cocoglide/mask/stop_sign_95899.png,outdoor,0.1761322021484375,medium,test
+125952,data/cocoglide/source/suitcase_125952.png,suitcase,suitcase_125952,edited,data/cocoglide/target/suitcase_125952.png,data/cocoglide/mask/suitcase_125952.png,accessory,0.318115234375,large,val
+180296,data/cocoglide/source/suitcase_180296.png,suitcase,suitcase_180296,edited,data/cocoglide/target/suitcase_180296.png,data/cocoglide/mask/suitcase_180296.png,accessory,0.5514678955078125,large,test
+294855,data/cocoglide/source/suitcase_294855.png,suitcase,suitcase_294855,edited,data/cocoglide/target/suitcase_294855.png,data/cocoglide/mask/suitcase_294855.png,accessory,0.193145751953125,medium,val
+304545,data/cocoglide/source/suitcase_304545.png,suitcase,suitcase_304545,edited,data/cocoglide/target/suitcase_304545.png,data/cocoglide/mask/suitcase_304545.png,accessory,0.99249267578125,large,val
+359855,data/cocoglide/source/suitcase_359855.png,suitcase,suitcase_359855,edited,data/cocoglide/target/suitcase_359855.png,data/cocoglide/mask/suitcase_359855.png,accessory,0.3268280029296875,large,val
+370478,data/cocoglide/source/suitcase_370478.png,suitcase,suitcase_370478,edited,data/cocoglide/target/suitcase_370478.png,data/cocoglide/mask/suitcase_370478.png,accessory,0.0955810546875,medium,test
+389315,data/cocoglide/source/suitcase_389315.png,suitcase,suitcase_389315,edited,data/cocoglide/target/suitcase_389315.png,data/cocoglide/mask/suitcase_389315.png,accessory,0.799102783203125,large,val
+432468,data/cocoglide/source/suitcase_432468.png,suitcase,suitcase_432468,edited,data/cocoglide/target/suitcase_432468.png,data/cocoglide/mask/suitcase_432468.png,accessory,0.603118896484375,large,val
+443303,data/cocoglide/source/suitcase_443303.png,suitcase,suitcase_443303,edited,data/cocoglide/target/suitcase_443303.png,data/cocoglide/mask/suitcase_443303.png,accessory,0.4630889892578125,large,test
+453860,data/cocoglide/source/suitcase_453860.png,suitcase,suitcase_453860,edited,data/cocoglide/target/suitcase_453860.png,data/cocoglide/mask/suitcase_453860.png,accessory,0.553192138671875,large,test
+475678,data/cocoglide/source/suitcase_475678.png,suitcase,suitcase_475678,edited,data/cocoglide/target/suitcase_475678.png,data/cocoglide/mask/suitcase_475678.png,accessory,0.7694244384765625,large,val
+485424,data/cocoglide/source/suitcase_485424.png,suitcase,suitcase_485424,edited,data/cocoglide/target/suitcase_485424.png,data/cocoglide/mask/suitcase_485424.png,accessory,0.054718017578125,medium,val
+534664,data/cocoglide/source/suitcase_534664.png,suitcase,suitcase_534664,edited,data/cocoglide/target/suitcase_534664.png,data/cocoglide/mask/suitcase_534664.png,accessory,0.8848114013671875,large,test
+81061,data/cocoglide/source/suitcase_81061.png,suitcase,suitcase_81061,edited,data/cocoglide/target/suitcase_81061.png,data/cocoglide/mask/suitcase_81061.png,accessory,0.0640106201171875,medium,test
+84650,data/cocoglide/source/suitcase_84650.png,suitcase,suitcase_84650,edited,data/cocoglide/target/suitcase_84650.png,data/cocoglide/mask/suitcase_84650.png,accessory,0.364227294921875,large,val
+107554,data/cocoglide/source/surfboard_107554.png,surfboard,surfboard_107554,edited,data/cocoglide/target/surfboard_107554.png,data/cocoglide/mask/surfboard_107554.png,sports,0.0558013916015625,medium,test
+164115,data/cocoglide/source/surfboard_164115.png,surfboard,surfboard_164115,edited,data/cocoglide/target/surfboard_164115.png,data/cocoglide/mask/surfboard_164115.png,sports,0.092987060546875,medium,test
+355677,data/cocoglide/source/surfboard_355677.png,surfboard,surfboard_355677,edited,data/cocoglide/target/surfboard_355677.png,data/cocoglide/mask/surfboard_355677.png,sports,0.03662109375,small,test
+377882,data/cocoglide/source/surfboard_377882.png,surfboard,surfboard_377882,edited,data/cocoglide/target/surfboard_377882.png,data/cocoglide/mask/surfboard_377882.png,sports,0.0489654541015625,small,val
+92177,data/cocoglide/source/surfboard_92177.png,surfboard,surfboard_92177,edited,data/cocoglide/target/surfboard_92177.png,data/cocoglide/mask/surfboard_92177.png,sports,0.0214080810546875,small,test
+125062,data/cocoglide/source/teddy_bear_125062.png,teddy bear,teddy_bear_125062,edited,data/cocoglide/target/teddy_bear_125062.png,data/cocoglide/mask/teddy_bear_125062.png,indoor,0.4449310302734375,large,val
+199681,data/cocoglide/source/teddy_bear_199681.png,teddy bear,teddy_bear_199681,edited,data/cocoglide/target/teddy_bear_199681.png,data/cocoglide/mask/teddy_bear_199681.png,indoor,0.1515350341796875,medium,val
+219283,data/cocoglide/source/teddy_bear_219283.png,teddy bear,teddy_bear_219283,edited,data/cocoglide/target/teddy_bear_219283.png,data/cocoglide/mask/teddy_bear_219283.png,indoor,0.0682525634765625,medium,test
+220310,data/cocoglide/source/teddy_bear_220310.png,teddy bear,teddy_bear_220310,edited,data/cocoglide/target/teddy_bear_220310.png,data/cocoglide/mask/teddy_bear_220310.png,indoor,0.32867431640625,large,test
+35963,data/cocoglide/source/teddy_bear_35963.png,teddy bear,teddy_bear_35963,edited,data/cocoglide/target/teddy_bear_35963.png,data/cocoglide/mask/teddy_bear_35963.png,indoor,0.103424072265625,medium,test
+370900,data/cocoglide/source/teddy_bear_370900.png,teddy bear,teddy_bear_370900,edited,data/cocoglide/target/teddy_bear_370900.png,data/cocoglide/mask/teddy_bear_370900.png,indoor,0.7205810546875,large,test
+409268,data/cocoglide/source/teddy_bear_409268.png,teddy bear,teddy_bear_409268,edited,data/cocoglide/target/teddy_bear_409268.png,data/cocoglide/mask/teddy_bear_409268.png,indoor,0.5367889404296875,large,test
+478393,data/cocoglide/source/teddy_bear_478393.png,teddy bear,teddy_bear_478393,edited,data/cocoglide/target/teddy_bear_478393.png,data/cocoglide/mask/teddy_bear_478393.png,indoor,0.2421417236328125,medium,test
+50844,data/cocoglide/source/teddy_bear_50844.png,teddy bear,teddy_bear_50844,edited,data/cocoglide/target/teddy_bear_50844.png,data/cocoglide/mask/teddy_bear_50844.png,indoor,0.6362762451171875,large,val
+534601,data/cocoglide/source/teddy_bear_534601.png,teddy bear,teddy_bear_534601,edited,data/cocoglide/target/teddy_bear_534601.png,data/cocoglide/mask/teddy_bear_534601.png,indoor,0.563140869140625,large,test
+537802,data/cocoglide/source/teddy_bear_537802.png,teddy bear,teddy_bear_537802,edited,data/cocoglide/target/teddy_bear_537802.png,data/cocoglide/mask/teddy_bear_537802.png,indoor,0.455963134765625,large,test
+563758,data/cocoglide/source/teddy_bear_563758.png,teddy bear,teddy_bear_563758,edited,data/cocoglide/target/teddy_bear_563758.png,data/cocoglide/mask/teddy_bear_563758.png,indoor,0.9281158447265625,large,test
+80413,data/cocoglide/source/teddy_bear_80413.png,teddy bear,teddy_bear_80413,edited,data/cocoglide/target/teddy_bear_80413.png,data/cocoglide/mask/teddy_bear_80413.png,indoor,0.0817718505859375,medium,test
+131938,data/cocoglide/source/tie_131938.png,tie,tie_131938,edited,data/cocoglide/target/tie_131938.png,data/cocoglide/mask/tie_131938.png,accessory,0.085479736328125,medium,val
+189436,data/cocoglide/source/tie_189436.png,tie,tie_189436,edited,data/cocoglide/target/tie_189436.png,data/cocoglide/mask/tie_189436.png,accessory,0.0394744873046875,small,test
+471869,data/cocoglide/source/tie_471869.png,tie,tie_471869,edited,data/cocoglide/target/tie_471869.png,data/cocoglide/mask/tie_471869.png,accessory,0.029266357421875,small,test
+505573,data/cocoglide/source/tie_505573.png,tie,tie_505573,edited,data/cocoglide/target/tie_505573.png,data/cocoglide/mask/tie_505573.png,accessory,0.0573577880859375,medium,test
+232348,data/cocoglide/source/toaster_232348.png,toaster,toaster_232348,edited,data/cocoglide/target/toaster_232348.png,data/cocoglide/mask/toaster_232348.png,appliance,0.3175048828125,large,val
+66841,data/cocoglide/source/toaster_66841.png,toaster,toaster_66841,edited,data/cocoglide/target/toaster_66841.png,data/cocoglide/mask/toaster_66841.png,appliance,0.47027587890625,large,test
+138819,data/cocoglide/source/toilet_138819.png,toilet,toilet_138819,edited,data/cocoglide/target/toilet_138819.png,data/cocoglide/mask/toilet_138819.png,furniture,0.0352325439453125,small,val
+147518,data/cocoglide/source/toilet_147518.png,toilet,toilet_147518,edited,data/cocoglide/target/toilet_147518.png,data/cocoglide/mask/toilet_147518.png,furniture,0.1269073486328125,medium,test
+245764,data/cocoglide/source/toilet_245764.png,toilet,toilet_245764,edited,data/cocoglide/target/toilet_245764.png,data/cocoglide/mask/toilet_245764.png,furniture,0.2973785400390625,large,test
+272416,data/cocoglide/source/toilet_272416.png,toilet,toilet_272416,edited,data/cocoglide/target/toilet_272416.png,data/cocoglide/mask/toilet_272416.png,furniture,0.1868743896484375,medium,test
+32285,data/cocoglide/source/toilet_32285.png,toilet,toilet_32285,edited,data/cocoglide/target/toilet_32285.png,data/cocoglide/mask/toilet_32285.png,furniture,0.0456085205078125,small,test
+331352,data/cocoglide/source/toilet_331352.png,toilet,toilet_331352,edited,data/cocoglide/target/toilet_331352.png,data/cocoglide/mask/toilet_331352.png,furniture,0.337982177734375,large,test
+348216,data/cocoglide/source/toilet_348216.png,toilet,toilet_348216,edited,data/cocoglide/target/toilet_348216.png,data/cocoglide/mask/toilet_348216.png,furniture,0.3485260009765625,large,val
+394328,data/cocoglide/source/toilet_394328.png,toilet,toilet_394328,edited,data/cocoglide/target/toilet_394328.png,data/cocoglide/mask/toilet_394328.png,furniture,0.1266632080078125,medium,val
+423971,data/cocoglide/source/toilet_423971.png,toilet,toilet_423971,edited,data/cocoglide/target/toilet_423971.png,data/cocoglide/mask/toilet_423971.png,furniture,0.3440093994140625,large,test
+431140,data/cocoglide/source/toilet_431140.png,toilet,toilet_431140,edited,data/cocoglide/target/toilet_431140.png,data/cocoglide/mask/toilet_431140.png,furniture,0.1687164306640625,medium,val
+59920,data/cocoglide/source/toilet_59920.png,toilet,toilet_59920,edited,data/cocoglide/target/toilet_59920.png,data/cocoglide/mask/toilet_59920.png,furniture,0.14495849609375,medium,test
+61471,data/cocoglide/source/toilet_61471.png,toilet,toilet_61471,edited,data/cocoglide/target/toilet_61471.png,data/cocoglide/mask/toilet_61471.png,furniture,0.1358184814453125,medium,test
+85576,data/cocoglide/source/toilet_85576.png,toilet,toilet_85576,edited,data/cocoglide/target/toilet_85576.png,data/cocoglide/mask/toilet_85576.png,furniture,0.049560546875,small,val
+160666,data/cocoglide/source/toothbrush_160666.png,toothbrush,toothbrush_160666,edited,data/cocoglide/target/toothbrush_160666.png,data/cocoglide/mask/toothbrush_160666.png,indoor,0.097747802734375,medium,test
+241319,data/cocoglide/source/toothbrush_241319.png,toothbrush,toothbrush_241319,edited,data/cocoglide/target/toothbrush_241319.png,data/cocoglide/mask/toothbrush_241319.png,indoor,0.033905029296875,small,test
+365385,data/cocoglide/source/toothbrush_365385.png,toothbrush,toothbrush_365385,edited,data/cocoglide/target/toothbrush_365385.png,data/cocoglide/mask/toothbrush_365385.png,indoor,0.051666259765625,medium,test
+521405,data/cocoglide/source/toothbrush_521405.png,toothbrush,toothbrush_521405,edited,data/cocoglide/target/toothbrush_521405.png,data/cocoglide/mask/toothbrush_521405.png,indoor,0.0957489013671875,medium,val
+269942,data/cocoglide/source/traffic_light_269942.png,traffic light,traffic_light_269942,edited,data/cocoglide/target/traffic_light_269942.png,data/cocoglide/mask/traffic_light_269942.png,outdoor,0.026153564453125,small,test
+284762,data/cocoglide/source/traffic_light_284762.png,traffic light,traffic_light_284762,edited,data/cocoglide/target/traffic_light_284762.png,data/cocoglide/mask/traffic_light_284762.png,outdoor,0.2470550537109375,medium,test
+526392,data/cocoglide/source/traffic_light_526392.png,traffic light,traffic_light_526392,edited,data/cocoglide/target/traffic_light_526392.png,data/cocoglide/mask/traffic_light_526392.png,outdoor,0.0316314697265625,small,test
+571943,data/cocoglide/source/traffic_light_571943.png,traffic light,traffic_light_571943,edited,data/cocoglide/target/traffic_light_571943.png,data/cocoglide/mask/traffic_light_571943.png,outdoor,0.0835113525390625,medium,test
+88218,data/cocoglide/source/traffic_light_88218.png,traffic light,traffic_light_88218,edited,data/cocoglide/target/traffic_light_88218.png,data/cocoglide/mask/traffic_light_88218.png,outdoor,0.0636138916015625,medium,test
+129135,data/cocoglide/source/train_129135.png,train,train_129135,edited,data/cocoglide/target/train_129135.png,data/cocoglide/mask/train_129135.png,vehicle,0.361236572265625,large,test
+134722,data/cocoglide/source/train_134722.png,train,train_134722,edited,data/cocoglide/target/train_134722.png,data/cocoglide/mask/train_134722.png,vehicle,0.218536376953125,medium,test
+184400,data/cocoglide/source/train_184400.png,train,train_184400,edited,data/cocoglide/target/train_184400.png,data/cocoglide/mask/train_184400.png,vehicle,0.1346893310546875,medium,val
+210502,data/cocoglide/source/train_210502.png,train,train_210502,edited,data/cocoglide/target/train_210502.png,data/cocoglide/mask/train_210502.png,vehicle,0.8155364990234375,large,test
+221213,data/cocoglide/source/train_221213.png,train,train_221213,edited,data/cocoglide/target/train_221213.png,data/cocoglide/mask/train_221213.png,vehicle,0.40374755859375,large,test
+232538,data/cocoglide/source/train_232538.png,train,train_232538,edited,data/cocoglide/target/train_232538.png,data/cocoglide/mask/train_232538.png,vehicle,0.1965484619140625,medium,test
+338986,data/cocoglide/source/train_338986.png,train,train_338986,edited,data/cocoglide/target/train_338986.png,data/cocoglide/mask/train_338986.png,vehicle,0.1047515869140625,medium,test
+364587,data/cocoglide/source/train_364587.png,train,train_364587,edited,data/cocoglide/target/train_364587.png,data/cocoglide/mask/train_364587.png,vehicle,0.2849273681640625,large,test
+416269,data/cocoglide/source/train_416269.png,train,train_416269,edited,data/cocoglide/target/train_416269.png,data/cocoglide/mask/train_416269.png,vehicle,0.3802032470703125,large,test
+478286,data/cocoglide/source/train_478286.png,train,train_478286,edited,data/cocoglide/target/train_478286.png,data/cocoglide/mask/train_478286.png,vehicle,0.1668243408203125,medium,val
+508482,data/cocoglide/source/train_508482.png,train,train_508482,edited,data/cocoglide/target/train_508482.png,data/cocoglide/mask/train_508482.png,vehicle,0.944488525390625,large,val
+534639,data/cocoglide/source/train_534639.png,train,train_534639,edited,data/cocoglide/target/train_534639.png,data/cocoglide/mask/train_534639.png,vehicle,0.609375,large,test
+66135,data/cocoglide/source/train_66135.png,train,train_66135,edited,data/cocoglide/target/train_66135.png,data/cocoglide/mask/train_66135.png,vehicle,0.6498260498046875,large,test
+196759,data/cocoglide/source/truck_196759.png,truck,truck_196759,edited,data/cocoglide/target/truck_196759.png,data/cocoglide/mask/truck_196759.png,vehicle,0.384765625,large,test
+272049,data/cocoglide/source/truck_272049.png,truck,truck_272049,edited,data/cocoglide/target/truck_272049.png,data/cocoglide/mask/truck_272049.png,vehicle,0.64764404296875,large,test
+314914,data/cocoglide/source/truck_314914.png,truck,truck_314914,edited,data/cocoglide/target/truck_314914.png,data/cocoglide/mask/truck_314914.png,vehicle,0.0411224365234375,small,val
+474164,data/cocoglide/source/truck_474164.png,truck,truck_474164,edited,data/cocoglide/target/truck_474164.png,data/cocoglide/mask/truck_474164.png,vehicle,0.3825225830078125,large,test
+498286,data/cocoglide/source/truck_498286.png,truck,truck_498286,edited,data/cocoglide/target/truck_498286.png,data/cocoglide/mask/truck_498286.png,vehicle,0.038238525390625,small,test
+523782,data/cocoglide/source/truck_523782.png,truck,truck_523782,edited,data/cocoglide/target/truck_523782.png,data/cocoglide/mask/truck_523782.png,vehicle,0.9267730712890625,large,val
+76417,data/cocoglide/source/truck_76417.png,truck,truck_76417,edited,data/cocoglide/target/truck_76417.png,data/cocoglide/mask/truck_76417.png,vehicle,0.29095458984375,large,test
+131131,data/cocoglide/source/tv_131131.png,tv,tv_131131,edited,data/cocoglide/target/tv_131131.png,data/cocoglide/mask/tv_131131.png,electronic,0.47528076171875,large,test
+246308,data/cocoglide/source/tv_246308.png,tv,tv_246308,edited,data/cocoglide/target/tv_246308.png,data/cocoglide/mask/tv_246308.png,electronic,0.0714569091796875,medium,test
+357941,data/cocoglide/source/tv_357941.png,tv,tv_357941,edited,data/cocoglide/target/tv_357941.png,data/cocoglide/mask/tv_357941.png,electronic,0.3252105712890625,large,test
+366141,data/cocoglide/source/tv_366141.png,tv,tv_366141,edited,data/cocoglide/target/tv_366141.png,data/cocoglide/mask/tv_366141.png,electronic,0.0361480712890625,small,test
+368684,data/cocoglide/source/tv_368684.png,tv,tv_368684,edited,data/cocoglide/target/tv_368684.png,data/cocoglide/mask/tv_368684.png,electronic,0.22442626953125,medium,val
+387098,data/cocoglide/source/tv_387098.png,tv,tv_387098,edited,data/cocoglide/target/tv_387098.png,data/cocoglide/mask/tv_387098.png,electronic,0.259429931640625,large,test
+453722,data/cocoglide/source/tv_453722.png,tv,tv_453722,edited,data/cocoglide/target/tv_453722.png,data/cocoglide/mask/tv_453722.png,electronic,0.0281219482421875,small,val
+555009,data/cocoglide/source/tv_555009.png,tv,tv_555009,edited,data/cocoglide/target/tv_555009.png,data/cocoglide/mask/tv_555009.png,electronic,0.3934478759765625,large,val
+56344,data/cocoglide/source/tv_56344.png,tv,tv_56344,edited,data/cocoglide/target/tv_56344.png,data/cocoglide/mask/tv_56344.png,electronic,0.2406005859375,medium,test
+66635,data/cocoglide/source/tv_66635.png,tv,tv_66635,edited,data/cocoglide/target/tv_66635.png,data/cocoglide/mask/tv_66635.png,electronic,0.284912109375,large,test
+72813,data/cocoglide/source/tv_72813.png,tv,tv_72813,edited,data/cocoglide/target/tv_72813.png,data/cocoglide/mask/tv_72813.png,electronic,0.0654296875,medium,val
+77396,data/cocoglide/source/tv_77396.png,tv,tv_77396,edited,data/cocoglide/target/tv_77396.png,data/cocoglide/mask/tv_77396.png,electronic,0.1318206787109375,medium,test
+98839,data/cocoglide/source/tv_98839.png,tv,tv_98839,edited,data/cocoglide/target/tv_98839.png,data/cocoglide/mask/tv_98839.png,electronic,0.487030029296875,large,val
+121506,data/cocoglide/source/umbrella_121506.png,umbrella,umbrella_121506,edited,data/cocoglide/target/umbrella_121506.png,data/cocoglide/mask/umbrella_121506.png,accessory,0.1396484375,medium,test
+146363,data/cocoglide/source/umbrella_146363.png,umbrella,umbrella_146363,edited,data/cocoglide/target/umbrella_146363.png,data/cocoglide/mask/umbrella_146363.png,accessory,0.075958251953125,medium,test
+203580,data/cocoglide/source/umbrella_203580.png,umbrella,umbrella_203580,edited,data/cocoglide/target/umbrella_203580.png,data/cocoglide/mask/umbrella_203580.png,accessory,0.0659332275390625,medium,val
+222991,data/cocoglide/source/umbrella_222991.png,umbrella,umbrella_222991,edited,data/cocoglide/target/umbrella_222991.png,data/cocoglide/mask/umbrella_222991.png,accessory,0.0665435791015625,medium,test
+231088,data/cocoglide/source/umbrella_231088.png,umbrella,umbrella_231088,edited,data/cocoglide/target/umbrella_231088.png,data/cocoglide/mask/umbrella_231088.png,accessory,0.626220703125,large,test
+233033,data/cocoglide/source/umbrella_233033.png,umbrella,umbrella_233033,edited,data/cocoglide/target/umbrella_233033.png,data/cocoglide/mask/umbrella_233033.png,accessory,0.08453369140625,medium,test
+341058,data/cocoglide/source/umbrella_341058.png,umbrella,umbrella_341058,edited,data/cocoglide/target/umbrella_341058.png,data/cocoglide/mask/umbrella_341058.png,accessory,0.1866455078125,medium,test
+416991,data/cocoglide/source/umbrella_416991.png,umbrella,umbrella_416991,edited,data/cocoglide/target/umbrella_416991.png,data/cocoglide/mask/umbrella_416991.png,accessory,0.046844482421875,small,val
+458663,data/cocoglide/source/umbrella_458663.png,umbrella,umbrella_458663,edited,data/cocoglide/target/umbrella_458663.png,data/cocoglide/mask/umbrella_458663.png,accessory,0.025390625,small,test
+526103,data/cocoglide/source/umbrella_526103.png,umbrella,umbrella_526103,edited,data/cocoglide/target/umbrella_526103.png,data/cocoglide/mask/umbrella_526103.png,accessory,0.0223236083984375,small,val
+528980,data/cocoglide/source/umbrella_528980.png,umbrella,umbrella_528980,edited,data/cocoglide/target/umbrella_528980.png,data/cocoglide/mask/umbrella_528980.png,accessory,0.121856689453125,medium,test
+540280,data/cocoglide/source/umbrella_540280.png,umbrella,umbrella_540280,edited,data/cocoglide/target/umbrella_540280.png,data/cocoglide/mask/umbrella_540280.png,accessory,0.6017303466796875,large,test
+159282,data/cocoglide/source/vase_159282.png,vase,vase_159282,edited,data/cocoglide/target/vase_159282.png,data/cocoglide/mask/vase_159282.png,indoor,0.0817413330078125,medium,test
+176232,data/cocoglide/source/vase_176232.png,vase,vase_176232,edited,data/cocoglide/target/vase_176232.png,data/cocoglide/mask/vase_176232.png,indoor,0.055145263671875,medium,test
+51326,data/cocoglide/source/vase_51326.png,vase,vase_51326,edited,data/cocoglide/target/vase_51326.png,data/cocoglide/mask/vase_51326.png,indoor,0.2283782958984375,medium,test
+521282,data/cocoglide/source/vase_521282.png,vase,vase_521282,edited,data/cocoglide/target/vase_521282.png,data/cocoglide/mask/vase_521282.png,indoor,0.243011474609375,medium,test
+530457,data/cocoglide/source/vase_530457.png,vase,vase_530457,edited,data/cocoglide/target/vase_530457.png,data/cocoglide/mask/vase_530457.png,indoor,0.1577911376953125,medium,test
+69795,data/cocoglide/source/vase_69795.png,vase,vase_69795,edited,data/cocoglide/target/vase_69795.png,data/cocoglide/mask/vase_69795.png,indoor,0.0860748291015625,medium,test
+95786,data/cocoglide/source/vase_95786.png,vase,vase_95786,edited,data/cocoglide/target/vase_95786.png,data/cocoglide/mask/vase_95786.png,indoor,0.5786590576171875,large,test
+146489,data/cocoglide/source/wine_glass_146489.png,wine glass,wine_glass_146489,edited,data/cocoglide/target/wine_glass_146489.png,data/cocoglide/mask/wine_glass_146489.png,kitchen,0.1588134765625,medium,test
+304984,data/cocoglide/source/wine_glass_304984.png,wine glass,wine_glass_304984,edited,data/cocoglide/target/wine_glass_304984.png,data/cocoglide/mask/wine_glass_304984.png,kitchen,0.0492095947265625,small,test
+416885,data/cocoglide/source/wine_glass_416885.png,wine glass,wine_glass_416885,edited,data/cocoglide/target/wine_glass_416885.png,data/cocoglide/mask/wine_glass_416885.png,kitchen,0.1663818359375,medium,test
+533206,data/cocoglide/source/wine_glass_533206.png,wine glass,wine_glass_533206,edited,data/cocoglide/target/wine_glass_533206.png,data/cocoglide/mask/wine_glass_533206.png,kitchen,0.092010498046875,medium,test
+567825,data/cocoglide/source/wine_glass_567825.png,wine glass,wine_glass_567825,edited,data/cocoglide/target/wine_glass_567825.png,data/cocoglide/mask/wine_glass_567825.png,kitchen,0.123199462890625,medium,val
+110211,data/cocoglide/source/zebra_110211.png,zebra,zebra_110211,edited,data/cocoglide/target/zebra_110211.png,data/cocoglide/mask/zebra_110211.png,animal,0.0912017822265625,medium,test
+122969,data/cocoglide/source/zebra_122969.png,zebra,zebra_122969,edited,data/cocoglide/target/zebra_122969.png,data/cocoglide/mask/zebra_122969.png,animal,0.6865997314453125,large,test
+129054,data/cocoglide/source/zebra_129054.png,zebra,zebra_129054,edited,data/cocoglide/target/zebra_129054.png,data/cocoglide/mask/zebra_129054.png,animal,0.061126708984375,medium,test
+185409,data/cocoglide/source/zebra_185409.png,zebra,zebra_185409,edited,data/cocoglide/target/zebra_185409.png,data/cocoglide/mask/zebra_185409.png,animal,0.2722930908203125,large,val
+20059,data/cocoglide/source/zebra_20059.png,zebra,zebra_20059,edited,data/cocoglide/target/zebra_20059.png,data/cocoglide/mask/zebra_20059.png,animal,0.0968780517578125,medium,val
+25139,data/cocoglide/source/zebra_25139.png,zebra,zebra_25139,edited,data/cocoglide/target/zebra_25139.png,data/cocoglide/mask/zebra_25139.png,animal,0.826263427734375,large,val
+290833,data/cocoglide/source/zebra_290833.png,zebra,zebra_290833,edited,data/cocoglide/target/zebra_290833.png,data/cocoglide/mask/zebra_290833.png,animal,0.3673858642578125,large,test
+291861,data/cocoglide/source/zebra_291861.png,zebra,zebra_291861,edited,data/cocoglide/target/zebra_291861.png,data/cocoglide/mask/zebra_291861.png,animal,0.4427337646484375,large,val
+31269,data/cocoglide/source/zebra_31269.png,zebra,zebra_31269,edited,data/cocoglide/target/zebra_31269.png,data/cocoglide/mask/zebra_31269.png,animal,0.1732940673828125,medium,test
+317024,data/cocoglide/source/zebra_317024.png,zebra,zebra_317024,edited,data/cocoglide/target/zebra_317024.png,data/cocoglide/mask/zebra_317024.png,animal,0.368927001953125,large,val
+320632,data/cocoglide/source/zebra_320632.png,zebra,zebra_320632,edited,data/cocoglide/target/zebra_320632.png,data/cocoglide/mask/zebra_320632.png,animal,0.795928955078125,large,test
+504439,data/cocoglide/source/zebra_504439.png,zebra,zebra_504439,edited,data/cocoglide/target/zebra_504439.png,data/cocoglide/mask/zebra_504439.png,animal,0.3013763427734375,large,test
