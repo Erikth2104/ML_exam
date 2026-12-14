@@ -1,0 +1,2 @@
+device,inputs,encoder_triplets,checkpoint_predictions,inference_seconds
+cpu,4963,14889,29778,6029.101585016586

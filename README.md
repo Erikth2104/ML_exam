@@ -13,6 +13,10 @@ We evaluated the same 200 photo pairs per dataset under five post-processing con
 
 Threshold tuning contributed the most to the gain. Large edits benefited most. Clean scores also improved, so the results leave open whether post-processing itself caused less damage. We calculate changes before rounding.
 
+![The full method improves mean IoU on both datasets but flags more of each authentic photo on average.](results/paired_changes.png)
+
+The figure shows the full method minus the original checkpoint. Bars show paired 95% bootstrap confidence intervals. Positive values mean better overlap on the left and more false alarms on the right, measured in percentage points (pp). See the [results table](results/summary.csv) for the exact values.
+
 ## Run the portfolio
 
 Install [uv](https://docs.astral.sh/uv/) and [mise](https://mise.jdx.dev/). From the repository root, run
@@ -43,7 +47,7 @@ uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.
 - `mise run test` runs the unit tests. The dataset split test requires the prepared MagicBrush images.
 - `mise run lab` starts JupyterLab.
 - `mise run smoke` runs both new notebooks on two validation and two test photos per dataset. It uses the data and weights from E and D. Its notebooks and tables go to `outputs/part_b/smoke/`. The prediction cache is shared.
-- `mise run improvements` runs B and A in full after E and D. It resumes from any complete cached predictions. For just the statistics, reopen Part A after B has written `per_image.csv`.
+- `mise run improvements` runs B and A in full after E and D. It resumes from any complete cached predictions. To rerun the statistics without inference, copy [per_image.csv](results/per_image.csv) into `outputs/part_b/` (create the directory if needed), then run [Part A](part_a.ipynb).
 
 ## How the comparison works
 
@@ -70,19 +74,20 @@ We classify the resized ground-truth mask as small (up to 5%), medium (above 5% 
 
 ### Results and caches
 
-Parts E, D and C write to `outputs/cocoglide/`, `outputs/magicbrush/` and `outputs/part_c/`. The new notebooks write the following files to `outputs/part_b/`.
+The files below are a snapshot of the full run reported above. Parts B and A write new results to `outputs/part_b/` without overwriting this snapshot. Parts E, D and C write to `outputs/cocoglide/`, `outputs/magicbrush/` and `outputs/part_c/`.
 
 | File | Contents |
 | --- | --- |
-| `splits.csv`, `thresholds.csv` | Exact photo IDs, split membership and validation results |
-| `per_image.csv` | 21,600 rows for 400 pairs, six conditions and nine methods |
-| `summary.csv` | Mean IoU, F1 and authentic area, with intervals and paired changes |
-| `tests.csv` | Contrasts, pointwise intervals, raw and Holm-adjusted p-values |
-| `subgroups.csv` | Original and full method by size and edit type |
-| `paired_changes.png` | Changes in IoU and falsely flagged area |
-| `compute.csv` | Device, prediction counts and inference time, excluding cache reads |
+| [splits.csv](results/splits.csv) | Photo IDs and validation or test membership |
+| [thresholds.csv](results/thresholds.csv) | Selected thresholds and validation scores |
+| [per_image.csv](results/per_image.csv) | 21,600 rows for 400 pairs, six conditions and nine methods |
+| [summary.csv](results/summary.csv) | Mean IoU, F1 and authentic area flagged, with intervals and paired changes |
+| [tests.csv](results/tests.csv) | Contrasts, pointwise intervals, raw and Holm-adjusted p-values |
+| [subgroups.csv](results/subgroups.csv) | Original and full method by size and edit type |
+| [paired_changes.png](results/paired_changes.png) | Changes in IoU and falsely flagged area |
+| [compute.csv](results/compute.csv) | Device, prediction counts and inference time, excluding cache reads |
 
-Individual predictions are stored as float32 arrays indexed by checkpoint and aligned view. The cache key includes the weights revision and preprocessing version. If you change the inputs, model weights or transformations, change the cache version in `experiments/predict.py` before rerunning. An interrupted write never replaces a completed file. Part A needs only the per-image table.
+Individual predictions are stored as float32 arrays indexed by checkpoint and aligned view. The cache key includes the weights revision and preprocessing version. If you change the inputs, model weights or transformations, change the cache version in [predict.py](experiments/predict.py) before rerunning. An interrupted write never replaces a completed file. Part A needs only the per-image table.
 
 ## Sources
 
