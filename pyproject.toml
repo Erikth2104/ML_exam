@@ -1,7 +1,7 @@
 [project]
 name = "portfolio"
 version = "0.1.0"
-description = "Add your description here"
+description = "Reproducing Detective SAM and evaluating edit localisation after image post-processing"
 readme = "README.md"
 authors = [
     { name = "Erik Thoreplass", email = "erithor@stud.ntnu.no" },

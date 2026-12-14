@@ -1,0 +1,91 @@
+# Detective SAM under ordinary post-processing
+
+NTNU IDATG2208 portfolio, project 10. We reproduce the two released Detective SAM checkpoints, investigate what happens when a photo is shared, and test whether combining predictions helps recover an edited region.
+
+## Main results
+
+We evaluated the same 200 photo pairs per dataset under five post-processing conditions. The full method averages both checkpoints over three views and applies a threshold chosen on separate validation images.
+
+| Dataset | Original IoU | Full IoU | Paired gain (95% CI) | Authentic area flagged, original → full |
+| --- | ---: | ---: | ---: | ---: |
+| CocoGlide | 0.361 | 0.397 | +0.037 [0.025, 0.049] | 24.9% → 30.0% |
+| MagicBrush | 0.414 | 0.445 | +0.032 [0.018, 0.046] | 15.3% → 17.0% |
+
+Threshold tuning contributed the most to the gain. Large edits benefited most. Clean scores also improved, so the results leave open whether post-processing itself caused less damage. We calculate changes before rounding.
+
+## Run the portfolio
+
+Install [uv](https://docs.astral.sh/uv/) and [mise](https://mise.jdx.dev/). From the repository root, run
+
+```sh
+mise run execute
+```
+
+This command installs the locked Python dependencies and executes the five notebooks in order, saving outputs in place. The first run requires internet access for the weights and the MagicBrush test split. Allow about 45 GB of free space for dependencies, downloads and predictions. The prediction cache alone takes about 29 GiB. A CPU works, although a complete run takes several hours. The device is selected automatically.
+
+Without mise, the equivalent command is
+
+```sh
+uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 --inplace \
+    part_e.ipynb part_d.ipynb part_c.ipynb part_b.ipynb part_a.ipynb
+```
+
+| Notebook | Question | Main output |
+| --- | --- | --- |
+| [Part E](part_e.ipynb) | Can we reproduce CocoGlide and beat a logistic regression on noise residuals? | Official IoU and F1, held-out baseline |
+| [Part D](part_d.ipynb) | How well does this transfer to MagicBrush and survive post-processing? | Robustness curves and bootstrap intervals |
+| [Part C](part_c.ipynb) | Can we trust the heatmaps? | Calibration, AUROC, precision–recall curves and paired failure analysis |
+| [Part B](part_b.ipynb) | Can test-time changes recover the lost overlap? | Validation thresholds and per-photo scores |
+| [Part A](part_a.ipynb) | Which changes help, and for which edits? | Ablations, paired tests and subgroup comparisons |
+
+### Shorter runs
+
+- `mise run test` runs the unit tests. The dataset split test requires the prepared MagicBrush images.
+- `mise run lab` starts JupyterLab.
+- `mise run smoke` runs both new notebooks on two validation and two test photos per dataset. It uses the data and weights from E and D. Its notebooks and tables go to `outputs/part_b/smoke/`. The prediction cache is shared.
+- `mise run improvements` runs B and A in full after E and D. It resumes from any complete cached predictions. For just the statistics, reopen Part A after B has written `per_image.csv`.
+
+## How the comparison works
+
+1. **Keep the same photo pairs.** We reconstruct Part C's 200 pairs per dataset using seed 0 and the same sorted names. Each pair contains an edited image and its authentic source. We use first-turn MagicBrush edits so that earlier changes cannot affect the mask.
+2. **Keep tuning separate.** We remove the evaluation photos from CocoGlide's validation list and draw 84 MagicBrush validation candidates from the remaining first turns. Excluding COCO IDs present in either test set leaves 81 and 82 validation photos respectively.
+3. **Predict and align.** [predict.py](experiments/predict.py) applies the clean, JPEG 75, JPEG 50, half-resolution, blur and noise settings. It predicts the original, mirrored and rescaled views with both checkpoints. It checks that the frozen encoders agree before sharing their output. The two decoders run independently.
+4. **Average before thresholding.** [score.py](experiments/score.py) averages aligned probabilities across views and/or checkpoints. It computes the precision–recall curve for each map on clean validation edits and selects the threshold with the highest pooled pixel F1. It compares that choice with 0.5 on every test condition. The two choices for each of four maps give eight variants. The second checkpoint alone is an extra baseline.
+5. **Compare like with like.** [analysis.py](experiments/analysis.py) pairs results by photo ID and computes the mean over the five distortions within each photo. It uses 10,000 bootstrap draws and 50,000 paired sign flips with seed 0. Holm adjustment covers 14 primary and 44 secondary comparisons in separate families. The notebook explains each family.
+
+A higher IoU means better overlap with the true edit. A higher flagged area on an authentic image means a worse false alarm. Report both when assessing a change in threshold.
+
+### Edit types and sizes
+
+CocoGlide contains GLIDE inpainting only. We use the edited object's category in [the manifest](data/cocoglide/manifest.csv). The [MagicBrush labels](experiments/magicbrush_types.csv) are project annotations made with AI assistance from the 200 first-turn instructions before analysing subgroup performance. They are not official dataset labels. The primary change determines the group.
+
+| Group | Definition |
+| --- | --- |
+| Addition | Introduce an object, person or feature |
+| Removal | Delete an object or feature |
+| Replacement | Substitute one entity for another |
+| Attribute or state | Change appearance, pose, text or state |
+
+We classify the resized ground-truth mask as small (up to 5%), medium (above 5% through 25%) or large (above 25%). Subgroups are descriptive and can be small.
+
+### Results and caches
+
+Parts E, D and C write to `outputs/cocoglide/`, `outputs/magicbrush/` and `outputs/part_c/`. The new notebooks write the following files to `outputs/part_b/`.
+
+| File | Contents |
+| --- | --- |
+| `splits.csv`, `thresholds.csv` | Exact photo IDs, split membership and validation results |
+| `per_image.csv` | 21,600 rows for 400 pairs, six conditions and nine methods |
+| `summary.csv` | Mean IoU, F1 and authentic area, with intervals and paired changes |
+| `tests.csv` | Contrasts, pointwise intervals, raw and Holm-adjusted p-values |
+| `subgroups.csv` | Original and full method by size and edit type |
+| `paired_changes.png` | Changes in IoU and falsely flagged area |
+| `compute.csv` | Device, prediction counts and inference time, excluding cache reads |
+
+Individual predictions are stored as float32 arrays indexed by checkpoint and aligned view. The cache key includes the weights revision and preprocessing version. If you change the inputs, model weights or transformations, change the cache version in `experiments/predict.py` before rerunning. An interrupted write never replaces a completed file. Part A needs only the per-image table.
+
+## Sources
+
+- [Detective SAM paper](https://openreview.net/forum?id=GKJHPHNFIx), [vendored inference code](vendor/README.md) and [model weights](https://huggingface.co/Gertlek/DetectiveSAM). The notebooks pin the downloads. Keep the weights out of Git.
+- [CocoGlide via TruFor](https://github.com/grip-unina/TruFor#cocoglide-dataset). The repository includes the prepared data and metadata. See the [archive README](data/downloads/cocoglide_raw/README.txt) and [image licence records](data/downloads/cocoglide_raw/licenses.json). COCO annotations use CC BY 4.0. The source photos have individual Flickr licences.
+- [MagicBrush](https://huggingface.co/datasets/osunlp/MagicBrush) by Zhang et al. (2023), CC BY 4.0. Part D extracts the six test shards at a pinned revision. Part C evaluates both per-turn and cumulative masks.
