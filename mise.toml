@@ -1,15 +1,31 @@
 [tasks.setup]
-description = "Install the project's dependencies"
-run = "uv sync"
+description = "Install the locked project dependencies"
+run = "uv sync --locked"
 
 [tasks.lab]
 description = "Start JupyterLab"
-run = "uv run jupyter lab"
+run = "uv run --locked jupyter lab"
 
 [tasks.execute]
-description = "Run every notebook top to bottom and save the outputs"
-run = 'uv run jupyter nbconvert --NbConvertApp.recursive_glob=True --to notebook --execute --inplace "**/*.ipynb"'
+description = "Run the portfolio in dependency order and save notebook outputs"
+run = "uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 --inplace part_e.ipynb part_d.ipynb part_c.ipynb part_b.ipynb part_a.ipynb"
+
+[tasks.improvements]
+description = "Run Parts B and A after the data and weights are available"
+run = "uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 --inplace part_b.ipynb part_a.ipynb"
+
+[tasks.smoke]
+description = "Run a small B/A comparison with separate outputs"
+env = { PORTFOLIO_SMOKE = "1" }
+run = """
+mkdir -p outputs/part_b/smoke
+uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 --output-dir=outputs/part_b/smoke part_b.ipynb part_a.ipynb
+"""
+
+[tasks.test]
+description = "Check thresholds, views, splits, metrics and statistics"
+run = "uv run --locked python -m unittest discover -s tests -v"
 
 [tasks.clear]
-description = "Clear the outputs from every notebook"
-run = 'uv run jupyter nbconvert --NbConvertApp.recursive_glob=True --clear-output --inplace "**/*.ipynb"'
+description = "Clear the outputs from the portfolio notebooks"
+run = 'uv run --locked jupyter nbconvert --clear-output --inplace part_e.ipynb part_d.ipynb part_c.ipynb part_b.ipynb part_a.ipynb'
