@@ -1,16 +1,18 @@
-"""Paired bootstrap intervals for Part B."""
+"""Paired bootstrap intervals and randomisation tests for Parts B and A."""
 
 from collections import defaultdict
 from functools import lru_cache
 
 import numpy as np
 
-from experiments.predict import SETTINGS
-from experiments.score import METHODS
+from experiments.predict import DATASETS, OUT, SETTINGS
+from experiments.score import METHODS, write_csv
 
 METRICS = ("iou", "f1", "flagged")
 POOLED = "postprocessed"
+CONDITIONS = (*SETTINGS, POOLED)
 RESAMPLES = 10_000
+PERMUTATIONS = 50_000
 
 
 @lru_cache(maxsize=1)
@@ -28,6 +30,28 @@ def bootstrap(values, draws=RESAMPLES):
     estimates = weights @ values.reshape(n, -1) / n
     bounds = np.quantile(estimates, [0.025, 0.975], axis=0)
     return bounds.reshape((2, *values.shape[1:]))
+
+
+def paired_tests(differences, draws=PERMUTATIONS):
+    """Two-sided paired randomisation tests of the mean difference, one per column."""
+    diff = np.asarray(differences, dtype=float)
+    observed = np.abs(diff.sum(axis=0))
+    rng = np.random.default_rng(0)
+    hits = np.zeros_like(observed, dtype=int)
+    for start in range(0, draws, 1000):
+        batch = min(1000, draws - start)
+        signs = rng.choice([-1.0, 1.0], size=(batch, len(diff)))
+        hits += (np.abs(signs @ diff) >= observed - 1e-12).sum(axis=0)
+    return (hits + 1) / (draws + 1)
+
+
+def holm(p_values):
+    """Adjust a family of p-values for multiple comparisons using Holm's method."""
+    p = np.asarray(p_values)
+    order = np.argsort(p)
+    adjusted = np.empty_like(p, dtype=float)
+    adjusted[order] = np.maximum.accumulate(p[order] * np.arange(len(p), 0, -1)).clip(max=1)
+    return adjusted
 
 
 def paired_data(rows):
@@ -79,3 +103,68 @@ def summary_rows(dataset, setting, scores):
                 )
             )
     return rows
+
+
+def compare_methods(dataset, data):
+    """Primary comparisons use the full method. Secondary tests isolate components."""
+    contrasts, differences = [], []
+
+    def compare(family, setting, method, reference):
+        scores = data[setting]
+        iou = scores[:, :, METRICS.index("iou")]
+        differences.append(iou[:, METHODS.index(method)] - iou[:, METHODS.index(reference)])
+        contrasts.append(
+            {
+                "family": family,
+                "dataset": dataset,
+                "setting": setting,
+                "method": method,
+                "reference": reference,
+                "n": len(scores),
+            }
+        )
+
+    for setting in CONDITIONS:
+        compare("primary", setting, "full", "original")
+    for setting in ("clean", POOLED):
+        for method in METHODS:
+            if method not in ("original", "full"):
+                compare("secondary", setting, method, "original")
+        for reference in ("ensemble+threshold", "tta+threshold", "tta+ensemble", "sota"):
+            compare("secondary", setting, "full", reference)
+
+    matrix = np.column_stack(differences)
+    for row, estimate, p in zip(contrasts, estimates(matrix), paired_tests(matrix)):
+        row.update(**estimate, p=p)
+    return contrasts
+
+
+def subgroup_rows(dataset, rows, names, data):
+    labels = {r["name"]: r for r in rows}
+    for field in ("size", "edit_type"):
+        group = np.array([labels[name][field] for name in names])
+        for label in sorted(set(group)):
+            for setting, scores in data.items():
+                subset = scores[group == label]
+                for row in summary_rows(dataset, setting, subset):
+                    if row["method"] in ("original", "full"):
+                        yield dict(group=field, label=label, **row)
+
+
+def analyse(rows, out=OUT):
+    summary, significance, groups = [], [], []
+    for dataset in DATASETS:
+        subset = [r for r in rows if r["dataset"] == dataset]
+        names, data = paired_data(subset)
+        for setting, scores in data.items():
+            summary.extend(summary_rows(dataset, setting, scores))
+        significance.extend(compare_methods(dataset, data))
+        groups.extend(subgroup_rows(dataset, subset, names, data))
+    for family in ("primary", "secondary"):
+        comparisons = [r for r in significance if r["family"] == family]
+        for row, adjusted in zip(comparisons, holm([r["p"] for r in comparisons])):
+            row["p_holm"] = adjusted
+    write_csv(out / "summary.csv", summary)
+    write_csv(out / "tests.csv", significance)
+    write_csv(out / "subgroups.csv", groups)
+    return summary, significance, groups

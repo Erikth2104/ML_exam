@@ -6,7 +6,7 @@ import numpy as np
 from detectivesam_inference.metrics import compute_f1, compute_iou
 from PIL import Image
 
-from experiments.analysis import paired_data
+from experiments.analysis import bootstrap, holm, paired_data, paired_tests
 from experiments.predict import (
     DATASETS,
     ROOT,
@@ -102,6 +102,15 @@ class StatisticsTests(unittest.TestCase):
             paired_data(rows[1:])
         with self.assertRaises(ValueError):
             paired_data(rows + rows[:1])
+
+    def test_paired_statistics(self):
+        diff = np.column_stack([np.ones(20), np.zeros(20)])
+        np.testing.assert_array_equal(bootstrap(diff, draws=100), [[1, 0], [1, 0]])
+        tests = paired_tests(diff, draws=1000)
+        self.assertEqual(tests[1], 1)
+        self.assertLess(tests[0], 0.01)
+        np.testing.assert_array_equal(tests, paired_tests(-diff, draws=1000))
+        np.testing.assert_allclose(holm([0.03, 0.01, 0.04, 0.8]), [0.09, 0.04, 0.09, 0.8])
 
     @unittest.skipUnless((ROOT / "data/magicbrush/target").is_dir(), "Run Part D to prepare MagicBrush.")
     def test_validation_excludes_all_test_photos(self):
