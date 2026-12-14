@@ -33,8 +33,15 @@ VIEWS = ("identity", "flip", "scale")
 SIZE, INNER = 512, 384
 BORDER = (SIZE - INNER) // 2
 # Change this key if the pinned weights, view geometry, or post-processing changes.
-CACHE = OUT / "maps-v1-a90e147"
-DEVICE = "mps" if torch.backends.mps.is_available() else ("cuda" if torch.cuda.is_available() else "cpu")
+AUTO_DEVICE = "mps" if torch.backends.mps.is_available() else ("cuda" if torch.cuda.is_available() else "cpu")
+DEVICE = os.environ.get("PORTFOLIO_DEVICE", AUTO_DEVICE)
+if DEVICE not in ("cpu", "mps", "cuda"):
+    raise ValueError("PORTFOLIO_DEVICE must be cpu, mps, or cuda")
+if DEVICE == "mps" and not torch.backends.mps.is_available():
+    raise RuntimeError("PORTFOLIO_DEVICE=mps is unavailable")
+if DEVICE == "cuda" and not torch.cuda.is_available():
+    raise RuntimeError("PORTFOLIO_DEVICE=cuda is unavailable")
+CACHE = OUT / f"maps-v1-a90e147-{DEVICE}"
 
 
 @dataclass(frozen=True)

@@ -89,6 +89,12 @@ The files below are a snapshot of the full run reported above. Parts B and A wri
 
 Individual predictions are stored as float32 arrays indexed by checkpoint and aligned view. The cache key includes the weights revision and preprocessing version. If you change the inputs, model weights or transformations, change the cache version in [predict.py](experiments/predict.py) before rerunning. An interrupted write never replaces a completed file. Part A needs only the per-image table.
 
+Part B selects a device automatically by default. To use the CPU backend used for the tracked Part B snapshot, run `PORTFOLIO_DEVICE=cpu mise run improvements` after preparing Parts E and D. `mps` (Apple Silicon GPU) or `cuda` can be selected instead when available. This override applies to Part B only; Parts E, D and C select their devices separately.
+
+A small fresh comparison found a device-dependent difference for one noise-processed CocoGlide image (`airplane_208901`): fixed-0.5 TTA+ensemble IoU was 0.5147 on CPU and 0.7266 on MPS. Repeated predictions on each device matched their respective earlier maps. This is one case, not an estimate of aggregate impact; a fixed seed does not guarantee identical results across backends.
+
+Part B cache directories include the device, so CPU, MPS and CUDA maps are not mixed. The old unsuffixed cache is left untouched and is not reused automatically; a new cache requires additional time and space. The device suffix does not fingerprint the whole environment: use a fresh cache when hardware, software, inputs, weights or transforms change.
+
 ## Sources
 
 - [Detective SAM paper](https://openreview.net/forum?id=GKJHPHNFIx), [vendored inference code](vendor/README.md) and [model weights](https://huggingface.co/Gertlek/DetectiveSAM). The notebooks pin the downloads. Keep the weights out of Git.
