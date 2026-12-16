@@ -1,6 +1,6 @@
 # Detective SAM under ordinary post-processing
 
-NTNU IDATG2208 portfolio, project 10. We reproduce the two released Detective SAM checkpoints, investigate what happens when a photo is shared, and test whether combining predictions helps recover an edited region.
+NTNU IDATG2208 portfolio, project 10. We reproduce the two released Detective SAM checkpoints, evaluate their robustness to common image post-processing operations, and test whether test-time augmentation, ensembling and threshold tuning improve forgery localisation.
 
 ## Main results
 
