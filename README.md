@@ -4,7 +4,9 @@ NTNU IDATG2208 portfolio, project 10. We reproduce the two released Detective SA
 
 ## Main results
 
-We evaluated the same 200 photo pairs per dataset under five post-processing conditions. The full method averages both checkpoints over three views and applies a threshold chosen on separate validation images.
+We reproduced both checkpoints on 512 CocoGlide images and 1,053 MagicBrush test edits. Part D evaluates robustness on 100 randomly sampled images per dataset.
+
+The controlled failure analysis in Part C and the subsequent experiments in Parts B and A use 200 matched photo pairs per dataset under five post-processing conditions. Each pair consists of an edited image and its authentic source. The full method averages both checkpoints over three views and applies a threshold chosen on separate validation images.
 
 | Dataset | Original IoU | Full IoU | Paired gain (95% CI) | Authentic area flagged, original → full |
 | --- | ---: | ---: | ---: | ---: |
@@ -15,7 +17,7 @@ Threshold tuning contributed the most to the gain. Large edits benefited most. C
 
 ![The full method improves mean IoU on both datasets but flags more of each authentic photo on average.](results/paired_changes.png)
 
-The figure shows the full method minus the original checkpoint. Bars show paired 95% bootstrap confidence intervals. Positive values mean better overlap on the left and more false alarms on the right, measured in percentage points (pp). See the [results table](results/summary.csv) for the exact values.
+The figure shows the full method minus the original checkpoint. Bars show paired 95% bootstrap confidence intervals. Positive values indicate better localisation on edited images (left) and a larger falsely flagged area on authentic images (right). The latter is measured in percentage points (pp). See the [results table](results/summary.csv) for the exact values.
 
 ## Run the portfolio
 
