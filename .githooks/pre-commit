@@ -1,0 +1,31 @@
+#!/bin/sh
+set -eu
+
+if git diff --cached --quiet --diff-filter=AM -- README.md; then
+    exit 0
+fi
+
+if ! command -v oxfmt >/dev/null 2>&1; then
+    echo 'README.md is staged but Oxfmt is missing. Install it with mise use -g oxfmt.' >&2
+    exit 1
+fi
+
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+
+# Format the index, not the working copy, so partially staged edits stay separate.
+git show :README.md > "$tmp/staged"
+oxfmt --stdin-filepath=README.md < "$tmp/staged" > "$tmp/formatted"
+if cmp -s "$tmp/staged" "$tmp/formatted"; then
+    exit 0
+fi
+
+mode=$(git ls-files --stage -- README.md | cut -d ' ' -f 1)
+blob=$(git hash-object -w "$tmp/formatted")
+git update-index --cacheinfo "$mode,$blob,README.md"
+
+if [ ! -L README.md ] && cmp -s README.md "$tmp/staged"; then
+    cp "$tmp/formatted" README.md
+else
+    echo 'Formatted the staged README.md only. Your working copy has unstaged changes.' >&2
+fi
