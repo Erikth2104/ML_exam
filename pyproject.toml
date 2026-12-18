@@ -9,25 +9,39 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
+    "dataset",
+    "detective-sam",
     "detectivesam-inference",
-    "huggingface-hub>=2.5.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "opencv-python-headless>=5.1.0.95",
-    "pyarrow>=26.0.1",
-    "scikit-learn>=1.9.1",
+    "pillow>=13.0.0",
+    "sam2>=1.1.0",
+    "scikit-learn>=1.10.0",
+    "torch>=2.5.1",
+    "torchvision>=0.20.1",
 ]
 
 [dependency-groups]
 dev = [
     "ipywidgets>=8.1.9",
-    "jupyterlab>=4.6.6",
+    "jupyterlab>=4.7.0",
+    "ruff==0.17.8",
+    "ty==1.5.0",
 ]
+
+[tool.uv]
+# SAM2Transforms uses torch.jit.script, removed in PyTorch 2.16.
+constraint-dependencies = ["torch<2.16"]
 
 [tool.uv.workspace]
 members = [
+    "dataset",
+    "detective_sam",
     "vendor/DetectiveSAM",
 ]
 
 [tool.uv.sources]
+dataset = { workspace = true }
+detective-sam = { workspace = true }
 detectivesam-inference = { workspace = true, editable = true }

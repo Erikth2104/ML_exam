@@ -10,8 +10,8 @@ class DeviceTests(unittest.TestCase):
     def probe(self, device):
         env = dict(os.environ, PORTFOLIO_DEVICE=device)
         return subprocess.run(
-            [sys.executable, "-c", "from experiments.predict import DEVICE, CACHE; print(DEVICE, CACHE.name)"],
-            env=env, capture_output=True, text=True,
+            [sys.executable, "-c", "from detective_sam.predict import DEVICE, CACHE; print(DEVICE, CACHE.name)"],
+            env=env, capture_output=True, text=True, check=False,
         )
 
     def test_cpu_override_and_cache(self):

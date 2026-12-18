@@ -1,0 +1,13 @@
+[project]
+name = "dataset"
+version = "0.1.0"
+description = "CocoGlide and MagicBrush preparation and annotations"
+requires-python = ">=3.15"
+dependencies = [
+    "huggingface-hub>=2.8.0",
+    "pyarrow>=26.0.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"

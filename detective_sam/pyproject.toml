@@ -1,0 +1,26 @@
+[project]
+name = "detective-sam"
+version = "0.1.0"
+description = "Detective SAM inference, evaluation and paired experiments"
+requires-python = ">=3.15"
+dependencies = [
+    "dataset",
+    "detectivesam-inference",
+    "huggingface-hub>=2.8.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "sam2>=1.1.0",
+    # SAM2Transforms uses torch.jit.script, removed in PyTorch 2.16.
+    "torch>=2.5.1,<2.16",
+    "torchvision>=0.20.1",
+]
+
+[tool.uv.sources]
+dataset = { workspace = true }
+detectivesam-inference = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"

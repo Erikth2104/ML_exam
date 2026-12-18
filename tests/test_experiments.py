@@ -3,11 +3,8 @@
 import unittest
 
 import numpy as np
-from detectivesam_inference.metrics import compute_f1, compute_iou
-from PIL import Image
-
-from experiments.analysis import bootstrap, holm, paired_data, paired_tests
-from experiments.predict import (
+from detective_sam.analysis import bootstrap, holm, paired_data, paired_tests
+from detective_sam.predict import (
     DATASETS,
     ROOT,
     SETTINGS,
@@ -18,7 +15,7 @@ from experiments.predict import (
     splits,
     transform,
 )
-from experiments.score import (
+from detective_sam.score import (
     GRID,
     METHODS,
     average_maps,
@@ -30,6 +27,8 @@ from experiments.score import (
     size_group,
     tune,
 )
+from detectivesam_inference.metrics import compute_f1, compute_iou
+from PIL import Image
 
 
 class ImageTests(unittest.TestCase):

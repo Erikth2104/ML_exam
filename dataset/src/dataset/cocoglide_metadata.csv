@@ -1,0 +1,513 @@
+name,detail,edit_type,mask_fraction,size_bin,split
+airplane_139871,airplane,vehicle,0.2480621337890625,medium,test
+airplane_208901,airplane,vehicle,0.038909912109375,small,test
+airplane_323709,airplane,vehicle,0.1616058349609375,medium,test
+airplane_383621,airplane,vehicle,0.0770263671875,medium,test
+airplane_44652,airplane,vehicle,0.0417938232421875,small,val
+airplane_452122,airplane,vehicle,0.1358642578125,medium,val
+airplane_525322,airplane,vehicle,0.113250732421875,medium,test
+airplane_545407,airplane,vehicle,0.048736572265625,small,test
+airplane_553094,airplane,vehicle,0.1666717529296875,medium,test
+airplane_567432,airplane,vehicle,0.051971435546875,medium,test
+apple_424721,apple,food,0.0655517578125,medium,test
+apple_562059,apple,food,0.1450042724609375,medium,test
+backpack_32610,backpack,accessory,0.23590087890625,medium,test
+banana_161820,banana,food,0.7010040283203125,large,val
+banana_28809,banana,food,0.40374755859375,large,test
+banana_312406,banana,food,0.0864105224609375,medium,test
+banana_346707,banana,food,0.2114105224609375,medium,test
+banana_348708,banana,food,0.2392425537109375,medium,test
+banana_407574,banana,food,0.3850250244140625,large,val
+banana_548506,banana,food,0.2992401123046875,large,test
+banana_575500,banana,food,0.1118011474609375,medium,test
+banana_581781,banana,food,0.428802490234375,large,test
+banana_78959,banana,food,0.071746826171875,medium,test
+baseball_bat_292330,baseball bat,sports,0.01971435546875,small,test
+baseball_bat_57232,baseball bat,sports,0.3008880615234375,large,test
+baseball_glove_27932,baseball glove,sports,0.142669677734375,medium,test
+bear_132622,bear,animal,0.753997802734375,large,test
+bear_194216,bear,animal,0.027496337890625,small,test
+bear_20247,bear,animal,0.1683197021484375,medium,test
+bear_203546,bear,animal,0.2733306884765625,large,test
+bear_285,bear,animal,0.782501220703125,large,test
+bear_308753,bear,animal,0.0216522216796875,small,test
+bear_318080,bear,animal,0.339996337890625,large,val
+bear_414261,bear,animal,0.4145050048828125,large,test
+bear_96960,bear,animal,0.2719879150390625,large,test
+bed_366199,bed,furniture,0.3952789306640625,large,test
+bed_384651,bed,furniture,0.15850830078125,medium,test
+bed_39956,bed,furniture,0.1275482177734375,medium,test
+bed_435299,bed,furniture,0.4197998046875,large,test
+bench_577182,bench,outdoor,0.4858856201171875,large,test
+bicycle_101762,bicycle,vehicle,0.5362091064453125,large,test
+bicycle_196843,bicycle,vehicle,0.0490875244140625,small,test
+bicycle_224051,bicycle,vehicle,0.1402587890625,medium,val
+bicycle_242287,bicycle,vehicle,0.146636962890625,medium,val
+bicycle_36844,bicycle,vehicle,0.03472900390625,small,test
+bicycle_426166,bicycle,vehicle,0.057220458984375,medium,test
+bird_147498,bird,animal,0.350250244140625,large,test
+bird_186938,bird,animal,0.2540130615234375,large,val
+bird_229997,bird,animal,0.095062255859375,medium,test
+bird_402519,bird,animal,0.06256103515625,medium,test
+bird_404568,bird,animal,0.1264190673828125,medium,test
+bird_489046,bird,animal,0.0316925048828125,small,val
+bird_544811,bird,animal,0.0252685546875,small,test
+bird_572517,bird,animal,0.133758544921875,medium,test
+boat_133233,boat,vehicle,0.121734619140625,medium,test
+boat_133645,boat,vehicle,0.075439453125,medium,val
+boat_156372,boat,vehicle,0.348907470703125,large,test
+boat_209972,boat,vehicle,0.0451812744140625,small,test
+boat_228436,boat,vehicle,0.1096649169921875,medium,test
+boat_267940,boat,vehicle,0.07879638671875,medium,val
+boat_311518,boat,vehicle,0.072998046875,medium,test
+boat_328286,boat,vehicle,0.111175537109375,medium,val
+boat_451090,boat,vehicle,0.1385955810546875,medium,val
+boat_491725,boat,vehicle,0.089447021484375,medium,val
+boat_531495,boat,vehicle,0.0327606201171875,small,test
+boat_543300,boat,vehicle,0.2389678955078125,medium,test
+boat_561335,boat,vehicle,0.1535797119140625,medium,val
+bottle_375078,bottle,kitchen,0.068450927734375,medium,test
+bowl_209142,bowl,kitchen,0.9976959228515625,large,test
+bowl_2149,bowl,kitchen,0.7581329345703125,large,test
+broccoli_104612,broccoli,food,0.3118438720703125,large,test
+broccoli_132116,broccoli,food,0.1824188232421875,medium,test
+broccoli_231822,broccoli,food,0.0271453857421875,small,val
+broccoli_255912,broccoli,food,0.060394287109375,medium,test
+broccoli_34205,broccoli,food,0.0984039306640625,medium,test
+broccoli_3501,broccoli,food,0.083099365234375,medium,test
+broccoli_350388,broccoli,food,0.1222076416015625,medium,val
+broccoli_356498,broccoli,food,0.1207122802734375,medium,test
+broccoli_3845,broccoli,food,0.0415191650390625,small,test
+broccoli_389381,broccoli,food,0.032135009765625,small,val
+broccoli_50331,broccoli,food,0.062042236328125,medium,test
+broccoli_516871,broccoli,food,0.1183319091796875,medium,test
+broccoli_549167,broccoli,food,0.085205078125,medium,test
+broccoli_562197,broccoli,food,0.1644744873046875,medium,val
+broccoli_579091,broccoli,food,0.3601226806640625,large,val
+bus_15440,bus,vehicle,0.0370635986328125,small,val
+bus_15517,bus,vehicle,0.1201171875,medium,test
+bus_201934,bus,vehicle,0.2817840576171875,large,test
+bus_311909,bus,vehicle,0.62982177734375,large,test
+bus_405205,bus,vehicle,0.6847991943359375,large,test
+bus_423519,bus,vehicle,0.48895263671875,large,test
+bus_452321,bus,vehicle,0.279571533203125,large,val
+bus_95843,bus,vehicle,0.5792999267578125,large,test
+cake_13597,cake,food,0.4433441162109375,large,test
+cake_216636,cake,food,0.4864044189453125,large,test
+cake_344795,cake,food,0.138458251953125,medium,test
+cake_470121,cake,food,0.1677398681640625,medium,val
+cake_485130,cake,food,0.671539306640625,large,val
+cake_493334,cake,food,0.815277099609375,large,test
+cake_85195,cake,food,0.1216278076171875,medium,val
+car_10363,car,vehicle,0.53631591796875,large,val
+car_141597,car,vehicle,0.07196044921875,medium,test
+car_172330,car,vehicle,0.5646209716796875,large,test
+car_225532,car,vehicle,0.046417236328125,small,val
+carrot_157390,carrot,food,0.354766845703125,large,test
+carrot_530052,carrot,food,0.4921417236328125,large,test
+cat_402473,cat,animal,0.4375457763671875,large,val
+cat_411665,cat,animal,0.447662353515625,large,test
+cat_416330,cat,animal,0.5850677490234375,large,test
+cat_545826,cat,animal,0.404144287109375,large,test
+cat_63552,cat,animal,0.51495361328125,large,test
+cell_phone_180798,cell phone,electronic,0.1815185546875,medium,test
+cell_phone_228981,cell phone,electronic,0.2143707275390625,medium,test
+cell_phone_288391,cell phone,electronic,0.178314208984375,medium,test
+cell_phone_446207,cell phone,electronic,0.2832794189453125,large,test
+cell_phone_561366,cell phone,electronic,0.0790252685546875,medium,test
+chair_174231,chair,furniture,0.1291351318359375,medium,val
+chair_213224,chair,furniture,0.0367279052734375,small,test
+chair_274687,chair,furniture,0.075897216796875,medium,test
+chair_428280,chair,furniture,0.1447601318359375,medium,test
+chair_540928,chair,furniture,0.68048095703125,large,test
+clock_111179,clock,indoor,0.021331787109375,small,test
+clock_140929,clock,indoor,0.406219482421875,large,test
+clock_164363,clock,indoor,0.56353759765625,large,test
+clock_267351,clock,indoor,0.0363006591796875,small,val
+clock_344614,clock,indoor,0.0641937255859375,medium,test
+clock_392228,clock,indoor,0.0425567626953125,small,val
+clock_418961,clock,indoor,0.0839691162109375,medium,test
+couch_47769,couch,furniture,0.0770416259765625,medium,test
+couch_570456,couch,furniture,0.0443878173828125,small,test
+cow_133778,cow,animal,0.458709716796875,large,val
+cow_14888,cow,animal,0.446533203125,large,test
+cow_222863,cow,animal,0.3697052001953125,large,test
+cow_233567,cow,animal,0.1497344970703125,medium,test
+cow_244411,cow,animal,0.1516571044921875,medium,val
+cow_267434,cow,animal,0.2431640625,medium,test
+cow_314034,cow,animal,0.0889892578125,medium,test
+cow_347664,cow,animal,0.0201568603515625,small,val
+cow_402992,cow,animal,0.4740142822265625,large,test
+cow_416837,cow,animal,0.0257568359375,small,test
+cow_512648,cow,animal,0.050750732421875,medium,test
+cow_518213,cow,animal,0.264739990234375,large,val
+dining_table_100582,dining table,furniture,0.968658447265625,large,test
+dining_table_114871,dining table,furniture,0.97320556640625,large,test
+dining_table_182417,dining table,furniture,0.7547454833984375,large,test
+dining_table_340175,dining table,furniture,0.0356292724609375,small,val
+dog_261161,dog,animal,0.30096435546875,large,val
+dog_355905,dog,animal,0.2515869140625,large,test
+dog_361571,dog,animal,0.5113983154296875,large,test
+dog_392818,dog,animal,0.6927337646484375,large,test
+dog_486479,dog,animal,0.1606597900390625,medium,test
+dog_532575,dog,animal,0.3724517822265625,large,test
+dog_546829,dog,animal,0.0482177734375,small,val
+donut_109798,donut,food,0.4960174560546875,large,test
+donut_148957,donut,food,0.651519775390625,large,test
+donut_192904,donut,food,0.0356292724609375,small,val
+donut_238866,donut,food,0.3382415771484375,large,val
+donut_25986,donut,food,0.0275726318359375,small,val
+donut_310200,donut,food,0.41302490234375,large,val
+donut_322211,donut,food,0.5859527587890625,large,test
+donut_328117,donut,food,0.2056884765625,medium,test
+donut_349152,donut,food,0.2087554931640625,medium,test
+donut_377814,donut,food,0.7826690673828125,large,val
+donut_405432,donut,food,0.084716796875,medium,test
+donut_451150,donut,food,0.720245361328125,large,test
+elephant_110638,elephant,animal,0.6104583740234375,large,test
+elephant_166563,elephant,animal,0.2946014404296875,large,test
+elephant_167128,elephant,animal,0.7029876708984375,large,test
+elephant_245915,elephant,animal,0.169036865234375,medium,test
+elephant_259625,elephant,animal,0.1005096435546875,medium,val
+elephant_263860,elephant,animal,0.533416748046875,large,test
+elephant_268375,elephant,animal,0.3695831298828125,large,val
+elephant_270402,elephant,animal,0.2859039306640625,large,test
+elephant_330790,elephant,animal,0.50445556640625,large,test
+elephant_433374,elephant,animal,0.1573944091796875,medium,test
+elephant_474170,elephant,animal,0.0378570556640625,small,val
+elephant_475779,elephant,animal,0.3861236572265625,large,test
+elephant_493284,elephant,animal,0.7253265380859375,large,val
+elephant_535156,elephant,animal,0.4033966064453125,large,test
+elephant_556765,elephant,animal,0.2925872802734375,large,test
+elephant_57027,elephant,animal,0.744903564453125,large,test
+elephant_83113,elephant,animal,0.0921630859375,medium,val
+fire_hydrant_138550,fire hydrant,outdoor,0.077484130859375,medium,test
+fire_hydrant_171050,fire hydrant,outdoor,0.2128448486328125,medium,test
+fire_hydrant_244019,fire hydrant,outdoor,0.0680694580078125,medium,val
+fire_hydrant_255718,fire hydrant,outdoor,0.41265869140625,large,test
+fire_hydrant_26926,fire hydrant,outdoor,0.388671875,large,test
+fire_hydrant_293071,fire hydrant,outdoor,0.07476806640625,medium,val
+fire_hydrant_293474,fire hydrant,outdoor,0.0478363037109375,small,val
+fire_hydrant_338191,fire hydrant,outdoor,0.29400634765625,large,test
+fire_hydrant_377575,fire hydrant,outdoor,0.077728271484375,medium,test
+fire_hydrant_384616,fire hydrant,outdoor,0.0608367919921875,medium,val
+fire_hydrant_390301,fire hydrant,outdoor,0.083953857421875,medium,test
+fire_hydrant_499768,fire hydrant,outdoor,0.070037841796875,medium,test
+fire_hydrant_580757,fire hydrant,outdoor,0.2023468017578125,medium,test
+fire_hydrant_79034,fire hydrant,outdoor,0.0787811279296875,medium,test
+fork_105014,fork,kitchen,0.0250701904296875,small,test
+fork_210030,fork,kitchen,0.033416748046875,small,test
+fork_485972,fork,kitchen,0.024932861328125,small,test
+fork_559707,fork,kitchen,0.030548095703125,small,test
+fork_75393,fork,kitchen,0.14288330078125,medium,val
+fork_8277,fork,kitchen,0.030426025390625,small,val
+frisbee_139883,frisbee,sports,0.0670318603515625,medium,val
+frisbee_221693,frisbee,sports,0.040130615234375,small,test
+giraffe_134689,giraffe,animal,0.2391357421875,medium,test
+giraffe_17031,giraffe,animal,0.27642822265625,large,test
+giraffe_211069,giraffe,animal,0.060821533203125,medium,val
+giraffe_217614,giraffe,animal,0.025238037109375,small,test
+giraffe_284296,giraffe,animal,0.093994140625,medium,test
+giraffe_285788,giraffe,animal,0.0272979736328125,small,test
+giraffe_286849,giraffe,animal,0.2487945556640625,medium,val
+giraffe_288882,giraffe,animal,0.503662109375,large,test
+giraffe_296969,giraffe,animal,0.2248382568359375,medium,test
+giraffe_393282,giraffe,animal,0.0420379638671875,small,test
+giraffe_417876,giraffe,animal,0.0714263916015625,medium,val
+giraffe_420472,giraffe,animal,0.1793365478515625,medium,val
+giraffe_460379,giraffe,animal,0.0697174072265625,medium,val
+giraffe_480842,giraffe,animal,0.1500396728515625,medium,test
+giraffe_486046,giraffe,animal,0.3555450439453125,large,test
+handbag_23023,handbag,accessory,0.0627593994140625,medium,val
+horse_17178,horse,animal,0.04193115234375,small,test
+horse_226883,horse,animal,0.024444580078125,small,test
+horse_269932,horse,animal,0.0710296630859375,medium,test
+horse_335450,horse,animal,0.280853271484375,large,test
+horse_380203,horse,animal,0.370208740234375,large,test
+horse_382088,horse,animal,0.327972412109375,large,test
+horse_384513,horse,animal,0.0323944091796875,small,test
+horse_49269,horse,animal,0.33380126953125,large,val
+horse_508639,horse,animal,0.0732421875,medium,test
+horse_51309,horse,animal,0.360748291015625,large,test
+horse_529105,horse,animal,0.1312103271484375,medium,val
+horse_88265,horse,animal,0.060211181640625,medium,val
+hot_dog_226130,hot dog,food,0.657073974609375,large,test
+hot_dog_251119,hot dog,food,0.3182830810546875,large,test
+hot_dog_283113,hot dog,food,0.5370025634765625,large,test
+hot_dog_293858,hot dog,food,0.255859375,large,val
+hot_dog_29675,hot dog,food,0.5254364013671875,large,test
+hot_dog_319617,hot dog,food,0.1580657958984375,medium,val
+hot_dog_393014,hot dog,food,0.141632080078125,medium,test
+hot_dog_438226,hot dog,food,0.2555084228515625,large,test
+hot_dog_452084,hot dog,food,0.0265655517578125,small,val
+keyboard_1675,keyboard,electronic,0.185211181640625,medium,val
+keyboard_416256,keyboard,electronic,0.1235198974609375,medium,val
+kite_450439,kite,sports,0.1636810302734375,medium,test
+kite_85665,kite,sports,0.0569000244140625,medium,test
+kite_85911,kite,sports,0.1094818115234375,medium,test
+knife_143998,knife,kitchen,0.061920166015625,medium,val
+knife_153632,knife,kitchen,0.0293426513671875,small,test
+knife_189451,knife,kitchen,0.0377044677734375,small,val
+knife_2592,knife,kitchen,0.106048583984375,medium,test
+knife_277051,knife,kitchen,0.0575103759765625,medium,test
+laptop_11813,laptop,electronic,0.0223236083984375,small,test
+laptop_222299,laptop,electronic,0.0484619140625,small,test
+laptop_343076,laptop,electronic,0.12286376953125,medium,test
+laptop_433192,laptop,electronic,0.0433349609375,small,val
+laptop_60449,laptop,electronic,0.0684814453125,medium,test
+laptop_80949,laptop,electronic,0.5489654541015625,large,val
+microwave_127182,microwave,appliance,0.045654296875,small,test
+microwave_269866,microwave,appliance,0.611114501953125,large,test
+microwave_313130,microwave,appliance,0.0483856201171875,small,test
+microwave_365766,microwave,appliance,0.031463623046875,small,test
+microwave_426253,microwave,appliance,0.6841888427734375,large,val
+microwave_571313,microwave,appliance,0.0430145263671875,small,test
+microwave_577584,microwave,appliance,0.1909027099609375,medium,test
+motorcycle_153217,motorcycle,vehicle,0.5120697021484375,large,val
+motorcycle_276284,motorcycle,vehicle,0.161651611328125,medium,test
+motorcycle_279887,motorcycle,vehicle,0.424896240234375,large,val
+motorcycle_408830,motorcycle,vehicle,0.6897430419921875,large,test
+motorcycle_410878,motorcycle,vehicle,0.3369293212890625,large,test
+motorcycle_456394,motorcycle,vehicle,0.363006591796875,large,test
+motorcycle_48924,motorcycle,vehicle,0.1325225830078125,medium,val
+motorcycle_524108,motorcycle,vehicle,0.9075775146484375,large,val
+motorcycle_572956,motorcycle,vehicle,0.78289794921875,large,val
+motorcycle_70774,motorcycle,vehicle,0.2282867431640625,medium,test
+mouse_15497,mouse,electronic,0.035888671875,small,test
+mouse_248314,mouse,electronic,0.0261993408203125,small,test
+mouse_409630,mouse,electronic,0.0401458740234375,small,val
+mouse_68765,mouse,electronic,0.03326416015625,small,val
+orange_104669,orange,food,0.0206146240234375,small,val
+orange_128598,orange,food,0.554168701171875,large,test
+orange_136772,orange,food,0.2093963623046875,medium,val
+orange_148707,orange,food,0.027374267578125,small,test
+orange_189078,orange,food,0.163177490234375,medium,test
+orange_231527,orange,food,0.2646636962890625,large,test
+orange_248980,orange,food,0.03936767578125,small,val
+orange_318114,orange,food,0.03912353515625,small,val
+orange_369370,orange,food,0.04901123046875,small,test
+orange_386210,orange,food,0.0765228271484375,medium,test
+orange_406570,orange,food,0.09002685546875,medium,val
+orange_50896,orange,food,0.3543701171875,large,test
+orange_509131,orange,food,0.0714263916015625,medium,test
+orange_567898,orange,food,0.076446533203125,medium,test
+oven_138856,oven,appliance,0.7905426025390625,large,val
+oven_283717,oven,appliance,0.3256072998046875,large,test
+oven_393838,oven,appliance,0.9758148193359375,large,test
+oven_455267,oven,appliance,0.8119049072265625,large,val
+parking_meter_328683,parking meter,outdoor,0.0684051513671875,medium,test
+parking_meter_333956,parking meter,outdoor,0.291290283203125,large,test
+parking_meter_36861,parking meter,outdoor,0.06787109375,medium,val
+parking_meter_369751,parking meter,outdoor,0.09979248046875,medium,test
+parking_meter_430871,parking meter,outdoor,0.1206512451171875,medium,test
+parking_meter_458702,parking meter,outdoor,0.06243896484375,medium,test
+parking_meter_51961,parking meter,outdoor,0.045989990234375,small,test
+parking_meter_53994,parking meter,outdoor,0.26458740234375,large,test
+parking_meter_542625,parking meter,outdoor,0.03533935546875,small,test
+parking_meter_64495,parking meter,outdoor,0.1045074462890625,medium,test
+pizza_194746,pizza,food,0.045745849609375,small,val
+pizza_232489,pizza,food,0.483184814453125,large,test
+pizza_24144,pizza,food,0.716278076171875,large,test
+pizza_337498,pizza,food,0.462890625,large,test
+pizza_351331,pizza,food,0.585662841796875,large,test
+pizza_369757,pizza,food,0.1403656005859375,medium,test
+pizza_402433,pizza,food,0.17095947265625,medium,test
+pizza_43581,pizza,food,0.2973785400390625,large,test
+pizza_451693,pizza,food,0.5169830322265625,large,val
+pizza_476787,pizza,food,0.1316375732421875,medium,test
+pizza_520871,pizza,food,0.43194580078125,large,test
+pizza_532129,pizza,food,0.7282867431640625,large,test
+potted_plant_279145,potted plant,furniture,0.292694091796875,large,test
+potted_plant_372260,potted plant,furniture,0.09149169921875,medium,val
+potted_plant_415238,potted plant,furniture,0.1488494873046875,medium,val
+refrigerator_156278,refrigerator,appliance,0.0393218994140625,small,test
+refrigerator_168593,refrigerator,appliance,0.453765869140625,large,test
+refrigerator_194724,refrigerator,appliance,0.146575927734375,medium,test
+refrigerator_243344,refrigerator,appliance,0.32171630859375,large,test
+refrigerator_435880,refrigerator,appliance,0.176788330078125,medium,val
+refrigerator_446522,refrigerator,appliance,0.22509765625,medium,val
+refrigerator_488075,refrigerator,appliance,0.02105712890625,small,test
+refrigerator_537672,refrigerator,appliance,0.67462158203125,large,test
+refrigerator_73326,refrigerator,appliance,0.8406829833984375,large,val
+remote_430286,remote,electronic,0.127838134765625,medium,val
+remote_99428,remote,electronic,0.289398193359375,large,test
+sandwich_120853,sandwich,food,0.4477996826171875,large,val
+sandwich_170595,sandwich,food,0.120086669921875,medium,val
+sandwich_173091,sandwich,food,0.139678955078125,medium,test
+sandwich_183965,sandwich,food,0.054046630859375,medium,test
+sandwich_191580,sandwich,food,0.078643798828125,medium,val
+sandwich_287959,sandwich,food,0.5243682861328125,large,test
+sandwich_293044,sandwich,food,0.3031158447265625,large,val
+sandwich_322574,sandwich,food,0.0907135009765625,medium,test
+sandwich_369771,sandwich,food,0.0764007568359375,medium,val
+sandwich_434297,sandwich,food,0.2484588623046875,medium,val
+sandwich_91779,sandwich,food,0.201690673828125,medium,test
+scissors_324715,scissors,indoor,0.0294189453125,small,val
+scissors_348012,scissors,indoor,0.261199951171875,large,val
+scissors_357501,scissors,indoor,0.2124481201171875,medium,val
+scissors_546826,scissors,indoor,0.142578125,medium,test
+scissors_550322,scissors,indoor,0.10986328125,medium,val
+sheep_154947,sheep,animal,0.0363616943359375,small,val
+sheep_198960,sheep,animal,0.2182769775390625,medium,test
+sheep_225184,sheep,animal,0.0290069580078125,small,test
+sheep_22589,sheep,animal,0.3739776611328125,large,test
+sheep_269196,sheep,animal,0.5381011962890625,large,test
+sheep_290592,sheep,animal,0.370574951171875,large,test
+sheep_295231,sheep,animal,0.69451904296875,large,test
+sheep_340272,sheep,animal,0.0501556396484375,medium,test
+sheep_364322,sheep,animal,0.7768707275390625,large,test
+sheep_44699,sheep,animal,0.071380615234375,medium,test
+sheep_528524,sheep,animal,0.0858306884765625,medium,test
+sheep_552612,sheep,animal,0.0591888427734375,medium,test
+sink_223789,sink,appliance,0.2938079833984375,large,test
+sink_30213,sink,appliance,0.021514892578125,small,test
+sink_47121,sink,appliance,0.387298583984375,large,test
+skateboard_300842,skateboard,sports,0.175872802734375,medium,test
+skateboard_544052,skateboard,sports,0.06744384765625,medium,test
+snowboard_304817,snowboard,sports,0.1692352294921875,medium,val
+spoon_116362,spoon,kitchen,0.0773162841796875,medium,test
+spoon_129113,spoon,kitchen,0.126556396484375,medium,test
+spoon_335427,spoon,kitchen,0.02294921875,small,test
+spoon_465430,spoon,kitchen,0.03631591796875,small,test
+spoon_91654,spoon,kitchen,0.0650634765625,medium,val
+stop_sign_104198,stop sign,outdoor,0.1800689697265625,medium,test
+stop_sign_126592,stop sign,outdoor,0.0796661376953125,medium,test
+stop_sign_172856,stop sign,outdoor,0.0929107666015625,medium,val
+stop_sign_196754,stop sign,outdoor,0.0394287109375,small,val
+stop_sign_214200,stop sign,outdoor,0.2461700439453125,medium,val
+stop_sign_222094,stop sign,outdoor,0.021087646484375,small,val
+stop_sign_252332,stop sign,outdoor,0.7101898193359375,large,test
+stop_sign_283038,stop sign,outdoor,0.550048828125,large,test
+stop_sign_579893,stop sign,outdoor,0.07708740234375,medium,test
+stop_sign_79408,stop sign,outdoor,0.5657958984375,large,test
+stop_sign_95899,stop sign,outdoor,0.1761322021484375,medium,test
+suitcase_125952,suitcase,accessory,0.318115234375,large,val
+suitcase_180296,suitcase,accessory,0.5514678955078125,large,test
+suitcase_294855,suitcase,accessory,0.193145751953125,medium,val
+suitcase_304545,suitcase,accessory,0.99249267578125,large,val
+suitcase_359855,suitcase,accessory,0.3268280029296875,large,val
+suitcase_370478,suitcase,accessory,0.0955810546875,medium,test
+suitcase_389315,suitcase,accessory,0.799102783203125,large,val
+suitcase_432468,suitcase,accessory,0.603118896484375,large,val
+suitcase_443303,suitcase,accessory,0.4630889892578125,large,test
+suitcase_453860,suitcase,accessory,0.553192138671875,large,test
+suitcase_475678,suitcase,accessory,0.7694244384765625,large,val
+suitcase_485424,suitcase,accessory,0.054718017578125,medium,val
+suitcase_534664,suitcase,accessory,0.8848114013671875,large,test
+suitcase_81061,suitcase,accessory,0.0640106201171875,medium,test
+suitcase_84650,suitcase,accessory,0.364227294921875,large,val
+surfboard_107554,surfboard,sports,0.0558013916015625,medium,test
+surfboard_164115,surfboard,sports,0.092987060546875,medium,test
+surfboard_355677,surfboard,sports,0.03662109375,small,test
+surfboard_377882,surfboard,sports,0.0489654541015625,small,val
+surfboard_92177,surfboard,sports,0.0214080810546875,small,test
+teddy_bear_125062,teddy bear,indoor,0.4449310302734375,large,val
+teddy_bear_199681,teddy bear,indoor,0.1515350341796875,medium,val
+teddy_bear_219283,teddy bear,indoor,0.0682525634765625,medium,test
+teddy_bear_220310,teddy bear,indoor,0.32867431640625,large,test
+teddy_bear_35963,teddy bear,indoor,0.103424072265625,medium,test
+teddy_bear_370900,teddy bear,indoor,0.7205810546875,large,test
+teddy_bear_409268,teddy bear,indoor,0.5367889404296875,large,test
+teddy_bear_478393,teddy bear,indoor,0.2421417236328125,medium,test
+teddy_bear_50844,teddy bear,indoor,0.6362762451171875,large,val
+teddy_bear_534601,teddy bear,indoor,0.563140869140625,large,test
+teddy_bear_537802,teddy bear,indoor,0.455963134765625,large,test
+teddy_bear_563758,teddy bear,indoor,0.9281158447265625,large,test
+teddy_bear_80413,teddy bear,indoor,0.0817718505859375,medium,test
+tie_131938,tie,accessory,0.085479736328125,medium,val
+tie_189436,tie,accessory,0.0394744873046875,small,test
+tie_471869,tie,accessory,0.029266357421875,small,test
+tie_505573,tie,accessory,0.0573577880859375,medium,test
+toaster_232348,toaster,appliance,0.3175048828125,large,val
+toaster_66841,toaster,appliance,0.47027587890625,large,test
+toilet_138819,toilet,furniture,0.0352325439453125,small,val
+toilet_147518,toilet,furniture,0.1269073486328125,medium,test
+toilet_245764,toilet,furniture,0.2973785400390625,large,test
+toilet_272416,toilet,furniture,0.1868743896484375,medium,test
+toilet_32285,toilet,furniture,0.0456085205078125,small,test
+toilet_331352,toilet,furniture,0.337982177734375,large,test
+toilet_348216,toilet,furniture,0.3485260009765625,large,val
+toilet_394328,toilet,furniture,0.1266632080078125,medium,val
+toilet_423971,toilet,furniture,0.3440093994140625,large,test
+toilet_431140,toilet,furniture,0.1687164306640625,medium,val
+toilet_59920,toilet,furniture,0.14495849609375,medium,test
+toilet_61471,toilet,furniture,0.1358184814453125,medium,test
+toilet_85576,toilet,furniture,0.049560546875,small,val
+toothbrush_160666,toothbrush,indoor,0.097747802734375,medium,test
+toothbrush_241319,toothbrush,indoor,0.033905029296875,small,test
+toothbrush_365385,toothbrush,indoor,0.051666259765625,medium,test
+toothbrush_521405,toothbrush,indoor,0.0957489013671875,medium,val
+traffic_light_269942,traffic light,outdoor,0.026153564453125,small,test
+traffic_light_284762,traffic light,outdoor,0.2470550537109375,medium,test
+traffic_light_526392,traffic light,outdoor,0.0316314697265625,small,test
+traffic_light_571943,traffic light,outdoor,0.0835113525390625,medium,test
+traffic_light_88218,traffic light,outdoor,0.0636138916015625,medium,test
+train_129135,train,vehicle,0.361236572265625,large,test
+train_134722,train,vehicle,0.218536376953125,medium,test
+train_184400,train,vehicle,0.1346893310546875,medium,val
+train_210502,train,vehicle,0.8155364990234375,large,test
+train_221213,train,vehicle,0.40374755859375,large,test
+train_232538,train,vehicle,0.1965484619140625,medium,test
+train_338986,train,vehicle,0.1047515869140625,medium,test
+train_364587,train,vehicle,0.2849273681640625,large,test
+train_416269,train,vehicle,0.3802032470703125,large,test
+train_478286,train,vehicle,0.1668243408203125,medium,val
+train_508482,train,vehicle,0.944488525390625,large,val
+train_534639,train,vehicle,0.609375,large,test
+train_66135,train,vehicle,0.6498260498046875,large,test
+truck_196759,truck,vehicle,0.384765625,large,test
+truck_272049,truck,vehicle,0.64764404296875,large,test
+truck_314914,truck,vehicle,0.0411224365234375,small,val
+truck_474164,truck,vehicle,0.3825225830078125,large,test
+truck_498286,truck,vehicle,0.038238525390625,small,test
+truck_523782,truck,vehicle,0.9267730712890625,large,val
+truck_76417,truck,vehicle,0.29095458984375,large,test
+tv_131131,tv,electronic,0.47528076171875,large,test
+tv_246308,tv,electronic,0.0714569091796875,medium,test
+tv_357941,tv,electronic,0.3252105712890625,large,test
+tv_366141,tv,electronic,0.0361480712890625,small,test
+tv_368684,tv,electronic,0.22442626953125,medium,val
+tv_387098,tv,electronic,0.259429931640625,large,test
+tv_453722,tv,electronic,0.0281219482421875,small,val
+tv_555009,tv,electronic,0.3934478759765625,large,val
+tv_56344,tv,electronic,0.2406005859375,medium,test
+tv_66635,tv,electronic,0.284912109375,large,test
+tv_72813,tv,electronic,0.0654296875,medium,val
+tv_77396,tv,electronic,0.1318206787109375,medium,test
+tv_98839,tv,electronic,0.487030029296875,large,val
+umbrella_121506,umbrella,accessory,0.1396484375,medium,test
+umbrella_146363,umbrella,accessory,0.075958251953125,medium,test
+umbrella_203580,umbrella,accessory,0.0659332275390625,medium,val
+umbrella_222991,umbrella,accessory,0.0665435791015625,medium,test
+umbrella_231088,umbrella,accessory,0.626220703125,large,test
+umbrella_233033,umbrella,accessory,0.08453369140625,medium,test
+umbrella_341058,umbrella,accessory,0.1866455078125,medium,test
+umbrella_416991,umbrella,accessory,0.046844482421875,small,val
+umbrella_458663,umbrella,accessory,0.025390625,small,test
+umbrella_526103,umbrella,accessory,0.0223236083984375,small,val
+umbrella_528980,umbrella,accessory,0.121856689453125,medium,test
+umbrella_540280,umbrella,accessory,0.6017303466796875,large,test
+vase_159282,vase,indoor,0.0817413330078125,medium,test
+vase_176232,vase,indoor,0.055145263671875,medium,test
+vase_51326,vase,indoor,0.2283782958984375,medium,test
+vase_521282,vase,indoor,0.243011474609375,medium,test
+vase_530457,vase,indoor,0.1577911376953125,medium,test
+vase_69795,vase,indoor,0.0860748291015625,medium,test
+vase_95786,vase,indoor,0.5786590576171875,large,test
+wine_glass_146489,wine glass,kitchen,0.1588134765625,medium,test
+wine_glass_304984,wine glass,kitchen,0.0492095947265625,small,test
+wine_glass_416885,wine glass,kitchen,0.1663818359375,medium,test
+wine_glass_533206,wine glass,kitchen,0.092010498046875,medium,test
+wine_glass_567825,wine glass,kitchen,0.123199462890625,medium,val
+zebra_110211,zebra,animal,0.0912017822265625,medium,test
+zebra_122969,zebra,animal,0.6865997314453125,large,test
+zebra_129054,zebra,animal,0.061126708984375,medium,test
+zebra_185409,zebra,animal,0.2722930908203125,large,val
+zebra_20059,zebra,animal,0.0968780517578125,medium,val
+zebra_25139,zebra,animal,0.826263427734375,large,val
+zebra_290833,zebra,animal,0.3673858642578125,large,test
+zebra_291861,zebra,animal,0.4427337646484375,large,val
+zebra_31269,zebra,animal,0.1732940673828125,medium,test
+zebra_317024,zebra,animal,0.368927001953125,large,val
+zebra_320632,zebra,animal,0.795928955078125,large,test
+zebra_504439,zebra,animal,0.3013763427734375,large,test
