@@ -8,5 +8,14 @@ outputs/
 .cache/
 .DS_Store
 
+# DetectiveSAM local environments, generated files and model weights
+/vendor/DetectiveSAM/**/venv/
+/vendor/DetectiveSAM/**/.pytest_cache/
+/vendor/DetectiveSAM/**/*.pyc
+/vendor/DetectiveSAM/**/*.pth
+/vendor/DetectiveSAM/**/*.pt
+/vendor/DetectiveSAM/examples/user_image/*
+!/vendor/DetectiveSAM/examples/user_image/README.md
+
 # Course handout, not ours to redistribute
 IDATG2208-portfolio-projects-2026.pdf

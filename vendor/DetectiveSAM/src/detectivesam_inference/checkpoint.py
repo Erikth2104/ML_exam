@@ -6,6 +6,8 @@ from typing import Any
 
 import yaml
 
+from detectivesam_inference.resources import CONFIG_ROOT, WEIGHTS_ROOT
+
 
 DEFAULT_CHECKPOINT = Path("checkpoints/model_epoch22_batch999_score1.1114.pth")
 CHECKPOINT_ALIASES = {
@@ -33,11 +35,11 @@ class InferenceConfig:
 def resolve_checkpoint_path(checkpoint_value: str | Path | None, repo_root: str | Path) -> Path:
     repo_root = Path(repo_root)
     if checkpoint_value is None:
-        return repo_root / DEFAULT_CHECKPOINT
+        return WEIGHTS_ROOT / DEFAULT_CHECKPOINT
 
     checkpoint_str = str(checkpoint_value)
     if checkpoint_str in CHECKPOINT_ALIASES:
-        return repo_root / CHECKPOINT_ALIASES[checkpoint_str]
+        return WEIGHTS_ROOT / CHECKPOINT_ALIASES[checkpoint_str]
 
     checkpoint_path = Path(checkpoint_value)
     if checkpoint_path.is_absolute():
@@ -49,7 +51,7 @@ def resolve_checkpoint_path(checkpoint_value: str | Path | None, repo_root: str 
     if repo_candidate.exists():
         return repo_candidate
 
-    aliased_checkpoint = repo_root / "checkpoints" / f"{checkpoint_str}.pth"
+    aliased_checkpoint = WEIGHTS_ROOT / "checkpoints" / f"{checkpoint_str}.pth"
     if aliased_checkpoint.exists():
         return aliased_checkpoint
     return repo_candidate
@@ -65,10 +67,10 @@ def resolve_repo_path(path_value: str | Path, repo_root: str | Path) -> Path:
     if direct.exists():
         return direct
 
-    sam_config = repo_root / "sam2configs" / path.name
+    sam_config = CONFIG_ROOT / "sam2configs" / path.name
     if sam_config.exists():
         return sam_config
-    return direct
+    return WEIGHTS_ROOT / path
 
 
 def load_inference_config(checkpoint_path: str | Path) -> InferenceConfig:
@@ -126,6 +128,10 @@ def _load_params_file(checkpoint_path: str | Path) -> dict[str, Any]:
         checkpoint_path.with_name(f"{checkpoint_path.stem}_params.yaml"),
         checkpoint_path.parent / "model_params.yaml",
     ]
+    # Released checkpoints use the packaged templates. Custom checkpoints
+    # retain upstream's adjacent sidecar lookup.
+    if checkpoint_path in (WEIGHTS_ROOT / path for path in CHECKPOINT_ALIASES.values()):
+        candidate_paths.insert(0, CONFIG_ROOT / "checkpoints" / candidate_paths[0].name)
     for candidate in candidate_paths:
         if candidate.exists():
             with candidate.open("r", encoding="utf-8") as handle:

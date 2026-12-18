@@ -20,7 +20,7 @@ def parse_args() -> argparse.Namespace:
         default="detective_sam",
         help="Checkpoint path or alias. Built-in aliases: detective_sam, detective_sam_sota.",
     )
-    parser.add_argument("--dataset-root", default=str(repo_root / "demo" / "cocoglide"))
+    parser.add_argument("--dataset-root", default=str(repo_root / "examples" / "cocoglide"))
     parser.add_argument("--output-dir", default=str(repo_root / "outputs" / "eval_demo"))
     parser.add_argument("--device", default=None)
     parser.add_argument("--threshold", type=float, default=0.5)

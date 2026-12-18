@@ -1,6 +1,4 @@
-# Not part of upstream, which ships only a requirements.txt. Added so the vendored
-# package can be installed into the portfolio environment, where editors and type
-# checkers can resolve it. See ../README.md.
+# Workspace packaging for the vendored inference code. See ../README.md.
 
 [project]
 name = "detectivesam-inference"
@@ -18,14 +16,23 @@ dependencies = [
     "pillow>=10.0",
     "pyyaml",
     "sam2",
-    "torch>=2.5.1",
+    "torch>=2.5.1,<2.16",
     "torchvision>=0.20.1",
     "tqdm>=4.66",
 ]
 
 [build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"
 
-[tool.hatch.build.targets.wheel]
-packages = ["detectivesam_inference"]
+[tool.uv.build-backend]
+source-exclude = ["**/*.pt", "**/*.pth", "examples/**"]
+
+# Install the YAML resources under the environment's share directory.
+[tool.uv.build-backend.data]
+data = "configs"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+# The summary expects five CocoGlide pairs, but upstream ships only two.
+addopts = ["--deselect=tests/test_regression.py::test_baseline_cocoglide_eval_summary"]

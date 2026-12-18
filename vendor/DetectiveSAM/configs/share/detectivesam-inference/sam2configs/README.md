@@ -6,8 +6,8 @@ The full runnable bundle is hosted on Hugging Face:
 
 - https://huggingface.co/Gertlek/DetectiveSAM
 
-To run inference from this GitHub checkout, download the checkpoint file from Hugging Face and place it in this directory with this exact name:
+The portfolio loader caches this checkpoint in `.cache/detective_sam/sam2configs/`.
 
 - `sam2.1_hiera_base_plus.pt`
 
-The bundled inference configs already point to that path.
+The runner loads the SAM2 YAML from this directory and the weights from the cache.

@@ -14,10 +14,10 @@ DEFAULT_DEMO_NAME = "banana_28809"
 
 
 def resolve_demo_defaults(repo_root: Path) -> tuple[Path | None, Path, Path | None, str]:
-    user_demo_target = repo_root / "demo" / "user_image" / "demo_input.png"
-    fallback_source = repo_root / "demo" / "cocoglide" / "source" / f"{DEFAULT_DEMO_NAME}.png"
-    fallback_target = repo_root / "demo" / "cocoglide" / "target" / f"{DEFAULT_DEMO_NAME}.png"
-    fallback_mask = repo_root / "demo" / "cocoglide" / "mask" / f"{DEFAULT_DEMO_NAME}.png"
+    user_demo_target = repo_root / "examples" / "user_image" / "demo_input.png"
+    fallback_source = repo_root / "examples" / "cocoglide" / "source" / f"{DEFAULT_DEMO_NAME}.png"
+    fallback_target = repo_root / "examples" / "cocoglide" / "target" / f"{DEFAULT_DEMO_NAME}.png"
+    fallback_mask = repo_root / "examples" / "cocoglide" / "mask" / f"{DEFAULT_DEMO_NAME}.png"
 
     if user_demo_target.exists():
         return None, user_demo_target, None, "single_image"
@@ -36,7 +36,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--target",
         default=None,
-        help="Target image. If omitted, uses demo/user_image/demo_input.png when present, else falls back to the bundled CocoGlide pair.",
+        help="Target image. If omitted, uses examples/user_image/demo_input.png when present, else falls back to the bundled CocoGlide pair.",
     )
     parser.add_argument("--mask", default=None, help="Optional ground-truth mask for metrics.")
     parser.add_argument("--output-dir", default=str(repo_root / "outputs" / "predict_demo"))

@@ -8,6 +8,7 @@ import pytest
 from detectivesam_inference.checkpoint import resolve_checkpoint_path
 from detectivesam_inference.dataset import PairDataset, prepare_sample
 from detectivesam_inference.metrics import compute_f1, compute_iou, summarize_results
+from detectivesam_inference.resources import WEIGHTS_ROOT
 from detectivesam_inference.runtime import DetectiveSAMRunner, get_repo_root
 
 
@@ -53,12 +54,12 @@ def predict_metrics(
 
 
 def test_checkpoint_alias_resolution(repo_root: Path) -> None:
-    assert resolve_checkpoint_path("detective_sam", repo_root) == repo_root / "checkpoints" / "model_epoch22_batch999_score1.1114.pth"
-    assert resolve_checkpoint_path("detective_sam_sota", repo_root) == repo_root / "checkpoints" / "detective_sam_sota.pth"
+    assert resolve_checkpoint_path("detective_sam", repo_root) == WEIGHTS_ROOT / "checkpoints" / "model_epoch22_batch999_score1.1114.pth"
+    assert resolve_checkpoint_path("detective_sam_sota", repo_root) == WEIGHTS_ROOT / "checkpoints" / "detective_sam_sota.pth"
 
 
 def test_baseline_banana_demo_metrics(repo_root: Path, baseline_runner: DetectiveSAMRunner) -> None:
-    demo_root = repo_root / "demo" / "cocoglide"
+    demo_root = repo_root / "examples" / "cocoglide"
     iou, f1 = predict_metrics(
         baseline_runner,
         source_path=demo_root / "source" / "banana_28809.png",
@@ -70,7 +71,7 @@ def test_baseline_banana_demo_metrics(repo_root: Path, baseline_runner: Detectiv
 
 
 def test_sota_flux_demo_metrics(repo_root: Path, sota_runner: DetectiveSAMRunner) -> None:
-    demo_root = repo_root / "demo" / "flux_test"
+    demo_root = repo_root / "examples" / "flux_test"
     iou, f1 = predict_metrics(
         sota_runner,
         source_path=demo_root / "source" / "548.png",
@@ -82,7 +83,7 @@ def test_sota_flux_demo_metrics(repo_root: Path, sota_runner: DetectiveSAMRunner
 
 
 def test_sota_qwen_demo_metrics(repo_root: Path, sota_runner: DetectiveSAMRunner) -> None:
-    demo_root = repo_root / "demo" / "qwen_test"
+    demo_root = repo_root / "examples" / "qwen_test"
     iou, f1 = predict_metrics(
         sota_runner,
         source_path=demo_root / "source" / "166.png",
@@ -95,7 +96,7 @@ def test_sota_qwen_demo_metrics(repo_root: Path, sota_runner: DetectiveSAMRunner
 
 def test_baseline_cocoglide_eval_summary(repo_root: Path, baseline_runner: DetectiveSAMRunner) -> None:
     dataset = PairDataset(
-        root_dir=repo_root / "demo" / "cocoglide",
+        root_dir=repo_root / "examples" / "cocoglide",
         img_size=baseline_runner.config.img_size,
         perturbation_type=baseline_runner.config.perturbation_type,
         perturbation_intensity=baseline_runner.config.perturbation_intensity,

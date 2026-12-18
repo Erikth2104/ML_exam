@@ -17,6 +17,7 @@ from detectivesam_inference.checkpoint import (
 )
 from detectivesam_inference.dataset import PreparedSample
 from detectivesam_inference.models.forgerylocalizer import ForgeryLocalizer
+from detectivesam_inference.resources import REPO_ROOT
 
 
 @dataclass(frozen=True)
@@ -26,7 +27,7 @@ class PredictionResult:
 
 
 def get_repo_root() -> Path:
-    return Path(__file__).resolve().parent.parent
+    return REPO_ROOT
 
 
 def select_device(device: str | None = None) -> torch.device:
@@ -35,16 +36,19 @@ def select_device(device: str | None = None) -> torch.device:
     return torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
+_current_config_dir: str | None = None
+
+
 def initialize_sam2_config(config_dir: str | Path) -> None:
+    global _current_config_dir
     config_dir = str(Path(config_dir).resolve())
     hydra = GlobalHydra.instance()
-    current_dir = getattr(initialize_sam2_config, "_current_dir", None)
     if hydra.is_initialized():
-        if current_dir == config_dir:
+        if _current_config_dir == config_dir:
             return
         hydra.clear()
     initialize_config_dir(config_dir=config_dir, version_base=None)
-    initialize_sam2_config._current_dir = config_dir
+    _current_config_dir = config_dir
 
 
 class DetectiveSAMRunner:

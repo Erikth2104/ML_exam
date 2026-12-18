@@ -6,10 +6,10 @@ DetectiveSAM is an inference-only image forgery localization bundle built around
 
 ## What is bundled
 
-- Inference checkpoint configs under `checkpoints/`
-- SAM2 config under `sam2configs/`
-- Poster demo pairs under `demo/cocoglide/`, `demo/flux_test/`, and `demo/qwen_test/`
-- A drop-in single-image slot at `demo/user_image/demo_input.png`
+- Inference checkpoint configs under `configs/share/detectivesam-inference/checkpoints/`
+- SAM2 config under `configs/share/detectivesam-inference/sam2configs/`
+- Poster demo pairs under `examples/cocoglide/`, `examples/flux_test/`, and `examples/qwen_test/`
+- A drop-in single-image slot at `examples/user_image/demo_input.png`
 
 Built-in checkpoint aliases:
 
@@ -18,50 +18,28 @@ Built-in checkpoint aliases:
 
 ## Setup
 
+From the portfolio root, sync the shared environment and download the pinned weights from Hugging Face.
+
 ```bash
-python -m venv .venv
+uv sync --locked
+uv run --locked python -c "import detective_sam; detective_sam.ensure_weights()"
 source .venv/bin/activate
-pip install -r requirements.txt
+cd vendor/DetectiveSAM
 ```
 
-Then download the large weights from Hugging Face:
-
-```bash
-pip install -U huggingface_hub
-hf download Gertlek/DetectiveSAM \
-  checkpoints/model_epoch22_batch999_score1.1114.pth \
-  checkpoints/detective_sam_sota.pth \
-  sam2configs/sam2.1_hiera_base_plus.pt \
-  --local-dir .
-```
-
-The expected checkpoint paths are also documented in `checkpoints/README.md` and `sam2configs/README.md`.
-
-## Hugging Face Usage
-
-For the simplest setup, clone the Hugging Face repo directly:
-
-```bash
-git lfs install
-git clone https://huggingface.co/Gertlek/DetectiveSAM
-cd DetectiveSAM
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python -m detectivesam_inference.predict \
-  --checkpoint detective_sam \
-  --output-dir outputs/poster_baseline
-```
+Run the commands below from this directory. The examples are available in the checkout only. The expected weight paths are documented in
+[checkpoints/README.md](configs/share/detectivesam-inference/checkpoints/README.md) and [sam2configs/README.md](configs/share/detectivesam-inference/sam2configs/README.md).
 
 ## Poster Demo Flows
 
 ### 1. Live single-image demo
 
-Place your image at `demo/user_image/demo_input.png`, then run:
+Place your image at `examples/user_image/demo_input.png`, then run:
 
 ```bash
 python -m detectivesam_inference.predict \
   --checkpoint detective_sam \
+  --target examples/user_image/demo_input.png \
   --output-dir outputs/poster_user_image
 ```
 
@@ -69,11 +47,14 @@ In this mode the CLI reuses the target image as its own source reference so the 
 
 ### 2. Bundled baseline example
 
-If `demo/user_image/demo_input.png` is absent, the default `predict` command falls back to the bundled CocoGlide sample `banana_28809`.
+Run the CocoGlide sample `banana_28809` with its original source and mask to reproduce the benchmark seed.
 
 ```bash
 python -m detectivesam_inference.predict \
   --checkpoint detective_sam \
+  --source examples/cocoglide/source/banana_28809.png \
+  --target examples/cocoglide/target/banana_28809.png \
+  --mask examples/cocoglide/mask/banana_28809.png \
   --output-dir outputs/poster_baseline
 ```
 
@@ -84,9 +65,9 @@ Flux example:
 ```bash
 python -m detectivesam_inference.predict \
   --checkpoint detective_sam_sota \
-  --source demo/flux_test/source/548.png \
-  --target demo/flux_test/target/548.png \
-  --mask demo/flux_test/mask/548.png \
+  --source examples/flux_test/source/548.png \
+  --target examples/flux_test/target/548.png \
+  --mask examples/flux_test/mask/548.png \
   --output-dir outputs/poster_flux
 ```
 
@@ -95,9 +76,9 @@ Qwen example:
 ```bash
 python -m detectivesam_inference.predict \
   --checkpoint detective_sam_sota \
-  --source demo/qwen_test/source/166.png \
-  --target demo/qwen_test/target/166.png \
-  --mask demo/qwen_test/mask/166.png \
+  --source examples/qwen_test/source/166.png \
+  --target examples/qwen_test/target/166.png \
+  --mask examples/qwen_test/mask/166.png \
   --output-dir outputs/poster_qwen
 ```
 
@@ -108,7 +89,7 @@ Use this to evaluate the bundled banana and train CocoGlide demo pairs.
 ```bash
 python -m detectivesam_inference.evaluate \
   --checkpoint detective_sam \
-  --dataset-root demo/cocoglide \
+  --dataset-root examples/cocoglide \
   --output-dir outputs/poster_eval_cocoglide \
   --num-visualizations 2
 ```
@@ -133,7 +114,7 @@ The `evaluate` command writes `summary.json` plus a few visualization examples u
 ## Notes
 
 - The runtime selects `cuda` automatically when available and otherwise runs on CPU.
-- Checkpoint settings come from the YAML sidecars in `checkpoints/`; you only need the alias or checkpoint path.
+- The two aliases read packaged YAMLs and use weights from the portfolio’s `.cache/detective_sam/` directory. Custom checkpoints can provide adjacent YAML sidecars.
 - The GitHub repo does not bundle `.pth` or `.pt` weight files; download them from the Hugging Face repo before running inference.
 - This repo does not include training code or training-only dependencies.
 
