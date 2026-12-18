@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import torch
-import torch.nn as nn
 import torch.nn.functional as F
 from sam2.build_sam import build_sam2
 from sam2.modeling.backbones.image_encoder import ImageEncoder
@@ -9,9 +8,9 @@ from sam2.modeling.sam.mask_decoder import MaskDecoder
 from sam2.modeling.sam.prompt_encoder import PromptEncoder
 from sam2.modeling.sam2_base import SAM2Base
 from sam2.utils.transforms import SAM2Transforms
+from torch import nn
 
 from detectivesam_inference.models.adapters import MaskAdapter, SharedAdapter
-
 
 MODEL_CHANNELS = [256, 32, 64]
 MASK_ADAPTER_RESOLUTION = (128, 128)
@@ -82,7 +81,9 @@ class ForgeryLocalizer(nn.Module):
             for parameter in module.parameters():
                 parameter.requires_grad = False
 
-    def _project_sam_features(self, backbone_features: FeaturePyramid) -> tuple[torch.Tensor, FeaturePyramid]:
+    def _project_sam_features(
+        self, backbone_features: FeaturePyramid
+    ) -> tuple[torch.Tensor, FeaturePyramid]:
         image_embeddings = backbone_features[-1]
         if self.no_mem_embed is not None:
             image_embeddings = image_embeddings + self.no_mem_embed.reshape(1, 256, 1, 1).detach()
@@ -99,20 +100,32 @@ class ForgeryLocalizer(nn.Module):
         streams: list[torch.Tensor],
     ) -> tuple[FeaturePyramid, StreamPyramid]:
         orig_backbone_features = self.encoder(orig)["backbone_fpn"]
-        orig_image_embeddings, orig_high_res_features = self._project_sam_features(orig_backbone_features)
+        orig_image_embeddings, orig_high_res_features = self._project_sam_features(
+            orig_backbone_features
+        )
 
         stream_image_embeddings: list[torch.Tensor] = []
         stream_high_res_features_0: list[torch.Tensor] = []
         stream_high_res_features_1: list[torch.Tensor] = []
         for stream in streams:
             stream_backbone_features = self.encoder(stream)["backbone_fpn"]
-            stream_image_embedding, stream_high_res_features = self._project_sam_features(stream_backbone_features)
+            stream_image_embedding, stream_high_res_features = self._project_sam_features(
+                stream_backbone_features
+            )
             stream_image_embeddings.append(stream_image_embedding)
             stream_high_res_features_0.append(stream_high_res_features[0])
             stream_high_res_features_1.append(stream_high_res_features[1])
 
-        unadapted = [orig_image_embeddings, orig_high_res_features[0], orig_high_res_features[1]]
-        streams_unadapted = [stream_image_embeddings, stream_high_res_features_0, stream_high_res_features_1]
+        unadapted = [
+            orig_image_embeddings,
+            orig_high_res_features[0],
+            orig_high_res_features[1],
+        ]
+        streams_unadapted = [
+            stream_image_embeddings,
+            stream_high_res_features_0,
+            stream_high_res_features_1,
+        ]
         return unadapted, streams_unadapted
 
     def _apply_adapters(
@@ -158,7 +171,9 @@ class ForgeryLocalizer(nn.Module):
         adapted = self._apply_adapters(unadapted, streams_unadapted)
 
         mask_prompt = self.mask_adapter(adapted, streams_unadapted, unadapted)
-        image_embeddings, high_res_features, mask_prompt = self._prepare_decoder_inputs(adapted, mask_prompt)
+        image_embeddings, high_res_features, mask_prompt = self._prepare_decoder_inputs(
+            adapted, mask_prompt
+        )
 
         self.sam_prompt_encoder.image_embedding_size = image_embeddings.shape[-2:]
         sparse_prompt_embeddings, dense_prompt_embeddings = self.sam_prompt_encoder(

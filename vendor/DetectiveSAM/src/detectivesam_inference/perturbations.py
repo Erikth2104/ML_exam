@@ -32,9 +32,13 @@ def apply_spatial_gaussian_blur(
     for kernel_size in kernel_sizes:
         kernel = create_spatial_gaussian_kernel(kernel_size, sigma, channels, video_tensor.device)
         padding = kernel_size // 2
-        reshaped = blurred.permute(0, 2, 1, 3, 4).reshape(batch_size * frames, channels, height, width)
+        reshaped = blurred.permute(0, 2, 1, 3, 4).reshape(
+            batch_size * frames, channels, height, width
+        )
         reshaped = F.conv2d(reshaped, kernel, padding=padding, groups=channels)
-        blurred = reshaped.reshape(batch_size, frames, channels, height, width).permute(0, 2, 1, 3, 4)
+        blurred = reshaped.reshape(batch_size, frames, channels, height, width).permute(
+            0, 2, 1, 3, 4
+        )
     return blurred
 
 
@@ -47,7 +51,10 @@ def add_gaussian_noise_deterministic(
 ) -> torch.Tensor:
     generator = torch.Generator(device=image.device)
     generator.manual_seed(seed)
-    noise = torch.randn(image.shape, generator=generator, device=image.device, dtype=image.dtype) * std + mean
+    noise = (
+        torch.randn(image.shape, generator=generator, device=image.device, dtype=image.dtype) * std
+        + mean
+    )
     return torch.clamp(image + noise, 0.0, 1.0)
 
 

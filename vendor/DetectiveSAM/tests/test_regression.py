@@ -4,7 +4,6 @@ import math
 from pathlib import Path
 
 import pytest
-
 from detectivesam_inference.checkpoint import resolve_checkpoint_path
 from detectivesam_inference.dataset import PairDataset, prepare_sample
 from detectivesam_inference.metrics import compute_f1, compute_iou, summarize_results
@@ -54,8 +53,14 @@ def predict_metrics(
 
 
 def test_checkpoint_alias_resolution(repo_root: Path) -> None:
-    assert resolve_checkpoint_path("detective_sam", repo_root) == WEIGHTS_ROOT / "checkpoints" / "model_epoch22_batch999_score1.1114.pth"
-    assert resolve_checkpoint_path("detective_sam_sota", repo_root) == WEIGHTS_ROOT / "checkpoints" / "detective_sam_sota.pth"
+    assert (
+        resolve_checkpoint_path("detective_sam", repo_root)
+        == WEIGHTS_ROOT / "checkpoints" / "model_epoch22_batch999_score1.1114.pth"
+    )
+    assert (
+        resolve_checkpoint_path("detective_sam_sota", repo_root)
+        == WEIGHTS_ROOT / "checkpoints" / "detective_sam_sota.pth"
+    )
 
 
 def test_baseline_banana_demo_metrics(repo_root: Path, baseline_runner: DetectiveSAMRunner) -> None:
@@ -94,7 +99,9 @@ def test_sota_qwen_demo_metrics(repo_root: Path, sota_runner: DetectiveSAMRunner
     assert_exact(f1, 0.9069429542203147)
 
 
-def test_baseline_cocoglide_eval_summary(repo_root: Path, baseline_runner: DetectiveSAMRunner) -> None:
+def test_baseline_cocoglide_eval_summary(
+    repo_root: Path, baseline_runner: DetectiveSAMRunner
+) -> None:
     dataset = PairDataset(
         root_dir=repo_root / "examples" / "cocoglide",
         img_size=baseline_runner.config.img_size,

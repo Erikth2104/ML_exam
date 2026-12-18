@@ -1,9 +1,8 @@
 from __future__ import annotations
 
 import torch
-import torch.nn as nn
 import torch.nn.functional as F
-
+from torch import nn
 
 FeaturePyramid = list[torch.Tensor]
 StreamPyramid = list[list[torch.Tensor]]
@@ -31,8 +30,7 @@ class SharedAdapter(nn.Module):
             for _ in in_channels_list
         )
         self.mlp_up = nn.ModuleList(
-            nn.Conv2d(hidden_dim, channels, kernel_size=1)
-            for channels in in_channels_list
+            nn.Conv2d(hidden_dim, channels, kernel_size=1) for channels in in_channels_list
         )
         self.activation = nn.GELU()
         self.dropout = nn.Dropout2d(p=dropout_rate)
@@ -103,7 +101,13 @@ class CoarseProcessingBlock(nn.Module):
         super().__init__()
         self.hidden_dim = hidden_dim
         self.coarse_down = nn.Sequential(
-            nn.Conv2d(hidden_dim, hidden_dim, kernel_size=downscale, stride=downscale, groups=hidden_dim),
+            nn.Conv2d(
+                hidden_dim,
+                hidden_dim,
+                kernel_size=downscale,
+                stride=downscale,
+                groups=hidden_dim,
+            ),
             nn.Conv2d(hidden_dim, hidden_dim, kernel_size=1),
             nn.GELU(),
             nn.Dropout2d(p=dropout_rate),
@@ -273,7 +277,11 @@ class FeatureFusionBlockSpatial(nn.Module):
     ) -> torch.Tensor:
         fused_scales = []
         for scale_idx, (att_head, projection) in enumerate(zip(self.att_conv, self.proj_conv)):
-            streams = [adapted[scale_idx], unadapted[scale_idx], *streams_unadapted[scale_idx]]
+            streams = [
+                adapted[scale_idx],
+                unadapted[scale_idx],
+                *streams_unadapted[scale_idx],
+            ]
             logits = att_head(torch.cat(streams, dim=1))
             weights = F.softmax(logits, dim=1).unsqueeze(2)
             fused = (torch.stack(streams, dim=1) * weights).sum(dim=1)
@@ -354,8 +362,12 @@ class MaskAdapter(nn.Module):
             hidden = F.adaptive_avg_pool2d(hidden, coarse_size)
 
         hidden, coarse_mask, uncertainty_map = self.fine_processor(hidden, output_size)
-        attention_features = F.interpolate(hidden, size=output_size, mode="bilinear", align_corners=False)
-        low_features = F.interpolate(unadapted[1], size=output_size, mode="bilinear", align_corners=False)
+        attention_features = F.interpolate(
+            hidden, size=output_size, mode="bilinear", align_corners=False
+        )
+        low_features = F.interpolate(
+            unadapted[1], size=output_size, mode="bilinear", align_corners=False
+        )
         refined_mask = self.refine_head(attention_features, low_features, coarse_mask)
 
         spatial_gate = self.spatial_gate(torch.cat([coarse_mask, uncertainty_map], dim=1))

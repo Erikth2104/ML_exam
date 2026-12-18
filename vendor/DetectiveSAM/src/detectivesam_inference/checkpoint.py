@@ -8,7 +8,6 @@ import yaml
 
 from detectivesam_inference.resources import CONFIG_ROOT, WEIGHTS_ROOT
 
-
 DEFAULT_CHECKPOINT = Path("checkpoints/model_epoch22_batch999_score1.1114.pth")
 CHECKPOINT_ALIASES = {
     "detective_sam": DEFAULT_CHECKPOINT,
@@ -94,12 +93,19 @@ def load_inference_config(checkpoint_path: str | Path) -> InferenceConfig:
                 default=_resolve_param(params, "dropout", section="model_config", default=0.1),
             )
         ),
-        perturbation_type=str(_resolve_param(params, "perturbation_type", section="data_config", default="none")),
+        perturbation_type=str(
+            _resolve_param(params, "perturbation_type", section="data_config", default="none")
+        ),
         perturbation_intensity=float(
             _resolve_param(params, "perturbation_intensity", section="data_config", default=0.0)
         ),
         sam_config_file=str(
-            _resolve_param(params, "sam_config_file", section="sam_config", default="sam2.1_hiera_b+.yaml")
+            _resolve_param(
+                params,
+                "sam_config_file",
+                section="sam_config",
+                default="sam2.1_hiera_b+.yaml",
+            )
         ),
         sam_checkpoint=str(
             _resolve_param(
@@ -137,7 +143,9 @@ def _load_params_file(checkpoint_path: str | Path) -> dict[str, Any]:
             with candidate.open("r", encoding="utf-8") as handle:
                 loaded = yaml.safe_load(handle)
             if not isinstance(loaded, dict):
-                raise ValueError(f"Checkpoint params file must deserialize to a mapping: {candidate}")
+                raise ValueError(
+                    f"Checkpoint params file must deserialize to a mapping: {candidate}"
+                )
             return loaded
     raise FileNotFoundError(
         f"Could not find a params file for checkpoint {checkpoint_path}. "

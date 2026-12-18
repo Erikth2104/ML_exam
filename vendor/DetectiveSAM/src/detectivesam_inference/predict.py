@@ -9,11 +9,12 @@ from detectivesam_inference.metrics import compute_f1, compute_iou
 from detectivesam_inference.runtime import DetectiveSAMRunner, get_repo_root
 from detectivesam_inference.visualization import save_prediction_outputs
 
-
 DEFAULT_DEMO_NAME = "banana_28809"
 
 
-def resolve_demo_defaults(repo_root: Path) -> tuple[Path | None, Path, Path | None, str]:
+def resolve_demo_defaults(
+    repo_root: Path,
+) -> tuple[Path | None, Path, Path | None, str]:
     user_demo_target = repo_root / "examples" / "user_image" / "demo_input.png"
     fallback_source = repo_root / "examples" / "cocoglide" / "source" / f"{DEFAULT_DEMO_NAME}.png"
     fallback_target = repo_root / "examples" / "cocoglide" / "target" / f"{DEFAULT_DEMO_NAME}.png"
@@ -32,7 +33,11 @@ def parse_args() -> argparse.Namespace:
         default="detective_sam",
         help="Checkpoint path or alias. Built-in aliases: detective_sam, detective_sam_sota.",
     )
-    parser.add_argument("--source", default=None, help="Optional source image. If omitted, target is reused as source.")
+    parser.add_argument(
+        "--source",
+        default=None,
+        help="Optional source image. If omitted, target is reused as source.",
+    )
     parser.add_argument(
         "--target",
         default=None,
@@ -45,7 +50,9 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def resolve_input_paths(args: argparse.Namespace, repo_root: Path) -> tuple[Path, Path, Path | None, str]:
+def resolve_input_paths(
+    args: argparse.Namespace, repo_root: Path
+) -> tuple[Path, Path, Path | None, str]:
     demo_source, demo_target, demo_mask, demo_mode = resolve_demo_defaults(repo_root)
     if args.target is not None:
         target_path = Path(args.target)

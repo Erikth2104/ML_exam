@@ -31,7 +31,9 @@ def overlay_mask(
 ) -> Image.Image:
     base = np.array(image.convert("RGB"), dtype=np.float32)
     overlay = base.copy()
-    overlay[mask.astype(bool)] = (1.0 - alpha) * overlay[mask.astype(bool)] + alpha * np.array(color, dtype=np.float32)
+    overlay[mask.astype(bool)] = (1.0 - alpha) * overlay[mask.astype(bool)] + alpha * np.array(
+        color, dtype=np.float32
+    )
     return Image.fromarray(np.clip(overlay, 0, 255).astype(np.uint8), mode="RGB")
 
 

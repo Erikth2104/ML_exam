@@ -10,7 +10,6 @@ from hydra import initialize_config_dir
 from hydra.core.global_hydra import GlobalHydra
 
 from detectivesam_inference.checkpoint import (
-    InferenceConfig,
     load_inference_config,
     resolve_checkpoint_path,
     resolve_repo_path,
@@ -79,7 +78,11 @@ class DetectiveSAMRunner:
         ).to(self.device)
 
         checkpoint = torch.load(self.checkpoint_path, map_location=self.device, weights_only=False)
-        state_dict = checkpoint["model"] if isinstance(checkpoint, dict) and "model" in checkpoint else checkpoint
+        state_dict = (
+            checkpoint["model"]
+            if isinstance(checkpoint, dict) and "model" in checkpoint
+            else checkpoint
+        )
         model.load_state_dict(state_dict)
         model.eval()
         return model
@@ -97,9 +100,8 @@ class DetectiveSAMRunner:
         orig = sample.orig.unsqueeze(0).to(self.device)
         streams = [stream.unsqueeze(0).to(self.device) for stream in sample.streams]
 
-        with torch.inference_mode():
-            with self.autocast_context():
-                logits = self.model(orig, streams)
+        with torch.inference_mode(), self.autocast_context():
+            logits = self.model(orig, streams)
 
         probability = torch.sigmoid(logits).squeeze().detach().cpu().numpy()
         pred_mask = (probability > threshold).astype("uint8")

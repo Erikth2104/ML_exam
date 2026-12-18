@@ -18,7 +18,6 @@ from detectivesam_inference.perturbations import (
     apply_jpeg_compression_to_tensor,
 )
 
-
 LEGACY_CONTRASTIVE_FLAG = False
 
 
@@ -45,7 +44,9 @@ def parse_perturbation_types(perturbation_type: str) -> list[str]:
     return [perturbation_type.strip()]
 
 
-def compute_perturbation_params(perturbation_intensity: float) -> dict[str, float | int]:
+def compute_perturbation_params(
+    perturbation_intensity: float,
+) -> dict[str, float | int]:
     return {
         "blur_sigma": perturbation_intensity * 2.0,
         "jpeg_quality": max(10, int(95 - (perturbation_intensity * 56.67))),
@@ -64,7 +65,9 @@ def create_combined_mask(
         alpha_is_opaque = alpha.sum() == alpha.size * 255
         if alpha_is_opaque:
             foreground = (mask_rgba[:, :, 0] > 0).astype(np.uint8)
-            return cv2.resize(foreground, (512, 512), interpolation=cv2.INTER_NEAREST).astype(np.uint8)
+            return cv2.resize(foreground, (512, 512), interpolation=cv2.INTER_NEAREST).astype(
+                np.uint8
+            )
 
         _, binary = cv2.threshold(alpha, 0, 255, cv2.THRESH_BINARY)
         return (1 - (binary // 255)).astype(np.uint8)
@@ -82,7 +85,11 @@ def resize_triplet(
     target_resized = target_image.resize((img_size, img_size), Image.BILINEAR)
     if mask_image is None:
         return source_resized, target_resized, None
-    return source_resized, target_resized, mask_image.resize((img_size, img_size), Image.NEAREST)
+    return (
+        source_resized,
+        target_resized,
+        mask_image.resize((img_size, img_size), Image.NEAREST),
+    )
 
 
 def build_streams(
@@ -98,9 +105,13 @@ def build_streams(
     streams: list[torch.Tensor] = []
     for perturbation in perturbations:
         if perturbation == "gaussian_blur":
-            streams.append(apply_blur_to_image_tensor(orig_tensor, sigma=float(params["blur_sigma"])))
+            streams.append(
+                apply_blur_to_image_tensor(orig_tensor, sigma=float(params["blur_sigma"]))
+            )
         elif perturbation == "jpeg_compression":
-            streams.append(apply_jpeg_compression_to_tensor(orig_tensor, quality=int(params["jpeg_quality"])))
+            streams.append(
+                apply_jpeg_compression_to_tensor(orig_tensor, quality=int(params["jpeg_quality"]))
+            )
         elif perturbation == "gaussian_noise":
             streams.append(
                 add_gaussian_noise_deterministic(
@@ -152,7 +163,9 @@ def prepare_sample(
     source_image = Image.open(source_path).convert("RGB")
     target_image = Image.open(target_path).convert("RGB")
     mask_image = Image.open(mask_path) if mask_path is not None else None
-    source_image, target_image, mask_image = resize_triplet(source_image, target_image, mask_image, img_size)
+    source_image, target_image, mask_image = resize_triplet(
+        source_image, target_image, mask_image, img_size
+    )
 
     sample_seed = build_sample_seed(
         source_path=source_path,
@@ -179,7 +192,9 @@ def prepare_sample(
             mask_rgba=np.array(mask_image),
         )
         if binary_mask.shape != (img_size, img_size):
-            binary_mask = cv2.resize(binary_mask, (img_size, img_size), interpolation=cv2.INTER_NEAREST)
+            binary_mask = cv2.resize(
+                binary_mask, (img_size, img_size), interpolation=cv2.INTER_NEAREST
+            )
         mask_tensor = torch.tensor(binary_mask, dtype=torch.float32).unsqueeze(0)
 
     return PreparedSample(

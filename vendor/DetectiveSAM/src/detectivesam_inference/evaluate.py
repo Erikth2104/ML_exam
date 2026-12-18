@@ -14,7 +14,9 @@ from detectivesam_inference.visualization import save_prediction_outputs
 
 def parse_args() -> argparse.Namespace:
     repo_root = get_repo_root()
-    parser = argparse.ArgumentParser(description="Evaluate DetectiveSAM on a dataset root with source/target/mask folders.")
+    parser = argparse.ArgumentParser(
+        description="Evaluate DetectiveSAM on a dataset root with source/target/mask folders."
+    )
     parser.add_argument(
         "--checkpoint",
         default="detective_sam",
