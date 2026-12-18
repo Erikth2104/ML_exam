@@ -75,24 +75,25 @@ We drew the pairs from sorted filenames with seed 0. Both datasets use COCO phot
 
 ### How we compared the methods
 
-[The prediction code](experiments/predict.py) lines up the mirrored and resized predictions with the original photo. The
-checkpoints share encoder output only after we verify that their encoder weights match. Each decoder runs separately.
+[The prediction code](detective_sam/src/detective_sam/predict.py) lines up the mirrored and resized predictions with the
+original photo. The checkpoints share encoder output only after we verify that their encoder weights match. Each decoder
+runs separately.
 
-[The scoring code](experiments/score.py) averages the pixel scores before applying a threshold. We tried all eight
-combinations of the three techniques, plus the second checkpoint on its own. For each combination that uses threshold
-tuning, we chose the cutoff that maximised pixel F1 on the clean validation edits and kept it fixed for every
-distortion.
+[The scoring code](detective_sam/src/detective_sam/score.py) averages the pixel scores before applying a threshold. We
+tried all eight combinations of the three techniques, plus the second checkpoint on its own. For each combination that
+uses threshold tuning, we chose the cutoff that maximised pixel F1 on the clean validation edits and kept it fixed for
+every distortion.
 
-[The analysis](experiments/analysis.py) matches observations by photo ID. We average the five processed scores for each
-photo before comparing methods, so five versions of one photo don't count as five independent observations. We used
-10,000 bootstrap draws and 50,000 paired sign flips with seed 0. We applied Holm's correction separately to the 14
-primary and 44 secondary tests.
+[The analysis](detective_sam/src/detective_sam/analysis.py) matches observations by photo ID. We average the five
+processed scores for each photo before comparing methods, so five versions of one photo don't count as five independent
+observations. We used 10,000 bootstrap draws and 50,000 paired sign flips with seed 0. We applied Holm's correction
+separately to the 14 primary and 44 secondary tests.
 
 For the subgroup comparisons, we grouped edits by the share of the image they covered: small (up to 5%), medium (over 5%
 through 25%) or large (over 25%). CocoGlide uses GLIDE inpainting throughout, so we grouped edits by
 [object category](data/cocoglide/manifest.csv). For MagicBrush, we classified the 200 first-turn instructions as
 additions, removals, replacements or changes in appearance or state. We made
-[these labels](experiments/magicbrush_types.csv) with AI assistance before comparing the groups. They're our
+[these labels](dataset/src/dataset/magicbrush_types.csv) with AI assistance before comparing the groups. They're our
 annotations, not official MagicBrush labels. Some groups are small, so we treat the breakdown as descriptive.
 
 ## Explore the results
@@ -171,8 +172,8 @@ stores the aligned maps as float32 arrays and writes each file only after the pr
 without a device suffix stay on disk but aren't reused.
 
 The cache name includes the device, weights revision and preprocessing version. If you change the inputs, weights or
-transformations, update the cache version in [predict.py](experiments/predict.py). Start a fresh cache after changing
-hardware or software too.
+transformations, update the cache version in [predict.py](detective_sam/src/detective_sam/predict.py). Start a fresh
+cache after changing hardware or software too.
 
 ## Code and data sources
 
