@@ -50,7 +50,8 @@ class ImageTests(unittest.TestCase):
             self.assertEqual(processed.size, image.size)
             np.testing.assert_array_equal(processed, postprocess(image, setting, "first"))
         self.assertNotEqual(
-            postprocess(image, "noise", "first").tobytes(), postprocess(image, "noise", "second").tobytes()
+            postprocess(image, "noise", "first").tobytes(),
+            postprocess(image, "noise", "second").tobytes(),
         )
 
     def test_average_before_thresholding(self):
@@ -76,13 +77,15 @@ class ImageTests(unittest.TestCase):
             self.assertAlmostEqual(recall[i], hits / truth.sum())
             self.assertAlmostEqual(f1[i], compute_f1(pred, truth))
             np.testing.assert_allclose(
-                overlap(pred, truth), (compute_iou(pred, truth), compute_f1(pred, truth))
+                overlap(pred, truth),
+                (compute_iou(pred, truth), compute_f1(pred, truth)),
             )
         self.assertEqual(overlap(truth & False, truth & False), (1.0, 1.0))
 
     def test_size_boundaries(self):
         self.assertEqual(
-            [size_group(x) for x in (0.05, 0.051, 0.25, 0.251)], ["small", "medium", "medium", "large"]
+            [size_group(x) for x in (0.05, 0.051, 0.25, 0.251)],
+            ["small", "medium", "medium", "large"],
         )
 
 
@@ -111,7 +114,9 @@ class StatisticsTests(unittest.TestCase):
         np.testing.assert_array_equal(tests, paired_tests(-diff, draws=1000))
         np.testing.assert_allclose(holm([0.03, 0.01, 0.04, 0.8]), [0.09, 0.04, 0.09, 0.8])
 
-    @unittest.skipUnless((ROOT / "data/magicbrush/target").is_dir(), "Run Part D to prepare MagicBrush.")
+    @unittest.skipUnless(
+        (ROOT / "data/magicbrush/target").is_dir(), "Run Part D to prepare MagicBrush."
+    )
     def test_validation_excludes_all_test_photos(self):
         groups = splits()
         validation = [p for d in DATASETS for p in groups[d, "validation"]]

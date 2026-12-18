@@ -23,8 +23,11 @@ uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.
 """
 
 [tasks.test]
-description = "Check thresholds, views, splits, metrics and statistics"
-run = "uv run --locked python -m unittest discover -s tests -v"
+description = "Run the dataset and Detective SAM tests"
+run = [
+    "uv run --locked python -m unittest discover -s dataset/tests -v",
+    "uv run --locked python -m unittest discover -s detective_sam/tests -v",
+]
 
 [tasks.clear]
 description = "Clear the outputs from the portfolio notebooks"
