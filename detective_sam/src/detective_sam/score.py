@@ -65,9 +65,7 @@ def histogram(probability, truth):
     """Count positive and negative pixels by how many thresholds they exceed."""
     # 'left' gives the official strict comparison probability > threshold, even on ties.
     bins = np.searchsorted(GRID.astype(np.float32), probability, side="left")
-    return np.stack(
-        [np.bincount(bins[mask], minlength=len(GRID) + 1) for mask in (truth, ~truth)]
-    )
+    return np.stack([np.bincount(bins[mask], minlength=len(GRID) + 1) for mask in (truth, ~truth)])
 
 
 def precision_recall(hist):
@@ -85,9 +83,7 @@ def tune(photos: list[Photo]):
     hist = {name: np.zeros((2, len(GRID) + 1), dtype=np.int64) for name in VARIANTS}
     for photo in photos:
         if photo.split != "validation":
-            raise ValueError(
-                "Only validation photos can be used for threshold selection."
-            )
+            raise ValueError("Only validation photos can be used for threshold selection.")
         truth = ground_truth(photo)
         with np.load(photo.cache("clean", "target")) as cache:
             for name, prob in average_maps(cache["maps"]).items():
@@ -138,13 +134,10 @@ def size_group(fraction: float) -> str:
     return "large"
 
 
-def score_pair(
-    photo: Photo, setting: str, truth: np.ndarray, thresholds: dict[str, float]
-):
+def score_pair(photo: Photo, setting: str, truth: np.ndarray, thresholds: dict[str, float]):
     with np.load(photo.cache(setting, "target")) as edited:
         scores = {
-            method: overlap(mask, truth)
-            for method, mask in masks(edited["maps"], thresholds)
+            method: overlap(mask, truth) for method, mask in masks(edited["maps"], thresholds)
         }
     with np.load(photo.cache(setting, "source")) as authentic:
         for method, mask in masks(authentic["maps"], thresholds):
@@ -155,9 +148,7 @@ def score_pair(
 def evaluate(groups, threshold_rows, out=OUT):
     """Save the exact split, then apply the frozen thresholds to test pairs."""
     cases = [
-        asdict(photo) | {"coco_id": photo.coco_id}
-        for photos in groups.values()
-        for photo in photos
+        asdict(photo) | {"coco_id": photo.coco_id} for photos in groups.values() for photo in photos
     ]
     write_csv(out / "splits.csv", cases)
 
@@ -165,9 +156,7 @@ def evaluate(groups, threshold_rows, out=OUT):
     results = []
     for dataset in DATASETS:
         thresholds = {
-            r["map"]: float(r["threshold"])
-            for r in threshold_rows
-            if r["dataset"] == dataset
+            r["map"]: float(r["threshold"]) for r in threshold_rows if r["dataset"] == dataset
         }
         for photo in groups[dataset, "test"]:
             truth = ground_truth(photo)

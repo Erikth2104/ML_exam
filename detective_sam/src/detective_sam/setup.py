@@ -29,7 +29,9 @@ def auto_device() -> str:
     return "cuda" if torch.cuda.is_available() else "cpu"
 
 
-def load_detector(checkpoint: str = "detective_sam", device: str | None = None) -> DetectiveSAMRunner:
+def load_detector(
+    checkpoint: str = "detective_sam", device: str | None = None
+) -> DetectiveSAMRunner:
     """Build an independent runner for experiments that modify the model."""
     ensure_weights()
     return DetectiveSAMRunner(checkpoint_path=checkpoint, device=device or auto_device())

@@ -130,7 +130,12 @@ def compare_methods(dataset, data):
         for method in METHODS:
             if method not in ("original", "full"):
                 compare("secondary", setting, method, "original")
-        for reference in ("ensemble+threshold", "tta+threshold", "tta+ensemble", "sota"):
+        for reference in (
+            "ensemble+threshold",
+            "tta+threshold",
+            "tta+ensemble",
+            "sota",
+        ):
             compare("secondary", setting, "full", reference)
 
     matrix = np.column_stack(differences)

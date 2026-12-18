@@ -12,7 +12,6 @@ from pathlib import Path
 import cv2
 import numpy as np
 import torch
-import torchvision.transforms.functional as TF
 from dataset.prepare import ROOT
 from detectivesam_inference.dataset import (
     build_sample_seed,
@@ -21,6 +20,7 @@ from detectivesam_inference.dataset import (
 )
 from PIL import Image, ImageOps
 from sam2.utils.transforms import SAM2Transforms
+from torchvision.transforms.functional import to_tensor
 
 from dataset import CocoGlide, MagicBrush
 
@@ -80,7 +80,11 @@ def splits() -> dict[tuple[str, str], list[Photo]]:
         if dataset == "CocoGlide":
             val = {r["name"] for r in rows if r["split"] == "val"} - test
         else:
-            val = set(np.random.default_rng(0).choice(sorted(set(names) - test), 84, replace=False).tolist())
+            val = set(
+                np.random.default_rng(0)
+                .choice(sorted(set(names) - test), 84, replace=False)
+                .tolist()
+            )
         assert not val & test and len(val) == 84 and len(test) == 200
         for split, selected in (("validation", val), ("test", test)):
             groups[dataset, split] = [Photo(dataset, n, split) for n in sorted(selected)]
@@ -116,7 +120,9 @@ def postprocess(image: Image.Image, setting: str, name: str) -> Image.Image:
         return Image.open(buf).convert("RGB")
     if setting == "resize":
         half = (round(image.width / 2), round(image.height / 2))
-        return image.resize(half, Image.Resampling.BICUBIC).resize(image.size, Image.Resampling.BICUBIC)
+        return image.resize(half, Image.Resampling.BICUBIC).resize(
+            image.size, Image.Resampling.BICUBIC
+        )
     if setting == "blur":
         return Image.fromarray(cv2.GaussianBlur(np.asarray(image), (0, 0), 1.0))
     if setting == "noise":
@@ -135,7 +141,11 @@ def transform(image: Image.Image, view: str) -> Image.Image:
     if view == "scale":
         small = image.resize((INNER, INNER), Image.Resampling.BICUBIC)
         return Image.fromarray(
-            np.pad(np.asarray(small), ((BORDER, BORDER), (BORDER, BORDER), (0, 0)), mode="reflect")
+            np.pad(
+                np.asarray(small),
+                ((BORDER, BORDER), (BORDER, BORDER), (0, 0)),
+                mode="reflect",
+            )
         )
     raise ValueError(view)
 
@@ -171,12 +181,19 @@ class SharedEncoder(torch.nn.Module):
 class Predictor:
     def __init__(self):
         warnings.filterwarnings(
-            "ignore", message="`torch.jit.script` is not supported", category=FutureWarning
+            "ignore",
+            message="`torch.jit.script` is not supported",
+            category=FutureWarning,
         )
         self.runners = [load_detector(c, device=DEVICE) for c in CHECKPOINTS]
         a, b = self.runners
         self.config = a.config
-        for key in ("img_size", "perturbation_type", "perturbation_intensity", "sam_config_file"):
+        for key in (
+            "img_size",
+            "perturbation_type",
+            "perturbation_intensity",
+            "sam_config_file",
+        ):
             assert getattr(a.config, key) == getattr(b.config, key)
         assert self.config.img_size == SIZE
         self.normalize = SAM2Transforms(resolution=SIZE, mask_threshold=0.0).transforms
@@ -188,9 +205,12 @@ class Predictor:
     @torch.inference_mode()
     def view(self, image: Image.Image, seed: int) -> list[np.ndarray]:
         streams = build_streams(
-            image, self.config.perturbation_type, self.config.perturbation_intensity, seed
+            image,
+            self.config.perturbation_type,
+            self.config.perturbation_intensity,
+            seed,
         )
-        x, *rest = [self.normalize(t).unsqueeze(0).to(DEVICE) for t in (TF.to_tensor(image), *streams)]
+        x, *rest = [self.normalize(t).unsqueeze(0).to(DEVICE) for t in (to_tensor(image), *streams)]
         try:
             with self.runners[0].autocast_context():
                 logits = [r.model(x, rest) for r in self.runners]
@@ -203,7 +223,11 @@ class Predictor:
         mask = photo.path("mask") if role == "target" else None
         config = self.config
         seed = build_sample_seed(
-            photo.path("source"), path, mask, config.perturbation_type, config.perturbation_intensity
+            photo.path("source"),
+            path,
+            mask,
+            config.perturbation_type,
+            config.perturbation_intensity,
         )
         with Image.open(path) as src:
             image = postprocess(src.convert("RGB"), setting, photo.name).resize(
@@ -233,7 +257,13 @@ class Predictor:
             runner = load_detector(checkpoint, device=DEVICE)
             ref = runner.predict_sample(sample).probability
             np.testing.assert_allclose(got[i, 0], ref, rtol=1e-5, atol=1e-6)
-            print(photo.dataset, checkpoint, "max error", abs(got[i, 0] - ref).max(), flush=True)
+            print(
+                photo.dataset,
+                checkpoint,
+                "max error",
+                abs(got[i, 0] - ref).max(),
+                flush=True,
+            )
             del runner
 
 
@@ -258,7 +288,10 @@ def infer(groups):
             np.savez(handle, maps=maps, seconds=seconds, device=DEVICE)
         tmp.replace(dest)
         if i % 50 == 0 or i == 1 or i == len(pending):
-            print(f"{i}/{len(pending)} new inputs, {time.perf_counter() - start:.1f}s elapsed", flush=True)
+            print(
+                f"{i}/{len(pending)} new inputs, {time.perf_counter() - start:.1f}s elapsed",
+                flush=True,
+            )
 
 
 if __name__ == "__main__":

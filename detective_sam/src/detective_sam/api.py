@@ -73,12 +73,17 @@ def detect(
 
 
 def detect_demo(
-    name: str = "banana_28809", *, checkpoint: str = "detective_sam", threshold: float = 0.5
+    name: str = "banana_28809",
+    *,
+    checkpoint: str = "detective_sam",
+    threshold: float = 0.5,
 ) -> Detection:
     """Run a CocoGlide example from the editable portfolio checkout."""
     demo = get_repo_root() / "examples" / "cocoglide"
     if not demo.is_dir():
-        raise FileNotFoundError("Demo images require the portfolio checkout. Use detect() for your own image.")
+        raise FileNotFoundError(
+            "Demo images require the portfolio checkout. Use detect() for your own image."
+        )
     filename = f"{name}.png"
     return detect(
         demo / "target" / filename,
@@ -125,5 +130,11 @@ def evaluate(
             raise ValueError(f"Missing ground truth for {sample.name}")
         truth = sample.mask.squeeze().numpy().astype("uint8")
         mask = runner.predict_sample(sample, threshold=threshold).pred_mask
-        rows.append({"name": sample.name, "iou": compute_iou(mask, truth), "f1": compute_f1(mask, truth)})
+        rows.append(
+            {
+                "name": sample.name,
+                "iou": compute_iou(mask, truth),
+                "f1": compute_f1(mask, truth),
+            }
+        )
     return Evaluation(rows)

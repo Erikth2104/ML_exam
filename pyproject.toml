@@ -5,13 +5,16 @@ description = "Reproducing Detective SAM and evaluating edit localisation after 
 readme = "README.md"
 authors = [
     { name = "Erik Thoreplass", email = "erithor@stud.ntnu.no" },
-    { name = "Nick Heggø", email = "nickhe@stud.ntnu.no" }
+    { name = "Nick Heggø", email = "nickhe@stud.ntnu.no" },
 ]
 requires-python = ">=3.15"
 dependencies = [
+    # Workspace packages
     "dataset",
     "detective-sam",
     "detectivesam-inference",
+
+    # Notebook dependencies
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "opencv-python-headless>=5.1.0.95",
@@ -24,8 +27,11 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    # Notebook tools
     "ipywidgets>=8.1.9",
     "jupyterlab>=4.7.0",
+
+    # Code quality
     "ruff==0.17.8",
     "ty==1.5.0",
 ]
@@ -45,3 +51,6 @@ members = [
 dataset = { workspace = true }
 detective-sam = { workspace = true }
 detectivesam-inference = { workspace = true, editable = true }
+
+[tool.ruff]
+line-length = 100

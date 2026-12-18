@@ -45,7 +45,12 @@ def _download_magicbrush(root: Path) -> None:
         (root / role).mkdir(parents=True, exist_ok=True)
     for index in range(6):
         shard = f"data/test-{index:05d}-of-00006.parquet"
-        local = hf_hub_download("osunlp/MagicBrush", shard, repo_type="dataset", revision=MAGICBRUSH_REVISION)
+        local = hf_hub_download(
+            "osunlp/MagicBrush",
+            shard,
+            repo_type="dataset",
+            revision=MAGICBRUSH_REVISION,
+        )
         for batch in pq.ParquetFile(local).iter_batches(batch_size=32):
             for row in batch.to_pylist():
                 name = f"{row['img_id']}_{row['turn_index']}"
