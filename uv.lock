@@ -375,12 +375,14 @@ version = "0.1.0"
 source = { editable = "dataset-loader" }
 dependencies = [
     { name = "huggingface-hub" },
+    { name = "pillow" },
     { name = "pyarrow" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "huggingface-hub", specifier = ">=2.8.0" },
+    { name = "pillow", specifier = ">=13.0.0" },
     { name = "pyarrow", specifier = ">=26.0.1" },
 ]
 

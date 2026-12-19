@@ -5,13 +5,15 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from importlib.resources import files
 from pathlib import Path
 
 from dataset import MagicBrush, prepare
 
 
 class DatasetTests(unittest.TestCase):
-    def test_dataset_import_is_independent(self):
+    @staticmethod
+    def test_dataset_import_is_independent():
         subprocess.run(
             [
                 sys.executable,
@@ -29,7 +31,7 @@ class DatasetTests(unittest.TestCase):
             MagicBrush(split="train")
 
     def test_manifest_matches_original_experiment(self):
-        with Path(prepare.__file__).with_name("cocoglide_metadata.csv").open() as f:
+        with (files("dataset") / "cocoglide_metadata.csv").open() as f:
             names = [row["name"] for row in csv.DictReader(f)]
         self.assertEqual(len(set(names)), 512)
         with tempfile.TemporaryDirectory() as tmp:
