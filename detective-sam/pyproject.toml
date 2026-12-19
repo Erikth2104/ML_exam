@@ -12,7 +12,7 @@ dependencies = [
     "opencv-python-headless>=5.1.0.95",
     "pillow>=13.0.0",
     "sam2>=1.1.0",
-    # SAM2Transforms uses torch.jit.script, removed in PyTorch 2.16.
+    # Keep the PyTorch version range used for the published results.
     "torch>=2.5.1,<2.16",
     "torchvision>=0.20.1",
 ]

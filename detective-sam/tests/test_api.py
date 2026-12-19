@@ -39,7 +39,11 @@ class ApiTests(unittest.TestCase):
                 dataset = CocoGlide()
             load.assert_not_called()
             image = root / "target/test.png"
-            result = detective_sam.detect(image)
+            # Python 3.14+ does not support scripting the SAM2 input transforms.
+            with patch(
+                "torch.jit.script", side_effect=AssertionError("Unexpected TorchScript call")
+            ):
+                result = detective_sam.detect(image)
             np.testing.assert_array_equal(result.probability, probability)
             self.assertFalse(result.mask.any())
             self.assertTrue(detective_sam.detect(image, threshold=0.4).mask.all())

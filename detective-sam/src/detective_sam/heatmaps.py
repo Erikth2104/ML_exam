@@ -13,11 +13,11 @@ from detectivesam_inference.dataset import (
     build_sample_seed,
     build_streams,
     create_combined_mask,
+    image_transform,
     resize_triplet,
 )
 from detectivesam_inference.metrics import compute_f1, compute_iou
 from PIL import Image
-from sam2.utils.transforms import SAM2Transforms
 from torchvision.transforms.functional import to_tensor
 
 from .api import Detection, _runner
@@ -55,7 +55,7 @@ def prepare(
         )
         + seed_offset
     )
-    transforms = SAM2Transforms(resolution=config.img_size, mask_threshold=0.0)
+    transform = image_transform(config.img_size)
     streams = build_streams(
         target_image, config.perturbation_type, config.perturbation_intensity, seed
     )
@@ -79,8 +79,8 @@ def prepare(
         mask_path=item.mask,
         source_image=source_image,
         target_image=target_image,
-        orig=transforms.transforms(to_tensor(target_image)),
-        streams=[transforms.transforms(stream) for stream in streams],
+        orig=transform(to_tensor(target_image)),
+        streams=[transform(stream) for stream in streams],
         mask=torch.tensor(mask, dtype=torch.float32).unsqueeze(0),
     )
 

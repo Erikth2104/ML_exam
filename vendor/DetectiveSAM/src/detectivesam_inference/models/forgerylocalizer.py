@@ -6,7 +6,6 @@ from sam2.modeling.backbones.image_encoder import ImageEncoder
 from sam2.modeling.sam.mask_decoder import MaskDecoder
 from sam2.modeling.sam.prompt_encoder import PromptEncoder
 from sam2.modeling.sam2_base import SAM2Base
-from sam2.utils.transforms import SAM2Transforms
 from torch import nn
 from torch.nn import functional
 
@@ -62,7 +61,6 @@ class ForgeryLocalizer(nn.Module):
             dropout_rate=dropout_rate,
             max_streams=max_streams,
         )
-        self.transforms = SAM2Transforms(resolution=sam.image_size, mask_threshold=0.0)
 
     @staticmethod
     def _build_sam(
@@ -192,4 +190,7 @@ class ForgeryLocalizer(nn.Module):
             repeat_image=False,
             high_res_features=high_res_features,
         )
-        return self.transforms.postprocess_masks(mask_logits, torch.Size(self.output_resolution))
+        # With SAM2 hole filling and speckle removal disabled, only resizing remains.
+        return functional.interpolate(
+            mask_logits.float(), size=self.output_resolution, mode="bilinear", align_corners=False
+        )

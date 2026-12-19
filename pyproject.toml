@@ -38,7 +38,7 @@ dev = [
 ]
 
 [tool.uv]
-# SAM2Transforms uses torch.jit.script, removed in PyTorch 2.16.
+# Keep the PyTorch version range used for the published results.
 constraint-dependencies = ["torch<2.16"]
 
 [tool.uv.workspace]

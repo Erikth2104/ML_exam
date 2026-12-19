@@ -3,7 +3,6 @@
 import csv
 import os
 import time
-import warnings
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -14,10 +13,10 @@ from dataset.prepare import ROOT
 from detectivesam_inference.dataset import (
     build_sample_seed,
     build_streams,
+    image_transform,
     prepare_sample,
 )
 from PIL import Image, ImageOps
-from sam2.utils.transforms import SAM2Transforms
 from torchvision.transforms.functional import to_tensor
 
 from .experiments import SEED, evaluation_pairs, generator
@@ -171,11 +170,6 @@ class SharedEncoder(torch.nn.Module):
 
 class Predictor:
     def __init__(self):
-        warnings.filterwarnings(
-            "ignore",
-            message="`torch.jit.script` is not supported",
-            category=FutureWarning,
-        )
         self.runners = [load_detector(c, device=DEVICE) for c in CHECKPOINTS]
         a, b = self.runners
         self.config = a.config
@@ -187,7 +181,7 @@ class Predictor:
         ):
             assert getattr(a.config, key) == getattr(b.config, key)
         assert self.config.img_size == SIZE
-        self.normalize = SAM2Transforms(resolution=SIZE, mask_threshold=0.0).transforms
+        self.normalize = image_transform(SIZE)
         # Keep both projection layers, adapters and decoders independent.
         self.shared = SharedEncoder(a.model.encoder, b.model.encoder)
         for runner in self.runners:

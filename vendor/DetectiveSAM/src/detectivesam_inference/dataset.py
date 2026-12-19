@@ -8,8 +8,8 @@ import cv2
 import numpy as np
 import torch
 from PIL import Image
-from sam2.utils.transforms import SAM2Transforms
 from torch.utils.data import Dataset
+from torchvision.transforms import Normalize, Resize
 from torchvision.transforms.functional import to_tensor
 
 from detectivesam_inference.perturbations import (
@@ -148,6 +148,14 @@ def build_sample_seed(
     return int.from_bytes(digest[:8], byteorder="big", signed=False) % (2**31)
 
 
+def image_transform(resolution: int) -> torch.nn.Sequential:
+    """SAM2's tensor preprocessing in eager mode, without TorchScript."""
+    return torch.nn.Sequential(
+        Resize((resolution, resolution)),
+        Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
+    )
+
+
 def prepare_sample(
     source_path: str | Path,
     target_path: str | Path,
@@ -174,17 +182,17 @@ def prepare_sample(
         perturbation_type=perturbation_type,
         perturbation_intensity=perturbation_intensity,
     )
-    transforms = SAM2Transforms(resolution=img_size, mask_threshold=0.0)
+    transform = image_transform(img_size)
 
     orig_tensor = to_tensor(target_image)
-    orig = transforms.transforms(orig_tensor).unsqueeze(0).squeeze(0)
+    orig = transform(orig_tensor)
     streams_raw = build_streams(
         target_image=target_image,
         perturbation_type=perturbation_type,
         perturbation_intensity=perturbation_intensity,
         seed=sample_seed,
     )
-    streams = [transforms.transforms(stream).unsqueeze(0).squeeze(0) for stream in streams_raw]
+    streams = [transform(stream) for stream in streams_raw]
 
     mask_tensor = None
     if mask_image is not None:
