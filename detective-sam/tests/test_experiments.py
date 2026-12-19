@@ -123,9 +123,12 @@ class StatisticsTests(unittest.TestCase):
         test = [p for d in DATASETS for p in groups[d, "test"]]
         self.assertEqual(len(test), 400)
         work = list(jobs(groups))
-        self.assertEqual(len(work), 81 + 82 + 400 * 6 * 2)
+        self.assertEqual(len(work), len(validation) + 400 * 6 * 2)
         self.assertEqual(len(set(work)), len(work))
-        self.assertEqual([len(groups[d, "validation"]) for d in DATASETS], [81, 82])
+        self.assertEqual(len(groups["CocoGlide", "validation"]), 81)
+        # Cross-dataset overlap in the MagicBrush validation draw depends on the seed.
+        self.assertTrue(0 < len(groups["MagicBrush", "validation"]) <= 84)
+        self.assertEqual(groups, splits())
         self.assertTrue({p.coco_id for p in validation}.isdisjoint({p.coco_id for p in test}))
         labels = edit_types()
         for p in test:

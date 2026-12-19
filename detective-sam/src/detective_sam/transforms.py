@@ -8,6 +8,8 @@ import cv2
 import numpy as np
 from PIL import Image, ImageFilter
 
+from .experiments import generator
+
 PostProcess = Callable[[Image.Image, str], Image.Image]
 
 
@@ -33,7 +35,7 @@ def gaussian_blur(image: Image.Image, sigma: float) -> Image.Image:
 
 def pixel_noise(image: Image.Image, std: float) -> Image.Image:
     pixels = np.asarray(image, dtype=np.float32) / 255.0
-    rng = np.random.default_rng(zlib.crc32(image.tobytes()))
+    rng = generator(zlib.crc32(image.tobytes()))
     noisy = pixels + rng.normal(0.0, std, pixels.shape)
     return Image.fromarray((np.clip(noisy, 0.0, 1.0) * 255.0).round().astype(np.uint8))
 
@@ -55,7 +57,7 @@ def blur(sigma: float) -> PostProcess:
 
 def paired_noise(sigma: float) -> PostProcess:
     def apply(image: Image.Image, name: str) -> Image.Image:
-        rng = np.random.default_rng(zlib.crc32(name.encode()))
+        rng = generator(zlib.crc32(name.encode()))
         noisy = np.asarray(image, dtype=np.float64) + rng.normal(
             0.0, sigma, size=np.asarray(image).shape
         )

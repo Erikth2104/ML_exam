@@ -20,6 +20,7 @@ from PIL import Image, ImageOps
 from sam2.utils.transforms import SAM2Transforms
 from torchvision.transforms.functional import to_tensor
 
+from .experiments import SEED, evaluation_pairs, generator
 from .setup import auto_device, load_detector
 from .transforms import blur, jpeg_quality, paired_noise, rescale, resize_probability
 
@@ -57,11 +58,12 @@ class Photo:
         return ROOT / "data" / self.dataset.lower() / role / f"{self.name}.png"
 
     def cache(self, setting: str, role: str) -> Path:
-        return CACHE / self.dataset / setting / role / f"{self.name}.npz"
+        folder = f"noise-{SEED}" if setting == "noise" else setting
+        return CACHE / self.dataset / folder / role / f"{self.name}.npz"
 
 
 def splits() -> dict[tuple[str, str], list[Photo]]:
-    """Recreate Part C's two sequential draws, then exclude those photos from tuning."""
+    """Exclude both fixed evaluation sets from validation."""
     cocoglide = CocoGlide()
     magicbrush = MagicBrush(split="test")
     with (cocoglide.root / "manifest.csv").open() as handle:
@@ -70,18 +72,16 @@ def splits() -> dict[tuple[str, str], list[Photo]]:
     magic = [name for name in magicbrush.names if name.endswith("_1")]
     if (len(set(coco)), len(set(magic))) != (512, 535):
         raise ValueError("Prepare CocoGlide and the MagicBrush test set before running B.")
-    rng = np.random.default_rng(0)
+    pairs = evaluation_pairs()
     groups = {}
     for dataset, names in zip(DATASETS, (coco, magic)):
-        test = set(rng.choice(names, 200, replace=False).tolist())
+        test = set(pairs[dataset])
+        if not test <= set(names):
+            raise ValueError(f"Missing evaluation photos for {dataset}")
         if dataset == "CocoGlide":
             val = {r["name"] for r in rows if r["split"] == "val"} - test
         else:
-            val = set(
-                np.random.default_rng(0)
-                .choice(sorted(set(names) - test), 84, replace=False)
-                .tolist()
-            )
+            val = set(generator().choice(sorted(set(names) - test), 84, replace=False).tolist())
         assert not val & test and len(val) == 84 and len(test) == 200
         for split, selected in (("validation", val), ("test", test)):
             groups[dataset, split] = [Photo(dataset, str(n), split) for n in sorted(selected)]

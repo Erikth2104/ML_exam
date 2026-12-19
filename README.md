@@ -14,9 +14,9 @@ tuning can improve localisation without retraining the model.
 
 ## What we found
 
-**Changing the threshold made the biggest difference.** Detective SAM gives each pixel a score. By default, it marks a
-pixel as edited if the score exceeds 0.5. Choosing that cutoff on a separate set of photos improved mean overlap by
-0.026 on both datasets, with no extra predictions at test time.
+**Tuning the threshold alone improved localisation on both datasets.** By default, Detective SAM marks a pixel as edited
+if its score exceeds 0.5. Choosing that cutoff on separate validation photos increased mean overlap on processed images
+by 0.027 on CocoGlide and 0.023 on MagicBrush, with no extra predictions at test time.
 
 We also tried combining predictions. Our _full method_ averages the two released versions of Detective SAM on three
 views of each photo: the original, a mirror image and a smaller copy. We then apply the cutoff we chose for that
@@ -27,27 +27,31 @@ On edited photos we measure how closely the predicted region matches the actual 
 
 | Dataset    | Original IoU | Full IoU | Change in IoU (95% CI) | Unedited area flagged, original → full |
 | ---------- | -----------: | -------: | ---------------------: | -------------------------------------: |
-| CocoGlide  |        0.361 |    0.397 |  +0.037 [0.025, 0.049] |                          24.9% → 30.0% |
-| MagicBrush |        0.414 |    0.445 |  +0.032 [0.018, 0.046] |                          15.3% → 17.0% |
+| CocoGlide  |        0.360 |    0.396 |  +0.036 [0.024, 0.048] |                          25.0% → 30.0% |
+| MagicBrush |        0.416 |    0.434 |  +0.019 [0.004, 0.033] |                          15.3% → 14.2% |
 
 The averages cover five ways of processing a photo: JPEG at quality 75 or 50, resizing to half the resolution and back,
 blurring, and adding noise. We calculated the differences before rounding.
 
+The table gives individual bootstrap intervals. After Holm correction across the 14 primary tests, the gain over the
+original method was significant on CocoGlide (adjusted p < 0.001). The smaller gain on MagicBrush fell short of the 5%
+significance threshold (adjusted p = 0.063). On MagicBrush, the tuned ensemble without test-time augmentation performed
+best, reaching 0.455 IoU.
+
 ### Reading the figure
 
-The bottom row shows the numbers in the table as changes from the original method. Take the two teal circles for
-CocoGlide. On the left, the full method gained 0.037 IoU. On the right, it wrongly marked an extra 5.1 percentage points
-of each unedited photo on average, up from 24.9% to 30.0%. So a move to the right is good in the first panel and bad in
-the second. The orange squares show the same comparison for MagicBrush.
+The bottom row shows the changes in the table. On CocoGlide, the full method gained 0.036 IoU and wrongly marked an
+extra 5.0 percentage points of each unedited photo on average. On MagicBrush, the estimated IoU gain came with a 1.1
+percentage point decrease in falsely flagged area.
 
-![Mean changes in overlap and falsely flagged area by condition. Both datasets show better overlap but more falsely flagged area on average.](results/paired_changes.png)
+![The full method increases mean overlap on both datasets. The falsely flagged area rises on CocoGlide and falls on MagicBrush.](results/paired_changes.png)
 
 Zero means the two methods tied. The horizontal bars are 95% bootstrap confidence intervals. For example, the orange bar
 for blur on the left crosses zero, so we can't tell whether the full method helped or hurt on blurred MagicBrush photos.
 
-The _Clean_ row shows what happened without any extra processing. We left it out of the average, but it matters for
-interpreting the result: the full method also did better on clean photos. We can say it found edits more accurately on
-average, especially large ones. We can't say that compression or blur did less damage.
+The _Clean_ row shows what happened without any extra processing. The full method also scored higher on clean photos.
+The paired intervals for the reduction in IoU loss include zero on both datasets, so we can’t conclude that the method
+makes compression or blur less damaging.
 
 ## What we ran
 
@@ -69,9 +73,9 @@ the second mask covers only the sky. A model that finds both changes gets penali
 compares the individual masks with the union of all masks up to each turn. For the paired experiment we used only first
 edits, so there's no ambiguity about which change to score.
 
-We drew the pairs from sorted filenames with seed 0. Both datasets use COCO photos, so we excluded photo IDs from
-**either** test set when choosing thresholds. That left 81 CocoGlide and 82 MagicBrush validation photos. The
-[split table](results/splits.csv) lists every ID.
+Parts B and C use the same 200 fixed test pairs per dataset from the [split table](results/splits.csv). This keeps the
+MagicBrush photos aligned with our edit-type annotations. Both datasets use COCO photos, so we excluded photos from
+either test set when choosing thresholds. This left 81 CocoGlide and 84 MagicBrush validation photos.
 
 ### How we compared the methods
 
@@ -86,7 +90,7 @@ every distortion.
 
 [The analysis](detective-sam/src/detective_sam/analysis.py) matches observations by photo ID. We average the five
 processed scores for each photo before comparing methods, so five versions of one photo don't count as five independent
-observations. We used 10,000 bootstrap draws and 50,000 paired sign flips with seed 0. We applied Holm's correction
+observations. We used 10,000 bootstrap draws and 50,000 paired sign flips with seed 42. We applied Holm's correction
 separately to the 14 primary and 44 secondary tests.
 
 For the subgroup comparisons, we grouped edits by the share of the image they covered: small (up to 5%), medium (over 5%
@@ -113,6 +117,10 @@ You can check the numbers without downloading the models. These files come from 
 | [compute.csv](results/compute.csv)               | Device, prediction counts and inference time, excluding cache reads                       |
 
 ## Run it yourself
+
+The published run uses seed 42 in [experiments.toml](experiments.toml). After changing it, restart any open kernels.
+Part D records its [100 images per dataset](experiments/part_d_42.csv) in a separate file for each seed and reuses those
+filenames on later runs. The model keeps the authors’ per-image noise seeds.
 
 Install [uv](https://docs.astral.sh/uv/) and run the commands below from the repository root. The shortcuts use
 [mise](https://mise.jdx.dev/).
@@ -146,30 +154,22 @@ uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.
 Parts E, D and C write to `outputs/cocoglide/`, `outputs/magicbrush/` and `outputs/part_c/`. Parts B and A share
 `outputs/part_b/`.
 
-| Shortcut                | When to use it                                                                                             |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------- |
-| `mise run lab`          | Open JupyterLab.                                                                                           |
-| `mise run test`         | Run the unit tests. The split test needs the MagicBrush images from Part D.                                |
-| `mise run smoke`        | After E and D, test prediction through analysis on two photos per dataset and split using temporary files. |
-| `mise run improvements` | Run B and A in full after E and D, reusing any completed predictions.                                      |
+| Shortcut                | When to use it                                                                              |
+| ----------------------- | ------------------------------------------------------------------------------------------- |
+| `mise run lab`          | Open JupyterLab.                                                                            |
+| `mise run test`         | Run the unit tests. The split test needs the MagicBrush images from Part D.                 |
+| `mise run smoke`        | Test prediction through analysis on two photos per dataset and split using temporary files. |
+| `mise run improvements` | Run B and A, downloading missing inputs and reusing cached predictions.                     |
 
 ### Devices and cached predictions
 
-Part B picks a device automatically. We used the CPU for the results in this repository. To use the same backend after
-running E and D:
+Part B selects the device automatically. The published results used Apple Silicon (MPS). To request the same backend
+explicitly, run `PORTFOLIO_DEVICE=mps mise run improvements`. You can also choose `cpu` or `cuda` for Part B. A fixed
+seed does not guarantee identical predictions across devices.
 
-```sh
-PORTFOLIO_DEVICE=cpu mise run improvements
-```
-
-You can also choose `mps` on Apple Silicon or `cuda` on a supported GPU. This setting only controls Part B. A fixed seed
-doesn't guarantee identical predictions across devices. For example, on the noisy CocoGlide image `airplane_208901`,
-averaging all six predictions at a threshold of 0.5 gave 0.5147 IoU on CPU and 0.7266 on MPS. We could repeat both
-results, but one photo tells us little about the effect on the overall average.
-
-A full Part B cache takes about 29 GiB per device. Smoke runs and full runs share predictions on the same device. Part B
-stores the aligned maps as float32 arrays and writes each file only after the prediction is complete. Older caches
-without a device suffix stay on disk but aren't reused.
+A full Part B cache takes about 29 GiB per device. Smoke tests use temporary storage. Part B stores the aligned maps as
+float32 arrays and writes each file only after the prediction is complete. Parts B and C keep predictions for added
+noise separate by experiment seed.
 
 The cache name includes the device, weights revision and preprocessing version. If you change the inputs, weights or
 transformations, update the cache version in [predict.py](detective-sam/src/detective_sam/predict.py). Start a fresh

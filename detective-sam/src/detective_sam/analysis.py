@@ -5,6 +5,7 @@ from functools import lru_cache
 
 import numpy as np
 
+from detective_sam.experiments import generator
 from detective_sam.predict import DATASETS, OUT, SETTINGS
 from detective_sam.score import METHODS, write_csv
 
@@ -18,7 +19,7 @@ PERMUTATIONS = 50_000
 @lru_cache(maxsize=1)
 def resampling_weights(n: int, draws: int):
     """A row counts how often each of the n photos is sampled in one bootstrap draw."""
-    rng = np.random.default_rng(0)
+    rng = generator()
     return rng.multinomial(n, np.full(n, 1 / n), size=draws)
 
 
@@ -36,7 +37,7 @@ def paired_tests(differences, draws=PERMUTATIONS):
     """Two-sided paired randomisation tests of the mean difference, one per column."""
     diff = np.asarray(differences, dtype=float)
     observed = np.abs(diff.sum(axis=0))
-    rng = np.random.default_rng(0)
+    rng = generator()
     hits = np.zeros_like(observed, dtype=int)
     for start in range(0, draws, 1000):
         batch = min(1000, draws - start)

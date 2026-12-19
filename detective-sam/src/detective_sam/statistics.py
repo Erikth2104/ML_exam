@@ -4,9 +4,11 @@ import warnings
 
 import numpy as np
 
+from .experiments import SEED
+
 
 def bootstrap_interval(
-    values: np.ndarray, *, draws: int = 10_000, seed: int = 0
+    values: np.ndarray, *, draws: int = 10_000, seed: int = SEED
 ) -> tuple[float, float]:
     """Percentile interval for a mean, resampling images with replacement."""
     rng = np.random.default_rng(seed)
@@ -14,7 +16,7 @@ def bootstrap_interval(
     return interval(values[resamples].mean(axis=1))
 
 
-def resample_weights(count: int, seed: int = 0, *, draws: int = 10_000) -> np.ndarray:
+def resample_weights(count: int, seed: int = SEED, *, draws: int = 10_000) -> np.ndarray:
     """
     :return: a (draws, count) array; row b says how often each image was drawn in resample b
     """
