@@ -1,17 +1,10 @@
 """Download and prepare benchmark pairs without importing the inference stack."""
 
 import csv
-import io
-import urllib.request
-import zipfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from huggingface_hub import hf_hub_download
-
-COCOGLIDE_URL = "https://www.grip.unina.it/download/prog/TruFor/CocoGlide.zip"
-ROLE_COLUMNS = {"source": "real", "target": "fake", "mask": "mask"}
-
 
 # Editable workspace installs share the checkout. Standalone wheels use the
 # caller's working directory, never site-packages, for downloaded data.
@@ -22,19 +15,33 @@ ROOT = (
     else Path.cwd()
 )
 DATA = ROOT / "data"
+COCOGLIDE_REVISION = "275f045df7caa2544dd28de7fa86b044ab661bd0"
 MAGICBRUSH_REVISION = "6c254560879df7851233ea0fd2ae2a62764d0ef2"
 
 
 def _download_cocoglide(root: Path) -> None:
-    with urllib.request.urlopen(COCOGLIDE_URL) as response:
-        data = io.BytesIO(response.read())
-    with zipfile.ZipFile(data) as archive, archive.open("table.csv") as table:
-        for role in ROLE_COLUMNS:
-            (root / role).mkdir(parents=True, exist_ok=True)
-        for row in csv.DictReader(io.TextIOWrapper(table, encoding="utf-8")):
-            name = Path(row["real"]).stem.replace(" ", "_")
-            for role, column in ROLE_COLUMNS.items():
-                (root / role / f"{name}.png").write_bytes(archive.read(row[column]))
+    import pyarrow.parquet as pq
+
+    local = hf_hub_download(
+        "nebula/CocoGlide",
+        "data/glide-00000-of-00001.parquet",
+        repo_type="dataset",
+        revision=COCOGLIDE_REVISION,
+    )
+    for role in ("source", "target", "mask"):
+        (root / role).mkdir(parents=True, exist_ok=True)
+    for batch in pq.ParquetFile(local).iter_batches(batch_size=32):
+        for row in batch.to_pylist():
+            image = row["image"]
+            if row["label"] == 0:
+                name = Path(image["path"]).name.replace(" ", "_")
+                (root / "source" / name).write_bytes(image["bytes"])
+            else:
+                # Only the mask filename retains the matching source category and ID.
+                mask = row["mask"]
+                stem = Path(mask["path"]).stem.removesuffix("_mask").replace(" ", "_")
+                (root / "target" / f"{stem}.png").write_bytes(image["bytes"])
+                (root / "mask" / f"{stem}.png").write_bytes(mask["bytes"])
 
 
 def _download_magicbrush(root: Path) -> None:

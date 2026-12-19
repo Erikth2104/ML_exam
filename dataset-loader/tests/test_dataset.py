@@ -7,7 +7,10 @@ import tempfile
 import unittest
 from importlib.resources import files
 from pathlib import Path
+from unittest.mock import patch
 
+import pyarrow as pa
+import pyarrow.parquet as pq
 from dataset import MagicBrush, prepare
 
 
@@ -29,6 +32,40 @@ class DatasetTests(unittest.TestCase):
     def test_magicbrush_rejects_other_splits(self):
         with self.assertRaises(ValueError):
             MagicBrush(split="train")
+
+    def test_cocoglide_pairs_by_mask_name_and_reuses_cache(self):
+        rows = [
+            {
+                "label": 1,
+                "image": {"path": "glide_inpainting_val2017_114871_up.png", "bytes": b"edited"},
+                "mask": {"path": "dining table_114871_mask.png", "bytes": b"mask"},
+            },
+            {
+                "label": 0,
+                "image": {"path": "dining table_114871.png", "bytes": b"original"},
+                "mask": None,
+            },
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            shard = Path(tmp) / "glide.parquet"
+            pq.write_table(pa.Table.from_pylist(rows), shard)
+            root = Path(tmp) / "cocoglide"
+            with patch.object(prepare, "hf_hub_download", return_value=shard) as download:
+                for _ in range(2):
+                    names = prepare._prepare(root, 1, prepare._download_cocoglide)
+                    self.assertEqual(names, ["dining_table_114871"])
+                download.assert_called_once_with(
+                    "nebula/CocoGlide",
+                    "data/glide-00000-of-00001.parquet",
+                    repo_type="dataset",
+                    revision=prepare.COCOGLIDE_REVISION,
+                )
+            for role, expected in [
+                ("source", b"original"),
+                ("target", b"edited"),
+                ("mask", b"mask"),
+            ]:
+                self.assertEqual((root / role / "dining_table_114871.png").read_bytes(), expected)
 
     def test_manifest_matches_original_experiment(self):
         with (files("dataset") / "cocoglide_metadata.csv").open() as f:

@@ -91,8 +91,8 @@ separately to the 14 primary and 44 secondary tests.
 
 For the subgroup comparisons, we grouped edits by the share of the image they covered: small (up to 5%), medium (over 5%
 through 25%) or large (over 25%). CocoGlide uses GLIDE inpainting throughout, so we grouped edits by
-[object category](data/cocoglide/manifest.csv). For MagicBrush, we classified the 200 first-turn instructions as
-additions, removals, replacements or changes in appearance or state. We made
+[object category](dataset-loader/src/dataset/cocoglide_metadata.csv). For MagicBrush, we classified the 200 first-turn
+instructions as additions, removals, replacements or changes in appearance or state. We made
 [these labels](dataset-loader/src/dataset/magicbrush_types.csv) with AI assistance before comparing the groups. They're
 our annotations, not official MagicBrush labels. Some groups are small, so we treat the breakdown as descriptive.
 
@@ -128,9 +128,9 @@ uv run --locked jupyter lab
 
 The `-n` flag preserves any scores you've already generated. If the file exists, Part A will use those scores instead.
 
-For the full run, allow several hours on CPU and about 45 GB of free space. The first run downloads the model weights
-and MagicBrush test split. This command installs the locked dependencies and executes all five notebooks in order,
-saving their outputs in place:
+For the full run, allow several hours on CPU and about 45 GB of free space. The first run downloads the model weights,
+CocoGlide and the MagicBrush test split. This command installs the locked dependencies and executes all five notebooks
+in order, saving their outputs in place:
 
 ```sh
 mise run execute
@@ -180,9 +180,9 @@ cache after changing hardware or software too.
 - [Detective SAM](https://openreview.net/forum?id=GKJHPHNFIx): the [inference code](vendor/README.md) is in this
   repository. The notebooks download the [model weights](https://huggingface.co/Gertlek/DetectiveSAM) at a pinned
   revision. Keep the weights out of Git.
-- [CocoGlide via TruFor](https://github.com/grip-unina/TruFor#cocoglide-dataset): the repository includes the prepared
-  data and metadata. COCO annotations use CC BY 4.0. The photos have individual Flickr licences. See the
-  [archive README](data/downloads/cocoglide_raw/README.txt) and
-  [licence records](data/downloads/cocoglide_raw/licenses.json).
+- [CocoGlide via TruFor](https://github.com/grip-unina/TruFor#cocoglide-dataset) is downloaded from a
+  [pinned Hugging Face mirror](https://huggingface.co/datasets/nebula/CocoGlide/tree/275f045df7caa2544dd28de7fa86b044ab661bd0)
+  and cached in `data/cocoglide/`. The repository includes the experiment annotations and splits. COCO annotations use
+  CC BY 4.0. The photos have individual Flickr licences.
 - [MagicBrush](https://huggingface.co/datasets/osunlp/MagicBrush) by Zhang et al. (2023), CC BY 4.0. Part D extracts the
   six test shards at a pinned revision.
