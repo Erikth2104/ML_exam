@@ -1,2 +1,2 @@
 device,inputs,encoder_triplets,checkpoint_predictions,inference_seconds
-mps,4965,14895,29790,3080.1441228972253
+mps,4965,14895,29790,2451.022024334481
