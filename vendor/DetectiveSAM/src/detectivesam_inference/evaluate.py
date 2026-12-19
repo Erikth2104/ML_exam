@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
+import numpy as np
 from tqdm import tqdm
 
 from detectivesam_inference.dataset import PairDataset
@@ -48,9 +49,12 @@ def main() -> None:
     vis_dir.mkdir(parents=True, exist_ok=True)
 
     per_sample_results: list[dict[str, float | str | None]] = []
-    for index, sample in enumerate(tqdm(dataset, desc="Evaluating")):
+    for index in tqdm(range(len(dataset)), desc="Evaluating"):
+        sample = dataset[index]
         prediction = runner.predict_sample(sample, threshold=args.threshold)
-        gt_mask = sample.mask.squeeze().numpy().astype("uint8") if sample.mask is not None else None
+        gt_mask: np.ndarray | None = None
+        if sample.mask is not None:
+            gt_mask = sample.mask.squeeze().numpy().astype("uint8")
         per_sample_results.append(
             {
                 "name": sample.name,

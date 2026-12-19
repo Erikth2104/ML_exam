@@ -48,6 +48,7 @@ def predict_metrics(
         perturbation_intensity=runner.config.perturbation_intensity,
     )
     prediction = runner.predict_sample(sample, threshold=0.5)
+    assert sample.mask is not None
     true_mask = sample.mask.squeeze().numpy().astype("uint8")
     return compute_iou(prediction.pred_mask, true_mask), compute_f1(prediction.pred_mask, true_mask)
 
@@ -112,6 +113,7 @@ def test_baseline_cocoglide_eval_summary(
     per_sample_results: list[dict[str, float | str | None]] = []
     for sample in dataset:
         prediction = baseline_runner.predict_sample(sample, threshold=0.5)
+        assert sample.mask is not None
         true_mask = sample.mask.squeeze().numpy().astype("uint8")
         per_sample_results.append(
             {
@@ -135,6 +137,9 @@ def test_baseline_cocoglide_eval_summary(
         "tv_453722": (0.49576175830770386, 0.662888665997994),
     }
     for result in per_sample_results:
-        expected_iou, expected_f1 = expected_by_name[result["name"]]
-        assert_exact(result["iou"], expected_iou)
-        assert_exact(result["f1"], expected_f1)
+        name, iou, f1 = result["name"], result["iou"], result["f1"]
+        assert isinstance(name, str)
+        assert isinstance(iou, float) and isinstance(f1, float)
+        expected_iou, expected_f1 = expected_by_name[name]
+        assert_exact(iou, expected_iou)
+        assert_exact(f1, expected_f1)

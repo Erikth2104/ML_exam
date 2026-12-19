@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import torch
-import torch.nn.functional as F
 from sam2.build_sam import build_sam2
 from sam2.modeling.backbones.image_encoder import ImageEncoder
 from sam2.modeling.sam.mask_decoder import MaskDecoder
@@ -9,6 +8,7 @@ from sam2.modeling.sam.prompt_encoder import PromptEncoder
 from sam2.modeling.sam2_base import SAM2Base
 from sam2.utils.transforms import SAM2Transforms
 from torch import nn
+from torch.nn import functional
 
 from detectivesam_inference.models.adapters import MaskAdapter, SharedAdapter
 
@@ -41,7 +41,7 @@ class ForgeryLocalizer(nn.Module):
             output_resolution=output_resolution,
             device=device,
         )
-        self.no_mem_embed = sam.no_mem_embed if hasattr(sam, "no_mem_embed") else None
+        self.no_mem_embed: torch.Tensor | None = getattr(sam, "no_mem_embed", None)
         self.encoder: ImageEncoder = sam.image_encoder
         self.decoder: MaskDecoder = sam.sam_mask_decoder
         self.sam_prompt_encoder: PromptEncoder = sam.sam_prompt_encoder
@@ -138,20 +138,20 @@ class ForgeryLocalizer(nn.Module):
             for scale_idx in range(len(unadapted))
         ]
 
+    @staticmethod
     def _prepare_decoder_inputs(
-        self,
         adapted: FeaturePyramid,
         mask_prompt: torch.Tensor,
     ) -> tuple[torch.Tensor, FeaturePyramid, torch.Tensor]:
         # Preserve the original interpolation steps so inference stays bit-exact.
-        image_embeddings = F.interpolate(
+        image_embeddings = functional.interpolate(
             adapted[0],
             size=adapted[0].shape[-2:],
             mode="bilinear",
             align_corners=False,
         )
         high_res_features = [
-            F.interpolate(
+            functional.interpolate(
                 feature,
                 size=feature.shape[-2:],
                 mode="bilinear",
@@ -159,7 +159,7 @@ class ForgeryLocalizer(nn.Module):
             )
             for feature in adapted[1:]
         ]
-        mask_prompt = F.interpolate(
+        mask_prompt = functional.interpolate(
             mask_prompt,
             size=mask_prompt.shape[-2:],
             mode="nearest",
@@ -175,7 +175,8 @@ class ForgeryLocalizer(nn.Module):
             adapted, mask_prompt
         )
 
-        self.sam_prompt_encoder.image_embedding_size = image_embeddings.shape[-2:]
+        height, width = image_embeddings.shape[-2:]
+        self.sam_prompt_encoder.image_embedding_size = (height, width)
         sparse_prompt_embeddings, dense_prompt_embeddings = self.sam_prompt_encoder(
             points=None,
             boxes=None,

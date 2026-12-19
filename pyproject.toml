@@ -31,7 +31,8 @@ dev = [
     "ipywidgets>=8.1.9",
     "jupyterlab>=4.7.0",
 
-    # Code quality
+    # Tests and code quality
+    "pytest>=9.2.0",
     "ruff==0.17.8",
     "ty==1.5.0",
 ]

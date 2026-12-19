@@ -1,8 +1,8 @@
 from __future__ import annotations
 
 import torch
-import torch.nn.functional as F
 from torch import nn
+from torch.nn import functional
 
 FeaturePyramid = list[torch.Tensor]
 StreamPyramid = list[list[torch.Tensor]]
@@ -205,13 +205,13 @@ class FineProcessingBlock(nn.Module):
         coarse_logit = self.coarse_head(hidden)
         uncertainty_logit = self.uncertainty_head(hidden)
 
-        coarse_mask = F.interpolate(
+        coarse_mask = functional.interpolate(
             coarse_logit,
             size=output_size,
             mode="bilinear",
             align_corners=False,
         )
-        uncertainty_map = F.interpolate(
+        uncertainty_map = functional.interpolate(
             uncertainty_logit,
             size=output_size,
             mode="bilinear",
@@ -283,10 +283,10 @@ class FeatureFusionBlockSpatial(nn.Module):
                 *streams_unadapted[scale_idx],
             ]
             logits = att_head(torch.cat(streams, dim=1))
-            weights = F.softmax(logits, dim=1).unsqueeze(2)
+            weights = functional.softmax(logits, dim=1).unsqueeze(2)
             fused = (torch.stack(streams, dim=1) * weights).sum(dim=1)
             fused = projection(fused)
-            fused = F.interpolate(
+            fused = functional.interpolate(
                 fused,
                 size=output_size,
                 mode="bilinear",
@@ -359,13 +359,13 @@ class MaskAdapter(nn.Module):
         fused = self.feature_fusion(adapted, unadapted, streams_unadapted, output_size)
         hidden = self.coarse_processor(fused)
         if hidden.shape[-2:] != coarse_size:
-            hidden = F.adaptive_avg_pool2d(hidden, coarse_size)
+            hidden = functional.adaptive_avg_pool2d(hidden, coarse_size)
 
         hidden, coarse_mask, uncertainty_map = self.fine_processor(hidden, output_size)
-        attention_features = F.interpolate(
+        attention_features = functional.interpolate(
             hidden, size=output_size, mode="bilinear", align_corners=False
         )
-        low_features = F.interpolate(
+        low_features = functional.interpolate(
             unadapted[1], size=output_size, mode="bilinear", align_corners=False
         )
         refined_mask = self.refine_head(attention_features, low_features, coarse_mask)

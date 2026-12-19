@@ -3,9 +3,9 @@ from __future__ import annotations
 import io
 
 import torch
-import torch.nn.functional as F
-import torchvision.transforms.functional as TF
 from PIL import Image
+from torch.nn.functional import conv2d
+from torchvision.transforms.functional import to_pil_image, to_tensor
 
 
 def create_spatial_gaussian_kernel(
@@ -17,7 +17,7 @@ def create_spatial_gaussian_kernel(
     radius = kernel_size // 2
     coords = torch.arange(-radius, radius + 1, device=device, dtype=torch.float32)
     x_pos, y_pos = torch.meshgrid(coords, coords, indexing="ij")
-    gaussian = torch.exp(-(x_pos**2 + y_pos**2) / (2 * sigma**2))
+    gaussian = torch.exp(-(x_pos.square() + y_pos.square()) / (2 * sigma**2))
     gaussian /= gaussian.sum()
     return gaussian.view(1, 1, kernel_size, kernel_size).repeat(channels, 1, 1, 1)
 
@@ -35,7 +35,7 @@ def apply_spatial_gaussian_blur(
         reshaped = blurred.permute(0, 2, 1, 3, 4).reshape(
             batch_size * frames, channels, height, width
         )
-        reshaped = F.conv2d(reshaped, kernel, padding=padding, groups=channels)
+        reshaped = conv2d(reshaped, kernel, padding=padding, groups=channels)
         blurred = reshaped.reshape(batch_size, frames, channels, height, width).permute(
             0, 2, 1, 3, 4
         )
@@ -74,5 +74,5 @@ def apply_jpeg_compression(image: Image.Image, quality: int = 75) -> Image.Image
 
 
 def apply_jpeg_compression_to_tensor(image_tensor: torch.Tensor, quality: int) -> torch.Tensor:
-    image = TF.to_pil_image(image_tensor)
-    return TF.to_tensor(apply_jpeg_compression(image, quality=quality))
+    image = to_pil_image(image_tensor)
+    return to_tensor(apply_jpeg_compression(image, quality=quality))

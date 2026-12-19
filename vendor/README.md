@@ -8,7 +8,7 @@ Official inference and evaluation code for Lek et al., *Detective SAM: Adaptive 
 - Commit: `2ca86f12f6bab76ed693ddf105f7baa23f10b991`
 - License: MIT (`DetectiveSAM/LICENSE`)
 
-Local Python changes cover resource lookup and the corresponding test paths. Inference and scoring are unchanged. Only Python code lives in `DetectiveSAM/src/`. The original YAMLs in `DetectiveSAM/configs/share/detectivesam-inference/` install under the environment’s `share/detectivesam-inference/` directory. The [examples](DetectiveSAM/examples/) stay outside the library build. Run `uv sync --locked` from the portfolio root and follow the [CLI instructions](DetectiveSAM/README.md) to supply explicit example paths.
+Local changes cover resource paths, type annotations, imports and Pillow compatibility. Inference and scoring are unchanged. Only Python code lives in `DetectiveSAM/src/`. The original YAMLs in `DetectiveSAM/configs/share/detectivesam-inference/` install under the environment’s `share/detectivesam-inference/` directory. The [examples](DetectiveSAM/examples/) stay outside the library build. Run `uv sync --locked` from the portfolio root and follow the [CLI instructions](DetectiveSAM/README.md) to supply explicit example paths.
 
 Upstream specifies `torch<2.8`, which has no Python 3.15 wheels. The workspace uses torch 2.15 from `uv.lock` because SAM2 still calls `torch.jit.script`, which torch 2.16 removed.
 
@@ -22,7 +22,7 @@ The model weights (about 920 MB) are not in Git. `detective_sam.ensure_weights()
 
 ```bash
 uv run --locked python -c "import detective_sam; detective_sam.ensure_weights()"
-uv run --locked --with pytest pytest vendor/DetectiveSAM
+uv run --locked pytest vendor/DetectiveSAM
 ```
 
 The pytest configuration in `DetectiveSAM/pyproject.toml` deselects only `test_baseline_cocoglide_eval_summary` because it expects five CocoGlide demo pairs and upstream ships two.

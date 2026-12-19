@@ -7,10 +7,10 @@ from pathlib import Path
 import cv2
 import numpy as np
 import torch
-import torchvision.transforms.functional as TF
 from PIL import Image
 from sam2.utils.transforms import SAM2Transforms
 from torch.utils.data import Dataset
+from torchvision.transforms.functional import to_tensor
 
 from detectivesam_inference.perturbations import (
     add_gaussian_noise_deterministic,
@@ -81,14 +81,14 @@ def resize_triplet(
     mask_image: Image.Image | None,
     img_size: int,
 ) -> tuple[Image.Image, Image.Image, Image.Image | None]:
-    source_resized = source_image.resize((img_size, img_size), Image.BILINEAR)
-    target_resized = target_image.resize((img_size, img_size), Image.BILINEAR)
+    source_resized = source_image.resize((img_size, img_size), Image.Resampling.BILINEAR)
+    target_resized = target_image.resize((img_size, img_size), Image.Resampling.BILINEAR)
     if mask_image is None:
         return source_resized, target_resized, None
     return (
         source_resized,
         target_resized,
-        mask_image.resize((img_size, img_size), Image.NEAREST),
+        mask_image.resize((img_size, img_size), Image.Resampling.NEAREST),
     )
 
 
@@ -100,7 +100,7 @@ def build_streams(
 ) -> list[torch.Tensor]:
     perturbations = parse_perturbation_types(perturbation_type)
     params = compute_perturbation_params(perturbation_intensity)
-    orig_tensor = TF.to_tensor(target_image)
+    orig_tensor = to_tensor(target_image)
 
     streams: list[torch.Tensor] = []
     for perturbation in perturbations:
@@ -176,7 +176,7 @@ def prepare_sample(
     )
     transforms = SAM2Transforms(resolution=img_size, mask_threshold=0.0)
 
-    orig_tensor = TF.to_tensor(target_image)
+    orig_tensor = to_tensor(target_image)
     orig = transforms.transforms(orig_tensor).unsqueeze(0).squeeze(0)
     streams_raw = build_streams(
         target_image=target_image,
@@ -210,7 +210,7 @@ def prepare_sample(
     )
 
 
-class PairDataset(Dataset):
+class PairDataset(Dataset[PreparedSample]):
     def __init__(
         self,
         root_dir: str | Path,
