@@ -372,7 +372,7 @@ wheels = [
 [[package]]
 name = "dataset"
 version = "0.1.0"
-source = { editable = "dataset" }
+source = { editable = "dataset-loader" }
 dependencies = [
     { name = "huggingface-hub" },
     { name = "pyarrow" },
@@ -409,7 +409,7 @@ wheels = [
 [[package]]
 name = "detective-sam"
 version = "0.1.0"
-source = { editable = "detective_sam" }
+source = { editable = "detective-sam" }
 dependencies = [
     { name = "dataset" },
     { name = "detectivesam-inference" },
@@ -425,7 +425,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "dataset", editable = "dataset" },
+    { name = "dataset", editable = "dataset-loader" },
     { name = "detectivesam-inference", editable = "vendor/DetectiveSAM" },
     { name = "huggingface-hub", specifier = ">=2.8.0" },
     { name = "matplotlib", specifier = ">=3.11.2" },
@@ -1591,8 +1591,8 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "dataset", editable = "dataset" },
-    { name = "detective-sam", editable = "detective_sam" },
+    { name = "dataset", editable = "dataset-loader" },
+    { name = "detective-sam", editable = "detective-sam" },
     { name = "detectivesam-inference", editable = "vendor/DetectiveSAM" },
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "numpy", specifier = ">=2.5.5" },
