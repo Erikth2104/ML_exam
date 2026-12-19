@@ -146,12 +146,12 @@ uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.
 Parts E, D and C write to `outputs/cocoglide/`, `outputs/magicbrush/` and `outputs/part_c/`. Parts B and A share
 `outputs/part_b/`.
 
-| Shortcut                | When to use it                                                                                                                        |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| `mise run lab`          | Open JupyterLab.                                                                                                                      |
-| `mise run test`         | Run the unit tests. The split test needs the MagicBrush images from Part D.                                                           |
-| `mise run smoke`        | After E and D, try B and A on two validation and two test photos per dataset. The notebooks and tables go to `outputs/part_b/smoke/`. |
-| `mise run improvements` | Run B and A in full after E and D, reusing any completed predictions.                                                                 |
+| Shortcut                | When to use it                                                                                             |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `mise run lab`          | Open JupyterLab.                                                                                           |
+| `mise run test`         | Run the unit tests. The split test needs the MagicBrush images from Part D.                                |
+| `mise run smoke`        | After E and D, test prediction through analysis on two photos per dataset and split using temporary files. |
+| `mise run improvements` | Run B and A in full after E and D, reusing any completed predictions.                                      |
 
 ### Devices and cached predictions
 

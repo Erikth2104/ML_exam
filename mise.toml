@@ -15,12 +15,8 @@ description = "Run Parts B and A after the data and weights are available"
 run = "uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 --inplace part_b.ipynb part_a.ipynb"
 
 [tasks.smoke]
-description = "Run a small B/A comparison with separate outputs"
-env = { PORTFOLIO_SMOKE = "1" }
-run = """
-mkdir -p outputs/part_b/smoke
-uv run --locked jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=-1 --output-dir=outputs/part_b/smoke part_b.ipynb part_a.ipynb
-"""
+description = "Run the opt-in prediction and analysis integration test"
+run = "uv run --locked python -m unittest discover -s detective-sam/tests -p smoke.py -v"
 
 [tasks.test]
 description = "Run the dataset and Detective SAM tests"
