@@ -34,23 +34,21 @@ class DatasetTests(unittest.TestCase):
             MagicBrush(split="train")
 
     def test_cocoglide_pairs_by_mask_name_and_reuses_cache(self):
-        rows = [
+        table = pa.table(
             {
-                "label": 1,
-                "image": {"path": "glide_inpainting_val2017_114871_up.png", "bytes": b"edited"},
-                "mask": {"path": "dining table_114871_mask.png", "bytes": b"mask"},
-            },
-            {
-                "label": 0,
-                "image": {"path": "dining table_114871.png", "bytes": b"original"},
-                "mask": None,
-            },
-        ]
+                "label": [1, 0],
+                "image": [
+                    {"path": "glide_inpainting_val2017_114871_up.png", "bytes": b"edited"},
+                    {"path": "dining table_114871.png", "bytes": b"original"},
+                ],
+                "mask": [{"path": "dining table_114871_mask.png", "bytes": b"mask"}, None],
+            }
+        )
         with tempfile.TemporaryDirectory() as tmp:
             shard = Path(tmp) / "glide.parquet"
-            pq.write_table(pa.Table.from_pylist(rows), shard)
+            pq.write_table(table, shard)
             root = Path(tmp) / "cocoglide"
-            with patch.object(prepare, "hf_hub_download", return_value=shard) as download:
+            with patch("dataset.prepare.hf_hub_download", return_value=shard) as download:
                 for _ in range(2):
                     names = prepare._prepare(root, 1, prepare._download_cocoglide)
                     self.assertEqual(names, ["dining_table_114871"])

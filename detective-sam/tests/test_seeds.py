@@ -34,7 +34,7 @@ class ExperimentSeedTests(unittest.TestCase):
 
     def test_part_d_manifest(self):
         pools = {d: [str(i) for i in range(50)] for d in ("MagicBrush", "CocoGlide")}
-        with patch.object(experiments, "ROOT", self.root):
+        with patch("detective_sam.experiments.ROOT", self.root):
             sample = experiments.robustness_sample(pools, 10)
             for names in pools.values():
                 names.reverse()
