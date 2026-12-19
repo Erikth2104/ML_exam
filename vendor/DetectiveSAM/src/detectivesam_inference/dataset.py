@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import hashlib
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 import cv2
@@ -21,11 +21,22 @@ from detectivesam_inference.perturbations import (
 LEGACY_CONTRASTIVE_FLAG = False
 
 
+@dataclass(frozen=True)
+class ImagePair:
+    """Native images. Dataset and name are stable identities for the released noise protocol."""
+
+    name: str
+    target: Image.Image
+    source: Image.Image | None = None
+    mask: Image.Image | None = None
+    dataset: str = ""
+
+
 @dataclass
 class PreparedSample:
     name: str
-    source_path: Path
-    target_path: Path
+    source_path: Path | None
+    target_path: Path | None
     mask_path: Path | None
     source_image: Image.Image
     target_image: Image.Image
@@ -132,13 +143,33 @@ def build_sample_seed(
     perturbation_type: str,
     perturbation_intensity: float,
 ) -> int:
+    return _identity_seed(
+        source_path.parent.parent.name,
+        source_path.stem,
+        target_path.parent.parent.name,
+        target_path.stem,
+        mask_path.stem if mask_path is not None else "no-mask",
+        perturbation_type,
+        perturbation_intensity,
+    )
+
+
+def _identity_seed(
+    source_dataset: str,
+    source: str,
+    target_dataset: str,
+    target: str,
+    mask: str,
+    perturbation_type: str,
+    perturbation_intensity: float,
+) -> int:
     sample_key = "|".join(
         [
-            source_path.parent.parent.name,
-            source_path.stem,
-            target_path.parent.parent.name,
-            target_path.stem,
-            mask_path.stem if mask_path is not None else "no-mask",
+            source_dataset,
+            source,
+            target_dataset,
+            target,
+            mask,
             perturbation_type,
             f"{perturbation_intensity:.8f}",
             str(LEGACY_CONTRASTIVE_FLAG),
@@ -168,19 +199,52 @@ def prepare_sample(
     target_path = Path(target_path)
     mask_path = Path(mask_path) if mask_path is not None else None
 
-    source_image = Image.open(source_path).convert("RGB")
-    target_image = Image.open(target_path).convert("RGB")
-    mask_image = Image.open(mask_path) if mask_path is not None else None
-    source_image, target_image, mask_image = resize_triplet(
-        source_image, target_image, mask_image, img_size
+    with Image.open(source_path) as image:
+        source = image.convert("RGB")
+    with Image.open(target_path) as image:
+        target = image.convert("RGB")
+    mask = None
+    if mask_path is not None:
+        with Image.open(mask_path) as image:
+            mask = image.copy()
+    seed = build_sample_seed(
+        source_path, target_path, mask_path, perturbation_type, perturbation_intensity
     )
+    sample = prepare_pair(
+        ImagePair(target_path.stem, target, source, mask),
+        img_size,
+        perturbation_type,
+        perturbation_intensity,
+        seed=seed,
+    )
+    return replace(sample, source_path=source_path, target_path=target_path, mask_path=mask_path)
 
-    sample_seed = build_sample_seed(
-        source_path=source_path,
-        target_path=target_path,
-        mask_path=mask_path,
-        perturbation_type=perturbation_type,
-        perturbation_intensity=perturbation_intensity,
+
+def prepare_pair(
+    pair: ImagePair,
+    img_size: int,
+    perturbation_type: str,
+    perturbation_intensity: float,
+    *,
+    seed: int | None = None,
+) -> PreparedSample:
+    """Convert native images to fresh tensors without file access or global RNG changes."""
+    source = pair.source if pair.source is not None else pair.target
+    source_image, target_image, mask_image = resize_triplet(
+        source.convert("RGB"), pair.target.convert("RGB"), pair.mask, img_size
+    )
+    sample_seed = (
+        seed
+        if seed is not None
+        else _identity_seed(
+            pair.dataset,
+            pair.name,
+            pair.dataset,
+            pair.name,
+            pair.name if pair.mask is not None else "no-mask",
+            perturbation_type,
+            perturbation_intensity,
+        )
     )
     transform = image_transform(img_size)
 
@@ -206,10 +270,10 @@ def prepare_sample(
         mask_tensor = torch.tensor(binary_mask, dtype=torch.float32).unsqueeze(0)
 
     return PreparedSample(
-        name=target_path.stem,
-        source_path=source_path,
-        target_path=target_path,
-        mask_path=mask_path,
+        name=pair.name,
+        source_path=None,
+        target_path=None,
+        mask_path=None,
         source_image=source_image,
         target_image=target_image,
         orig=orig,

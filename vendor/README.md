@@ -8,9 +8,14 @@ Official inference and evaluation code for Lek et al., *Detective SAM: Adaptive 
 - Commit: `2ca86f12f6bab76ed693ddf105f7baa23f10b991`
 - License: MIT (`DetectiveSAM/LICENSE`)
 
-Local changes cover resource paths, type annotations, imports and Pillow compatibility. Inference and scoring are unchanged. Only Python code lives in `DetectiveSAM/src/`. The original YAMLs in `DetectiveSAM/configs/share/detectivesam-inference/` install under the environment’s `share/detectivesam-inference/` directory. The [examples](DetectiveSAM/examples/) stay outside the library build. Run `uv sync --locked` from the portfolio root and follow the [CLI instructions](DetectiveSAM/README.md) to supply explicit example paths.
+The portfolio API and the two [CLI commands](DetectiveSAM/src/detectivesam_inference/cli/) call the same
+[`predict_image`](DetectiveSAM/src/detectivesam_inference/runtime.py) and [`iter_predictions`](DetectiveSAM/src/detectivesam_inference/evaluation.py)
+functions. After syncing the workspace, use `uv run detective-sam-predict --help` or `uv run detective-sam-evaluate --help`.
+The commands handle terminal options, progress and file exports. Importing the library does not load the CLI.
 
-Upstream specifies `torch<2.8`, which has no Python 3.15 wheels. The workspace uses torch 2.15 from `uv.lock` because SAM2 still calls `torch.jit.script`, which torch 2.16 removed.
+Local changes separate model loading, image preparation, scoring and export. The [Python API](DetectiveSAM/API.md) documents which operations read or write files. Only Python code lives in `DetectiveSAM/src/`. The original YAMLs in `DetectiveSAM/configs/share/detectivesam-inference/` install under the environment’s `share/detectivesam-inference/` directory. The [examples](DetectiveSAM/examples/) stay outside the library build. Run `uv sync --locked` from the portfolio root and follow the [CLI instructions](DetectiveSAM/README.md) to supply explicit example paths.
+
+Upstream specifies `torch<2.8`, which has no Python 3.15 wheels. The workspace uses torch 2.15 from `uv.lock`. SAM2’s transform constructor calls `torch.jit.script`, which is unsupported on Python 3.14 and later. We run the same resize and normalization operations in eager mode. With both optional mask filters disabled, mask postprocessing reduces to bilinear interpolation.
 
 The newer torch changes the results only at mask boundaries. On all of CocoGlide with the `detective_sam` checkpoint, on the same machine, torch 2.15 and upstream's torch 2.7.1 give the same IoU on 479 of 512 images, differ by at most 0.00003 on the rest, and give the same mean IoU and F1 to six decimals.
 

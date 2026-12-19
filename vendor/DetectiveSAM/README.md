@@ -30,6 +30,9 @@ cd vendor/DetectiveSAM
 Run the commands below from this directory. The examples are available in the checkout only. The expected weight paths are documented in
 [checkpoints/README.md](configs/share/detectivesam-inference/checkpoints/README.md) and [sam2configs/README.md](configs/share/detectivesam-inference/sam2configs/README.md).
 
+See the [Python API](API.md) for in-memory evaluation. Both commands accept `--parameters`, `--sam-config` and
+`--sam-checkpoint` alongside `--checkpoint` for files outside the default layout.
+
 ## Poster Demo Flows
 
 ### 1. Live single-image demo
@@ -37,7 +40,7 @@ Run the commands below from this directory. The examples are available in the ch
 Place your image at `examples/user_image/demo_input.png`, then run:
 
 ```bash
-python -m detectivesam_inference.predict \
+detective-sam-predict \
   --checkpoint detective_sam \
   --target examples/user_image/demo_input.png \
   --output-dir outputs/poster_user_image
@@ -50,7 +53,7 @@ In this mode the CLI reuses the target image as its own source reference so the 
 Run the CocoGlide sample `banana_28809` with its original source and mask to reproduce the benchmark seed.
 
 ```bash
-python -m detectivesam_inference.predict \
+detective-sam-predict \
   --checkpoint detective_sam \
   --source examples/cocoglide/source/banana_28809.png \
   --target examples/cocoglide/target/banana_28809.png \
@@ -63,7 +66,7 @@ python -m detectivesam_inference.predict \
 Flux example:
 
 ```bash
-python -m detectivesam_inference.predict \
+detective-sam-predict \
   --checkpoint detective_sam_sota \
   --source examples/flux_test/source/548.png \
   --target examples/flux_test/target/548.png \
@@ -74,7 +77,7 @@ python -m detectivesam_inference.predict \
 Qwen example:
 
 ```bash
-python -m detectivesam_inference.predict \
+detective-sam-predict \
   --checkpoint detective_sam_sota \
   --source examples/qwen_test/source/166.png \
   --target examples/qwen_test/target/166.png \
@@ -87,7 +90,7 @@ python -m detectivesam_inference.predict \
 Use this to evaluate the bundled banana and train CocoGlide demo pairs.
 
 ```bash
-python -m detectivesam_inference.evaluate \
+detective-sam-evaluate \
   --checkpoint detective_sam \
   --dataset-root examples/cocoglide \
   --output-dir outputs/poster_eval_cocoglide \

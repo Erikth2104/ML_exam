@@ -40,6 +40,13 @@ def compute_f1(pred_mask: np.ndarray, true_mask: np.ndarray) -> float:
     return float(2 * precision * recall / (precision + recall))
 
 
+def score_mask(prediction: np.ndarray, truth: np.ndarray | None) -> dict[str, float | None]:
+    """Keep unlabelled examples in the report without assigning invented scores."""
+    if truth is None:
+        return {"iou": None, "f1": None}
+    return {"iou": compute_iou(prediction, truth), "f1": compute_f1(prediction, truth)}
+
+
 def summarize_results(
     results: list[dict[str, float | str | None]],
 ) -> dict[str, int | float | None]:

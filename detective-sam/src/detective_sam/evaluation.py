@@ -41,7 +41,7 @@ def evaluate_official(
         [
             sys.executable,
             "-m",
-            "detectivesam_inference.evaluate",
+            "detectivesam_inference.cli.evaluate",
             "--checkpoint",
             checkpoint,
             "--dataset-root",

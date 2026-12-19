@@ -1,22 +1,22 @@
 from __future__ import annotations
 
-from contextlib import nullcontext
+from contextlib import contextmanager, nullcontext
 from dataclasses import dataclass
 from pathlib import Path
+from threading import RLock
+from typing import TYPE_CHECKING
 
 import numpy as np
 import torch
-from hydra import initialize_config_dir
+from hydra import initialize_config_dir, version
 from hydra.core.global_hydra import GlobalHydra
 
-from detectivesam_inference.checkpoint import (
-    load_inference_config,
-    resolve_checkpoint_path,
-    resolve_repo_path,
-)
-from detectivesam_inference.dataset import PreparedSample
-from detectivesam_inference.models.forgerylocalizer import ForgeryLocalizer
+from detectivesam_inference.checkpoint import ModelSpec, resolve_model
+from detectivesam_inference.dataset import ImagePair, PreparedSample, prepare_pair, prepare_sample
 from detectivesam_inference.resources import REPO_ROOT
+
+if TYPE_CHECKING:
+    from detectivesam_inference.models.forgerylocalizer import ForgeryLocalizer
 
 
 @dataclass(frozen=True)
@@ -35,41 +35,51 @@ def select_device(device: str | None = None) -> torch.device:
     return torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
-_current_config_dir: str | None = None
+_model_lock = RLock()
 
 
-def initialize_sam2_config(config_dir: str | Path) -> None:
-    global _current_config_dir
-    config_dir = str(Path(config_dir).resolve())
-    hydra = GlobalHydra.instance()
-    if hydra.is_initialized():
-        if _current_config_dir == config_dir:
-            return
-        hydra.clear()
-    initialize_config_dir(config_dir=config_dir, version_base=None)
-    _current_config_dir = config_dir
+@contextmanager
+def _sam_configuration(directory: Path):
+    """Isolate SAM2's process-wide Hydra setup and restore the caller even on failure."""
+    with _model_lock:
+        previous = GlobalHydra.instance().hydra
+        previous_version = version.getbase()
+        GlobalHydra.instance().clear()
+        try:
+            with initialize_config_dir(config_dir=str(directory.resolve()), version_base=None):
+                yield
+        finally:
+            GlobalHydra.instance().clear()
+            if previous is not None:
+                GlobalHydra.instance().initialize(previous)
+            # Before Hydra's first use this can be its unspecified-version sentinel.
+            version.VersionBase.instance().version_base = previous_version
 
 
 class DetectiveSAMRunner:
     def __init__(
         self,
-        checkpoint_path: str | Path | None = None,
+        checkpoint_path: str | Path | ModelSpec | None = None,
         device: str | None = None,
     ) -> None:
-        self.repo_root = get_repo_root()
-        self.checkpoint_path = resolve_checkpoint_path(checkpoint_path, self.repo_root)
+        spec = (
+            checkpoint_path
+            if isinstance(checkpoint_path, ModelSpec)
+            else resolve_model(checkpoint_path)
+        )
+        self.checkpoint_path = spec.checkpoint
         self.device = select_device(device)
-        self.config = load_inference_config(self.checkpoint_path)
-        self.model = self._load_model()
+        self.config = spec.config
+        with _sam_configuration(spec.sam_config.parent), torch.random.fork_rng(devices=[]):
+            self.model = self._load_model(spec)
 
-    def _load_model(self) -> ForgeryLocalizer:
-        sam_config_path = resolve_repo_path(self.config.sam_config_file, self.repo_root)
-        sam_checkpoint_path = resolve_repo_path(self.config.sam_checkpoint, self.repo_root)
-        initialize_sam2_config(sam_config_path.parent)
+    def _load_model(self, spec: ModelSpec) -> ForgeryLocalizer:
+        # SAM2 initializes Hydra on import, so import it only inside our scoped context.
+        from detectivesam_inference.models.forgerylocalizer import ForgeryLocalizer
 
         model = ForgeryLocalizer(
-            sam_config=sam_config_path.name,
-            sam_checkpoint=str(sam_checkpoint_path),
+            sam_config=spec.sam_config.name,
+            sam_checkpoint=str(spec.sam_checkpoint),
             prompt_dim=self.config.prompt_dim,
             downscale=self.config.downscale,
             dropout_rate=self.config.dropout_rate,
@@ -106,3 +116,31 @@ class DetectiveSAMRunner:
         probability = torch.sigmoid(logits).squeeze().detach().cpu().numpy()
         pred_mask = (probability > threshold).astype("uint8")
         return PredictionResult(probability=probability, pred_mask=pred_mask)
+
+
+def predict_image(
+    runner: DetectiveSAMRunner,
+    target: str | Path | ImagePair,
+    *,
+    source: str | Path | None = None,
+    mask: str | Path | None = None,
+    threshold: float = 0.5,
+) -> tuple[PreparedSample, PredictionResult]:
+    """Prepare an image with the loaded checkpoint's settings and predict its mask."""
+    config = runner.config
+    if isinstance(target, ImagePair):
+        if source is not None or mask is not None:
+            raise ValueError("Supply the source and mask on the ImagePair")
+        sample = prepare_pair(
+            target, config.img_size, config.perturbation_type, config.perturbation_intensity
+        )
+    else:
+        sample = prepare_sample(
+            source_path=target if source is None else source,
+            target_path=target,
+            mask_path=mask,
+            img_size=config.img_size,
+            perturbation_type=config.perturbation_type,
+            perturbation_intensity=config.perturbation_intensity,
+        )
+    return sample, runner.predict_sample(sample, threshold=threshold)
