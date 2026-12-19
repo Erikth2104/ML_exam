@@ -37,10 +37,6 @@ dev = [
     "ty==1.5.0",
 ]
 
-[tool.uv]
-# Keep the PyTorch version range used for the published results.
-constraint-dependencies = ["torch<2.16"]
-
 [tool.uv.workspace]
 members = [
     "dataset-loader",

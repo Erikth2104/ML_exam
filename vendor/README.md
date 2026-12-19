@@ -15,9 +15,9 @@ The commands handle terminal options, progress and file exports. Importing the l
 
 Local changes separate model loading, image preparation, scoring and export. The [Python API](DetectiveSAM/API.md) documents which operations read or write files. Only Python code lives in `DetectiveSAM/src/`. The original YAMLs in `DetectiveSAM/configs/share/detectivesam-inference/` install under the environment’s `share/detectivesam-inference/` directory. The [examples](DetectiveSAM/examples/) stay outside the library build. Run `uv sync --locked` from the portfolio root and follow the [CLI instructions](DetectiveSAM/README.md) to supply explicit example paths.
 
-Upstream specifies `torch<2.8`, which has no Python 3.15 wheels. The workspace uses torch 2.15 from `uv.lock`. SAM2’s transform constructor calls `torch.jit.script`, which is unsupported on Python 3.14 and later. We run the same resize and normalization operations in eager mode. With both optional mask filters disabled, mask postprocessing reduces to bilinear interpolation.
+Upstream specifies `torch<2.8`, which has no Python 3.15 wheels. The workspace pins its PyTorch version in `uv.lock`. SAM2’s transform constructor calls `torch.jit.script`, which is unsupported on Python 3.14 and later. We run the same resize and normalization operations in eager mode. With both optional mask filters disabled, mask postprocessing reduces to bilinear interpolation.
 
-The newer torch changes the results only at mask boundaries. On all of CocoGlide with the `detective_sam` checkpoint, on the same machine, torch 2.15 and upstream's torch 2.7.1 give the same IoU on 479 of 512 images, differ by at most 0.00003 on the rest, and give the same mean IoU and F1 to six decimals.
+The following comparison was measured with PyTorch 2.15. On all of CocoGlide with the `detective_sam` checkpoint, on the same machine, torch 2.15 and upstream's torch 2.7.1 give the same IoU on 479 of 512 images, differ by at most 0.00003 on the rest, and give the same mean IoU and F1 to six decimals.
 
 ### Weights
 
