@@ -1,9 +1,10 @@
 """Shared model weights and device selection."""
 
 from functools import cache
+from pathlib import Path
 
 import torch
-from detectivesam_inference import DetectiveSAMRunner
+from detectivesam_inference import DetectiveSAMRunner, ModelSpec
 from detectivesam_inference.checkpoint import CHECKPOINT_ALIASES
 from detectivesam_inference.resources import WEIGHTS_ROOT
 from huggingface_hub import hf_hub_download
@@ -30,8 +31,9 @@ def auto_device() -> str:
 
 
 def load_detector(
-    checkpoint: str = "detective_sam", device: str | None = None
+    checkpoint: str | Path | ModelSpec = "detective_sam", device: str | None = None
 ) -> DetectiveSAMRunner:
     """Build an independent runner for experiments that modify the model."""
-    ensure_weights()
+    if isinstance(checkpoint, str) and checkpoint in CHECKPOINT_ALIASES:
+        ensure_weights()
     return DetectiveSAMRunner(checkpoint_path=checkpoint, device=device or auto_device())

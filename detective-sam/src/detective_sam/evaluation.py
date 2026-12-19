@@ -1,21 +1,19 @@
-"""Run the released evaluation script and align scores by image name."""
+"""Evaluate paired robustness experiments and align scores by image name."""
 
 import json
-import os
-import subprocess
-import sys
 from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
-from dataset.pairs import paired_copy
+from dataset.pairs import paired_images
+from detectivesam_inference import ImagePair
 from detectivesam_inference.dataset import PairDataset, create_combined_mask
+from detectivesam_inference.evaluation import Scores
 from PIL import Image
 
-from .setup import auto_device, ensure_weights
+from .api import evaluate
 
-Scores = dict[str, dict[str, float]]
 SettingScores = dict[str, dict[str, Scores]]
 
 
@@ -25,49 +23,6 @@ def read_scores(directory: Path) -> Scores:
     return {
         sample["name"]: {"iou": sample["iou"], "f1": sample["f1"]} for sample in summary["samples"]
     }
-
-
-def evaluate_official(
-    checkpoint: str,
-    dataset_root: Path,
-    output_dir: Path,
-    *,
-    threshold: float = 0.5,
-    device: str | None = None,
-) -> Scores:
-    """Run the official evaluator on the requested device, defaulting to MPS, CUDA, then CPU."""
-    ensure_weights()
-    result = subprocess.run(
-        [
-            sys.executable,
-            "-m",
-            "detectivesam_inference.cli.evaluate",
-            "--checkpoint",
-            checkpoint,
-            "--dataset-root",
-            str(dataset_root),
-            "--output-dir",
-            str(output_dir),
-            "--num-visualizations",
-            "0",
-            "--threshold",
-            str(threshold),
-            "--device",
-            auto_device() if device is None else device,
-        ],
-        check=False,  # Include the dataset path in the error below.
-        capture_output=True,
-        text=True,
-        # The script's progress bar is UTF-8; without this, Windows decodes it as cp1252 and fails.
-        encoding="utf-8",
-        errors="replace",
-        # Any operation MPS lacks runs on the CPU instead of failing.
-        env={**os.environ, "PYTORCH_ENABLE_MPS_FALLBACK": "1"},
-    )
-    if result.returncode != 0:
-        raise RuntimeError(f"evaluation failed for {dataset_root}:\n{result.stderr}")
-
-    return read_scores(output_dir)
 
 
 def mask_for(root: Path, name: str) -> np.ndarray:
@@ -118,13 +73,18 @@ class RobustnessStudy:
     ) -> SettingScores:
         scores: SettingScores = {checkpoint: {} for checkpoint in self.checkpoints}
         for dataset, root in self.datasets.items():
-            with paired_copy(root, self.names[dataset], change) as copy:
-                for checkpoint in self.checkpoints:
-                    scores[checkpoint][dataset] = evaluate_official(
-                        checkpoint,
-                        copy,
-                        self.output / checkpoint / setting / root.name,
-                        threshold=threshold,
-                        device=self.device,
+            for checkpoint in self.checkpoints:
+                pairs = (
+                    ImagePair(name, target, source, mask, dataset=root.name)
+                    for name, source, target, mask in paired_images(
+                        root, self.names[dataset], change
                     )
+                )
+                scores[checkpoint][dataset] = evaluate(
+                    pairs,
+                    checkpoint=checkpoint,
+                    output_dir=self.output / checkpoint / setting / root.name,
+                    threshold=threshold,
+                    device=self.device,
+                ).by_name
         return scores

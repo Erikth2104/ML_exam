@@ -1,7 +1,7 @@
 """Native-image perturbations, cumulative masks and cached per-image statistics."""
 
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 import numpy as np
@@ -9,19 +9,18 @@ import torch
 from dataset.pairs import Item
 from detectivesam_inference.checkpoint import InferenceConfig
 from detectivesam_inference.dataset import (
+    ImagePair,
     PreparedSample,
     build_sample_seed,
-    build_streams,
     create_combined_mask,
-    image_transform,
-    resize_triplet,
+    prepare_pair,
 )
 from detectivesam_inference.metrics import compute_f1, compute_iou
 from PIL import Image
-from torchvision.transforms.functional import to_tensor
 
 from .api import Detection, _runner
-from .transforms import PostProcess, resize_mask
+from .setup import auto_device
+from .transforms import PostProcess
 
 
 def prepare(
@@ -35,53 +34,35 @@ def prepare(
     :param seed_offset: added to the official seed of the model's noise stream; 0 gives the official predictions
     :return: the sample the runner expects; an authentic image gets an all-zero mask
     """
-    source_image = Image.open(item.source).convert("RGB")
-    target_image = Image.open(item.target).convert("RGB")
+    with Image.open(item.source) as image:
+        source = image.convert("RGB")
+    with Image.open(item.target) as image:
+        target = image.convert("RGB")
     if post is not None:
-        target_image = post(target_image, item.name)
-    mask_image = Image.open(item.mask) if item.mask is not None else None
-    source_image, target_image, mask_image = resize_triplet(
-        source_image, target_image, mask_image, config.img_size
+        target = post(target, item.name)
+    mask = None
+    if item.mask is not None:
+        with Image.open(item.mask) as image:
+            mask = image.copy()
+    seed = build_sample_seed(
+        item.source, item.target, item.mask, config.perturbation_type, config.perturbation_intensity
     )
-
-    # The seed of the noise stream depends only on the paths, so post-processing leaves it unchanged.
-    seed = (
-        build_sample_seed(
-            item.source,
-            item.target,
-            item.mask,
-            config.perturbation_type,
-            config.perturbation_intensity,
-        )
-        + seed_offset
+    sample = prepare_pair(
+        ImagePair(item.name, target, source, mask),
+        config.img_size,
+        config.perturbation_type,
+        config.perturbation_intensity,
+        seed=seed + seed_offset,
     )
-    transform = image_transform(config.img_size)
-    streams = build_streams(
-        target_image, config.perturbation_type, config.perturbation_intensity, seed
-    )
-
-    if mask_image is None:
-        mask = np.zeros((config.img_size, config.img_size), dtype=np.uint8)
-    else:
-        mask = create_combined_mask(np.array(mask_image))
-        if mask.shape != (config.img_size, config.img_size):
-            mask = resize_mask(mask, config.img_size)
-        for earlier in item.earlier_masks:
-            earlier_image = Image.open(earlier).resize(
-                (config.img_size, config.img_size), Image.Resampling.NEAREST
-            )
-            mask = np.bitwise_or(mask, create_combined_mask(np.array(earlier_image)))
-
-    return PreparedSample(
-        name=item.name,
-        source_path=item.source,
-        target_path=item.target,
-        mask_path=item.mask,
-        source_image=source_image,
-        target_image=target_image,
-        orig=transform(to_tensor(target_image)),
-        streams=[transform(stream) for stream in streams],
-        mask=torch.tensor(mask, dtype=torch.float32).unsqueeze(0),
+    # Authentic photos have an empty mask. Later turns include all prior edits.
+    size = (config.img_size, config.img_size)
+    truth = sample.mask if sample.mask is not None else torch.zeros((1, *size))
+    for earlier in item.earlier_masks:
+        with Image.open(earlier) as image:
+            previous = create_combined_mask(np.array(image.resize(size, Image.Resampling.NEAREST)))
+        truth = torch.maximum(truth, torch.from_numpy(previous).unsqueeze(0))
+    return replace(
+        sample, source_path=item.source, target_path=item.target, mask_path=item.mask, mask=truth
     )
 
 
@@ -105,7 +86,7 @@ class HeatmapStudy:
     def detect(
         self, checkpoint: str, item: Item, post: PostProcess | None = None, seed_offset: int = 0
     ) -> Detection:
-        runner = _runner(checkpoint)
+        runner = _runner(checkpoint, auto_device())
         sample = prepare(item, runner.config, post, seed_offset)
         prediction = runner.predict_sample(sample, threshold=self.threshold)
         return Detection(prediction.probability, prediction.pred_mask, sample, str(runner.device))

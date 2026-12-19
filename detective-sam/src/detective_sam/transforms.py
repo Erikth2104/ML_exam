@@ -75,9 +75,5 @@ def residual_features(image: np.ndarray, sigma: float, windows: tuple[int, ...])
     return np.stack(local_levels, axis=-1).reshape(-1, len(windows)) - image_level
 
 
-def resize_mask(mask: np.ndarray, size: int) -> np.ndarray:
-    return cv2.resize(mask, (size, size), interpolation=cv2.INTER_NEAREST)
-
-
 def resize_probability(probability: np.ndarray, size: int) -> np.ndarray:
     return cv2.resize(probability, (size, size), interpolation=cv2.INTER_LINEAR)

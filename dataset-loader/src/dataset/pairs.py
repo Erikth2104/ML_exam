@@ -1,11 +1,8 @@
-"""Paths for matched benchmark images and isolated copies for the official evaluator."""
+"""Paths and native-resolution image pairs for benchmark experiments."""
 
-import shutil
-from collections.abc import Callable, Generator
-from contextlib import contextmanager
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass
 from pathlib import Path
-from tempfile import TemporaryDirectory
 
 from PIL import Image
 
@@ -64,30 +61,21 @@ def authentic_items(root: Path, names: list[str]) -> list[Item]:
     ]
 
 
-@contextmanager
-def paired_copy(
+def paired_images(
     root: Path, names: list[str], change: Callable[[Image.Image], Image.Image] | None = None
-) -> Generator[Path]:
-    """Transform only the target. Keep the dataset directory name used by SAM's seed."""
-    with TemporaryDirectory() as temp:
-        copy = Path(temp) / root.name
-        for role in ("source", "target", "mask"):
-            (copy / role).mkdir(parents=True)
-        for name in names:
-            filename = f"{name}.png"
-            if Path(filename).name != filename:
-                raise ValueError(f"Expected an image stem, got {name!r}")
-            for role in ("source", "mask"):
-                shutil.copyfile(root / role / filename, copy / role / filename)
-            with Image.open(root / "mask" / filename) as mask:
-                size = mask.size
-            with Image.open(root / "target" / filename) as original:
-                image = original.convert("RGB")
-            if image.size != size:
-                raise ValueError(f"Image and mask sizes differ for {name}")
-            if change is not None:
-                image = change(image)
-            if image.size != size:
-                raise ValueError(f"Transform changed dimensions for {name}")
-            image.save(copy / "target" / filename)
-        yield copy
+) -> Iterator[tuple[str, Image.Image, Image.Image, Image.Image]]:
+    """Stream the selected native pairs with only the target transformed."""
+    for name in names:
+        filename = f"{name}.png"
+        if Path(filename).name != filename:
+            raise ValueError(f"Expected an image stem, got {name!r}")
+        source, target = load_pair(root, name)
+        with Image.open(root / "mask" / filename) as original:
+            mask = original.copy()
+        if target.size != mask.size:
+            raise ValueError(f"Image and mask sizes differ for {name}")
+        if change is not None:
+            target = change(target)
+        if target.size != mask.size:
+            raise ValueError(f"Transform changed dimensions for {name}")
+        yield name, source, target, mask

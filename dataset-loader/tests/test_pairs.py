@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from dataset.pairs import authentic_items, cumulative_items, paired_copy
+from dataset.pairs import authentic_items, cumulative_items, paired_images
 from PIL import Image, ImageOps
 
 
@@ -18,26 +18,18 @@ class PairTests(unittest.TestCase):
         self.assertEqual(original.source, original.target)
         self.assertIsNone(original.mask)
 
-    def test_transform_only_changes_the_copied_target(self):
+    def test_transform_only_changes_the_streamed_target(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp) / "cocoglide"
             for role in ("source", "target", "mask"):
                 (root / role).mkdir(parents=True)
                 Image.new("RGB", (3, 4), "black").save(root / role / "test.png")
-            with paired_copy(root, ["test"], ImageOps.invert) as copy:
-                self.assertEqual(copy.name, root.name)
-                for role in ("source", "mask"):
-                    self.assertEqual(
-                        (root / role / "test.png").read_bytes(),
-                        (copy / role / "test.png").read_bytes(),
-                    )
-                with Image.open(copy / "target/test.png") as target:
-                    self.assertEqual(target.getpixel((0, 0)), (255, 255, 255))
-            self.assertFalse(copy.exists())
+            [(name, source, target, mask)] = paired_images(root, ["test"], ImageOps.invert)
+            self.assertEqual(name, "test")
+            self.assertEqual(source.getpixel((0, 0)), (0, 0, 0))
+            self.assertEqual(mask.getpixel((0, 0)), (0, 0, 0))
+            self.assertEqual(target.getpixel((0, 0)), (255, 255, 255))
             with Image.open(root / "target/test.png") as original:
                 self.assertEqual(original.getpixel((0, 0)), (0, 0, 0))
-            with (
-                self.assertRaises(ValueError),
-                paired_copy(root, ["test"], lambda im: im.resize((1, 1))),
-            ):
-                self.fail("A resized mask pair must be rejected before use")
+            with self.assertRaises(ValueError):
+                list(paired_images(root, ["test"], lambda im: im.resize((1, 1))))

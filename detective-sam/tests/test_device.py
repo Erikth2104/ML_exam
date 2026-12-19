@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import detective_sam
 import torch
+from detective_sam import api
 
 
 class DeviceTests(unittest.TestCase):
@@ -53,7 +54,8 @@ class DeviceTests(unittest.TestCase):
             ):
                 self.assertEqual(detective_sam.auto_device(), expected)
 
-    def test_official_evaluator_device(self):
+    def test_evaluation_device(self):
+        self.addCleanup(api._runner.cache_clear)
         for mps, cuda, override, expected in [
             (True, False, None, "mps"),
             (False, True, None, "cuda"),
@@ -64,14 +66,20 @@ class DeviceTests(unittest.TestCase):
                 self.subTest(mps=mps, cuda=cuda, override=override),
                 patch.object(torch.backends.mps, "is_available", return_value=mps),
                 patch.object(torch.cuda, "is_available", return_value=cuda),
-                patch("detective_sam.evaluation.ensure_weights"),
-                patch("detective_sam.evaluation.read_scores", return_value={}),
-                patch("detective_sam.evaluation.subprocess.run") as run,
+                patch("detective_sam.api.load_detector") as load,
+                patch("detectivesam_inference.evaluation.PairDataset", return_value=[]),
             ):
-                run.return_value.returncode = 0
-                detective_sam.evaluate_official(
-                    "detective_sam", Path("images"), Path("results"), device=override
-                )
-                command = run.call_args.args[0]
-                self.assertEqual(command.count("--device"), 1)
-                self.assertEqual(command[command.index("--device") + 1], expected)
+                api._runner.cache_clear()
+                detective_sam.evaluate(Path("images"), device=override)
+                load.assert_called_once_with("detective_sam", device=expected)
+
+    def test_runner_cache_separates_devices(self):
+        api._runner.cache_clear()
+        self.addCleanup(api._runner.cache_clear)
+        with (
+            patch("detective_sam.api.load_detector") as load,
+            patch("detectivesam_inference.evaluation.PairDataset", return_value=[]),
+        ):
+            for device in ("cpu", "cuda", "cpu"):
+                detective_sam.evaluate(Path("images"), device=device)
+            self.assertEqual(load.call_count, 2)

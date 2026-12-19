@@ -1,5 +1,6 @@
 """Offline checks for the public API, without requiring model weights or datasets."""
 
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,6 +11,7 @@ import detective_sam
 import numpy as np
 from dataset import CocoGlide
 from detective_sam import api
+from detective_sam.evaluation import RobustnessStudy, read_scores
 from PIL import Image
 
 
@@ -52,4 +54,58 @@ class ApiTests(unittest.TestCase):
             self.assertEqual(scores.summary()["num_samples"], 1)
             self.assertEqual(scores.summary()["mean_iou"], 1.0)
             self.assertEqual(scores.summary()["mean_f1"], 1.0)
-            load.assert_called_once_with("detective_sam")
+            self.assertEqual(scores.by_name, {"test": {"iou": 1.0, "f1": 1.0}})
+            self.assertFalse((root / "summary.json").exists())
+            runner.checkpoint_path = root / "example.pth"
+            out = root / "results"
+            with (
+                patch("subprocess.run", side_effect=AssertionError("Unexpected subprocess")),
+                patch.object(Path, "read_text", side_effect=AssertionError("Unexpected readback")),
+            ):
+                study = RobustnessStudy({"test": root}, {"test": ["test"]}, ["detective_sam"], out)
+                clean = study.scores_after("clean")
+                changed = study.scores_after("low", threshold=0.4)
+            self.assertEqual(clean["detective_sam"]["test"], scores.by_name)
+            self.assertEqual(changed["detective_sam"]["test"]["test"]["iou"], 0.0)
+            saved = out / "detective_sam" / "clean" / root.name
+            self.assertEqual(read_scores(saved), scores.by_name)
+            payload = json.loads((saved / "summary.json").read_text())
+            self.assertEqual(payload["summary"], scores.summary())
+            self.assertEqual(payload["samples"], scores.per_image)
+            self.assertEqual(payload["threshold"], 0.5)
+            load.assert_called_once_with("detective_sam", device=detective_sam.auto_device())
+
+    def test_explicit_model_skips_download_and_cache_can_be_cleared(self):
+        from detectivesam_inference import parse_inference_config
+
+        spec = detective_sam.ModelSpec(
+            Path("detector.pth"),
+            parse_inference_config({"img_size": 16}),
+            Path("model.yaml"),
+            Path("encoder.pt"),
+        )
+        pair = detective_sam.ImagePair(
+            "example", target=Image.new("RGB", (16, 16)), mask=Image.new("L", (16, 16))
+        )
+        detective_sam.clear_model_cache()
+        self.addCleanup(detective_sam.clear_model_cache)
+        with (
+            patch(
+                "detective_sam.setup.ensure_weights",
+                side_effect=AssertionError("Unexpected download"),
+            ),
+            patch("detective_sam.setup.DetectiveSAMRunner") as factory,
+        ):
+            runner = factory.return_value
+            runner.config = spec.config
+            runner.device = "cpu"
+            runner.predict_sample.return_value = SimpleNamespace(
+                probability=np.zeros((16, 16)), pred_mask=np.zeros((16, 16), dtype=np.uint8)
+            )
+            detective_sam.detect(pair, checkpoint=spec, device="cpu")
+            result = detective_sam.evaluate(iter([pair]), checkpoint=spec, device="cpu")
+            self.assertEqual(result.summary()["mean_iou"], 1.0)
+            factory.assert_called_once_with(checkpoint_path=spec, device="cpu")
+            detective_sam.clear_model_cache()
+            detective_sam.detect(pair, checkpoint=spec, device="cpu")
+            self.assertEqual(factory.call_count, 2)

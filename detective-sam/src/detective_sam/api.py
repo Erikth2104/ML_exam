@@ -1,27 +1,34 @@
 """Shared inference using the official preprocessing, threshold and metrics."""
 
+from collections.abc import Iterable
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 from dataset import CocoGlide, MagicBrush
-from detectivesam_inference.dataset import PairDataset, PreparedSample, prepare_sample
-from detectivesam_inference.metrics import compute_f1, compute_iou, summarize_results
+from detectivesam_inference import Evaluation, ImagePair, ModelSpec, PreparedSample, predict_image
+from detectivesam_inference import evaluate as evaluate_pairs
+from detectivesam_inference.reporting import write_evaluation
 from detectivesam_inference.runtime import get_repo_root
 from detectivesam_inference.visualization import overlay_mask
 
-from .setup import load_detector
+from .setup import auto_device, load_detector
 
 
 # Keep one runner per released checkpoint. Experiments that modify their
 # encoders use load_detector directly and cannot change these models.
 @lru_cache(maxsize=2)
-def _runner(checkpoint: str):
-    return load_detector(checkpoint)
+def _runner(checkpoint: str | Path | ModelSpec, device: str):
+    return load_detector(checkpoint, device=device)
 
 
-@dataclass
+def clear_model_cache() -> None:
+    """Release cached runners, for example after replacing weights at the same path."""
+    _runner.cache_clear()
+
+
+@dataclass(frozen=True)
 class Detection:
     """Maps use the model's resized image coordinates. The mask is binary uint8."""
 
@@ -53,35 +60,28 @@ class Detection:
 
 
 def detect(
-    image: str | Path,
+    image: str | Path | ImagePair,
     threshold: float = 0.5,
     *,
-    checkpoint: str = "detective_sam",
+    checkpoint: str | Path | ModelSpec = "detective_sam",
     source: str | Path | None = None,
     mask: str | Path | None = None,
+    device: str | None = None,
 ) -> Detection:
-    """Predict a single image. Supply source and mask paths to reproduce a benchmark seed."""
-    if not Path(image).is_file():
+    """Predict from a file or ImagePair. File paths and pair identities determine noise seeds."""
+    if not isinstance(image, ImagePair) and not Path(image).is_file():
         raise FileNotFoundError(image)
-    runner = _runner(checkpoint)
-    config = runner.config
-    sample = prepare_sample(
-        source_path=image if source is None else source,
-        target_path=image,
-        mask_path=mask,
-        img_size=config.img_size,
-        perturbation_type=config.perturbation_type,
-        perturbation_intensity=config.perturbation_intensity,
-    )
-    prediction = runner.predict_sample(sample, threshold=threshold)
+    runner = _runner(checkpoint, device if device is not None else auto_device())
+    sample, prediction = predict_image(runner, image, source=source, mask=mask, threshold=threshold)
     return Detection(prediction.probability, prediction.pred_mask, sample, str(runner.device))
 
 
 def detect_demo(
     name: str = "banana_28809",
     *,
-    checkpoint: str = "detective_sam",
+    checkpoint: str | Path | ModelSpec = "detective_sam",
     threshold: float = 0.5,
+    device: str | None = None,
 ) -> Detection:
     """Run a CocoGlide example from the editable portfolio checkout."""
     demo = get_repo_root() / "examples" / "cocoglide"
@@ -96,50 +96,35 @@ def detect_demo(
         mask=demo / "mask" / filename,
         checkpoint=checkpoint,
         threshold=threshold,
+        device=device,
     )
-
-
-@dataclass
-class Evaluation:
-    """One metrics record per image, in the order used by the official script."""
-
-    per_image: list[dict[str, str | float | None]]
-
-    def summary(self) -> dict[str, int | float | None]:
-        """Return mean_iou, mean_f1 and the official sample counts."""
-        return summarize_results(self.per_image)
 
 
 def evaluate(
-    dataset: CocoGlide | MagicBrush,
+    dataset: CocoGlide | MagicBrush | str | Path | Iterable[ImagePair],
     threshold: float = 0.5,
     *,
-    checkpoint: str = "detective_sam",
+    checkpoint: str | Path | ModelSpec = "detective_sam",
     max_samples: int | None = None,
+    device: str | None = None,
+    output_dir: str | Path | None = None,
 ) -> Evaluation:
-    """Evaluate pairs with the official per-image seeds, retaining only their scores."""
+    """Score a dataset, directory or iterable of image pairs with a cached model.
+
+    Pass output_dir to also save the vendor-compatible summary.json for later analyses.
+    """
     if max_samples is not None and max_samples < 0:
         raise ValueError("max_samples must be nonnegative")
-    runner = _runner(checkpoint)
-    config = runner.config
-    pairs = PairDataset(
-        dataset.root,
-        img_size=config.img_size,
-        perturbation_type=config.perturbation_type,
-        perturbation_intensity=config.perturbation_intensity,
-        max_samples=max_samples,
-    )
-    rows: list[dict[str, str | float | None]] = []
-    for sample in pairs:
-        if sample.mask is None:
-            raise ValueError(f"Missing ground truth for {sample.name}")
-        truth = sample.mask.squeeze().numpy().astype("uint8")
-        mask = runner.predict_sample(sample, threshold=threshold).pred_mask
-        rows.append(
-            {
-                "name": sample.name,
-                "iou": compute_iou(mask, truth),
-                "f1": compute_f1(mask, truth),
-            }
+    inputs = dataset.root if isinstance(dataset, (CocoGlide, MagicBrush)) else dataset
+    root = Path(inputs) if isinstance(inputs, (str, Path)) else None
+    runner = _runner(checkpoint, device if device is not None else auto_device())
+    result = evaluate_pairs(runner, inputs, threshold=threshold, max_samples=max_samples)
+    if output_dir is not None:
+        write_evaluation(
+            result,
+            output_dir,
+            checkpoint=runner.checkpoint_path,
+            dataset_root=root,
+            threshold=threshold,
         )
-    return Evaluation(rows)
+    return result
