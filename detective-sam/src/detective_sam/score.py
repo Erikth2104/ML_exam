@@ -2,14 +2,15 @@
 
 import csv
 from collections import Counter, defaultdict
+from collections.abc import Iterator
 from dataclasses import asdict
 from pathlib import Path
 
 import numpy as np
+from dataset import edit_types
 from detectivesam_inference.dataset import create_combined_mask
 from PIL import Image
 
-from dataset import edit_types
 from detective_sam.predict import (
     CHECKPOINTS,
     DATASETS,
@@ -108,13 +109,13 @@ def tune(photos: list[Photo]):
     return rows
 
 
-def masks(maps: np.ndarray, thresholds: dict[str, float]):
+def masks(maps: np.ndarray, thresholds: dict[str, float]) -> Iterator[tuple[str, np.ndarray]]:
     for name, prob in average_maps(maps).items():
         fixed, tuned = VARIANTS[name]
         yield fixed, prob > 0.5
         yield tuned, prob > thresholds[name]
     # Standalone second checkpoint, to test whether an ensemble adds anything.
-    yield "sota", maps[1, 0] > 0.5
+    yield "sota", np.greater(maps[1, 0], 0.5)
 
 
 def overlap(predicted: np.ndarray, truth: np.ndarray) -> tuple[float, float]:

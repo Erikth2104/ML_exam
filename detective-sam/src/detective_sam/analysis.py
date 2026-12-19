@@ -27,8 +27,8 @@ def bootstrap(values, draws=RESAMPLES):
     values = np.asarray(values, dtype=float)
     n = len(values)
     weights = resampling_weights(n, draws)
-    estimates = weights @ values.reshape(n, -1) / n
-    bounds = np.quantile(estimates, [0.025, 0.975], axis=0)
+    bootstrap_means = weights @ values.reshape(n, -1) / n
+    bounds = np.quantile(bootstrap_means, [0.025, 0.975], axis=0)
     return bounds.reshape((2, *values.shape[1:]))
 
 
@@ -124,19 +124,19 @@ def compare_methods(dataset, data):
             }
         )
 
-    for setting in CONDITIONS:
-        compare("primary", setting, "full", "original")
-    for setting in ("clean", POOLED):
-        for method in METHODS:
-            if method not in ("original", "full"):
-                compare("secondary", setting, method, "original")
-        for reference in (
+    for condition in CONDITIONS:
+        compare("primary", condition, "full", "original")
+    for condition in ("clean", POOLED):
+        for variant in METHODS:
+            if variant not in ("original", "full"):
+                compare("secondary", condition, variant, "original")
+        for baseline in (
             "ensemble+threshold",
             "tta+threshold",
             "tta+ensemble",
             "sota",
         ):
-            compare("secondary", setting, "full", reference)
+            compare("secondary", condition, "full", baseline)
 
     matrix = np.column_stack(differences)
     for row, estimate, p in zip(contrasts, estimates(matrix), paired_tests(matrix)):

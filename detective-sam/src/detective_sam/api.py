@@ -5,12 +5,11 @@ from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
+from dataset import CocoGlide, MagicBrush
 from detectivesam_inference.dataset import PairDataset, PreparedSample, prepare_sample
 from detectivesam_inference.metrics import compute_f1, compute_iou, summarize_results
 from detectivesam_inference.runtime import get_repo_root
 from detectivesam_inference.visualization import overlay_mask
-
-from dataset import CocoGlide, MagicBrush
 
 from .setup import load_detector
 
@@ -30,6 +29,12 @@ class Detection:
     mask: np.ndarray
     sample: PreparedSample
     device: str
+
+    @property
+    def ground_truth(self) -> np.ndarray | None:
+        """Binary reference mask, when available."""
+        mask = self.sample.mask
+        return None if mask is None else mask.squeeze().numpy().astype("uint8")
 
     def show(self) -> None:
         """Display the input, probability map and detected region."""

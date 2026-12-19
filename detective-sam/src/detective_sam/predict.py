@@ -1,17 +1,15 @@
 """Parts B and A: paired inference with an atomic cache of aligned probability maps."""
 
 import csv
-import io
 import os
 import time
 import warnings
-import zlib
 from dataclasses import dataclass
 from pathlib import Path
 
-import cv2
 import numpy as np
 import torch
+from dataset import CocoGlide, MagicBrush
 from dataset.prepare import ROOT
 from detectivesam_inference.dataset import (
     build_sample_seed,
@@ -22,9 +20,8 @@ from PIL import Image, ImageOps
 from sam2.utils.transforms import SAM2Transforms
 from torchvision.transforms.functional import to_tensor
 
-from dataset import CocoGlide, MagicBrush
-
 from .setup import auto_device, load_detector
+from .transforms import blur, jpeg_quality, paired_noise, rescale, resize_probability
 
 OUT = ROOT / "outputs" / "part_b"
 DATASETS = ("CocoGlide", "MagicBrush")
@@ -87,7 +84,7 @@ def splits() -> dict[tuple[str, str], list[Photo]]:
             )
         assert not val & test and len(val) == 84 and len(test) == 200
         for split, selected in (("validation", val), ("test", test)):
-            groups[dataset, split] = [Photo(dataset, n, split) for n in sorted(selected)]
+            groups[dataset, split] = [Photo(dataset, str(n), split) for n in sorted(selected)]
     # Both benchmarks start with COCO photos. Keep the Part C test sets intact
     # and drop candidate validation photos used by EITHER test set.
     held_out = {p.coco_id for dataset in DATASETS for p in groups[dataset, "test"]}
@@ -109,28 +106,22 @@ def jobs(groups):
                 yield photo, setting, "source"
 
 
+_TRANSFORMS = {
+    "jpeg75": jpeg_quality(75),
+    "jpeg50": jpeg_quality(50),
+    "resize": rescale(0.5),
+    "blur": blur(1.0),
+    "noise": paired_noise(5.0),
+}
+
+
 def postprocess(image: Image.Image, setting: str, name: str) -> Image.Image:
     """Same native-resolution interventions and paired noise as in Part C."""
     if setting == "clean":
         return image
-    if setting in ("jpeg75", "jpeg50"):
-        buf = io.BytesIO()
-        image.save(buf, format="JPEG", quality=int(setting[-2:]))
-        buf.seek(0)
-        return Image.open(buf).convert("RGB")
-    if setting == "resize":
-        half = (round(image.width / 2), round(image.height / 2))
-        return image.resize(half, Image.Resampling.BICUBIC).resize(
-            image.size, Image.Resampling.BICUBIC
-        )
-    if setting == "blur":
-        return Image.fromarray(cv2.GaussianBlur(np.asarray(image), (0, 0), 1.0))
-    if setting == "noise":
-        pixels = np.asarray(image, dtype=np.float64)
-        rng = np.random.default_rng(zlib.crc32(name.encode()))
-        noisy = pixels + rng.normal(0.0, 5.0, size=pixels.shape)
-        return Image.fromarray(np.clip(np.rint(noisy), 0, 255).astype(np.uint8))
-    raise ValueError(setting)
+    if setting not in _TRANSFORMS:
+        raise ValueError(setting)
+    return _TRANSFORMS[setting](image, name)
 
 
 def transform(image: Image.Image, view: str) -> Image.Image:
@@ -157,7 +148,7 @@ def align(prob: np.ndarray, view: str) -> np.ndarray:
         return np.fliplr(prob)
     if view == "scale":
         cropped = prob[BORDER:-BORDER, BORDER:-BORDER]
-        return cv2.resize(cropped, (SIZE, SIZE), interpolation=cv2.INTER_LINEAR)
+        return resize_probability(cropped, SIZE)
     raise ValueError(view)
 
 

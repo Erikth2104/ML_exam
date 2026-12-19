@@ -4,13 +4,13 @@ import sys
 import unittest
 from unittest.mock import patch
 
-import torch
-
 import detective_sam
+import torch
 
 
 class DeviceTests(unittest.TestCase):
-    def probe(self, device):
+    @staticmethod
+    def probe(device):
         env = dict(os.environ, PORTFOLIO_DEVICE=device)
         return subprocess.run(
             [

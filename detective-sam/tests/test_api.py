@@ -6,12 +6,11 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-import numpy as np
-from PIL import Image
-
 import detective_sam
+import numpy as np
 from dataset import CocoGlide
 from detective_sam import api
+from PIL import Image
 
 
 class ApiTests(unittest.TestCase):
@@ -21,7 +20,7 @@ class ApiTests(unittest.TestCase):
         config = SimpleNamespace(img_size=16, perturbation_type="none", perturbation_intensity=0.0)
         probability = np.full((16, 16), 0.5, dtype=np.float32)
 
-        def predict(sample, threshold):
+        def predict(_sample, threshold):
             return SimpleNamespace(
                 probability=probability,
                 pred_mask=(probability > threshold).astype("uint8"),
@@ -30,7 +29,7 @@ class ApiTests(unittest.TestCase):
         runner = SimpleNamespace(config=config, device="cpu", predict_sample=predict)
         with (
             tempfile.TemporaryDirectory() as tmp,
-            patch.object(api, "load_detector", return_value=runner) as load,
+            patch("detective_sam.api.load_detector", return_value=runner) as load,
         ):
             root = Path(tmp)
             for role in ("source", "target", "mask"):
