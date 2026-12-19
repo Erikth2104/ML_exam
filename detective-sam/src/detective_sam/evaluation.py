@@ -13,7 +13,7 @@ from dataset.pairs import paired_copy
 from detectivesam_inference.dataset import PairDataset, create_combined_mask
 from PIL import Image
 
-from .setup import ensure_weights
+from .setup import auto_device, ensure_weights
 
 Scores = dict[str, dict[str, float]]
 SettingScores = dict[str, dict[str, Scores]]
@@ -35,9 +35,8 @@ def evaluate_official(
     threshold: float = 0.5,
     device: str | None = None,
 ) -> Scores:
-    """Run in a separate interpreter. None preserves the official CUDA/CPU default."""
+    """Run the official evaluator on the requested device, defaulting to MPS, CUDA, then CPU."""
     ensure_weights()
-    device_args = [] if device is None else ["--device", device]
     result = subprocess.run(
         [
             sys.executable,
@@ -53,7 +52,8 @@ def evaluate_official(
             "0",
             "--threshold",
             str(threshold),
-            *device_args,
+            "--device",
+            auto_device() if device is None else device,
         ],
         check=False,  # Include the dataset path in the error below.
         capture_output=True,
